@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label6.Text" xml:space="preserve">
+    <value>飞机 / Plane</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>罗孚 / Rover</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>多旋翼 / Multirotor</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>直升机 / Helicopter</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>首页位置 - 拖我 / Home Location - Drag Me</value>
+  </data>
+  <data name="groupBox2.Text" xml:space="preserve">
+    <value>请选择要运行的固件 / Please select a firmware to run</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>标题 / Heading</value>
+  </data>
+  <data name="groupBox3.Text" xml:space="preserve">
+    <value>选项 / Options</value>
+  </data>
+  <data name="groupBox4.Text" xml:space="preserve">
+    <value>仅限高级用户 / Advanced users only</value>
+  </data>
+  <data name="but_swarmrover.Text" xml:space="preserve">
+    <value>漫游者群 - 多链路 / Rover Swarm - Multilink</value>
+  </data>
+  <data name="but_swarmplane.Text" xml:space="preserve">
+    <value>飞机群 - 多链路 / Plane Swarm - Multilink</value>
+  </data>
+  <data name="but_swarmseq.Text" xml:space="preserve">
+    <value>直升机群 - 单链接 / Copter Swarm - Single link</value>
+  </data>
+  <data name="but_swarmlink.Text" xml:space="preserve">
+    <value>直升机群 - 多链路 / Copter Swarm - Multilink</value>
+  </data>
+  <data name="chk_wipe.Text" xml:space="preserve">
+    <value>擦拭 / Wipe</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>额外的命令行 / Extra command line</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>型号 / Model</value>
+  </data>
+  <data name="cmb_model.Items1" xml:space="preserve">
+    <value>四平面 / quadplane</value>
+  </data>
+  <data name="cmb_model.Items2" xml:space="preserve">
+    <value>平面 / xplane</value>
+  </data>
+  <data name="cmb_model.Items3" xml:space="preserve">
+    <value>xplane-直升机 / xplane-heli</value>
+  </data>
+  <data name="cmb_model.Items4" xml:space="preserve">
+    <value>萤火虫 / firefly</value>
+  </data>
+  <data name="cmb_model.Items6" xml:space="preserve">
+    <value>四边形 / quad</value>
+  </data>
+  <data name="cmb_model.Items7" xml:space="preserve">
+    <value>直升机 / copter</value>
+  </data>
+  <data name="cmb_model.Items8" xml:space="preserve">
+    <value>x</value>
+  </data>
+  <data name="cmb_model.Items9" xml:space="preserve">
+    <value>六角形 / hexa</value>
+  </data>
+  <data name="cmb_model.Items10" xml:space="preserve">
+    <value>八角形 / octa</value>
+  </data>
+  <data name="cmb_model.Items11" xml:space="preserve">
+    <value>三 / tri</value>
+  </data>
+  <data name="cmb_model.Items12" xml:space="preserve">
+    <value>y6</value>
+  </data>
+  <data name="cmb_model.Items13" xml:space="preserve">
+    <value>直升机 / heli</value>
+  </data>
+  <data name="cmb_model.Items14" xml:space="preserve">
+    <value>螺旋双 / heli-dual</value>
+  </data>
+  <data name="cmb_model.Items15" xml:space="preserve">
+    <value>螺旋化合物 / heli-compound</value>
+  </data>
+  <data name="cmb_model.Items16" xml:space="preserve">
+    <value>单旋翼飞行器 / singlecopter</value>
+  </data>
+  <data name="cmb_model.Items17" xml:space="preserve">
+    <value>同轴直升机 / coaxcopter</value>
+  </data>
+  <data name="cmb_model.Items18" xml:space="preserve">
+    <value>漫游者 / rover</value>
+  </data>
+  <data name="cmb_model.Items19" xml:space="preserve">
+    <value>crrcsim</value>
+  </data>
+  <data name="cmb_model.Items20" xml:space="preserve">
+    <value>jsbsim</value>
+  </data>
+  <data name="cmb_model.Items21" xml:space="preserve">
+    <value>飞行轴 / flightaxis</value>
+  </data>
+  <data name="cmb_model.Items22" xml:space="preserve">
+    <value>凉亭 / gazebo</value>
+  </data>
+  <data name="cmb_model.Items23" xml:space="preserve">
+    <value>最后一个字母 / last_letter</value>
+  </data>
+  <data name="cmb_model.Items24" xml:space="preserve">
+    <value>追踪器 / tracker</value>
+  </data>
+  <data name="cmb_model.Items25" xml:space="preserve">
+    <value>气球 / balloon</value>
+  </data>
+  <data name="cmb_model.Items26" xml:space="preserve">
+    <value>飞机 / plane</value>
+  </data>
+  <data name="cmb_model.Items27" xml:space="preserve">
+    <value>校准 / calibration</value>
+  </data>
+  <data name="cmb_model.Items28" xml:space="preserve">
+    <value>喷气式飞机 / plane-jet</value>
+  </data>
+  <data name="cmb_model.Items29" xml:space="preserve">
+    <value>帆船 / sailboat</value>
+  </data>
+  <data name="cmb_model.Items30" xml:space="preserve">
+    <value>摩托艇 / motorboat</value>
+  </data>
+  <data name="cmb_model.Items31" xml:space="preserve">
+    <value>莫尔斯漫游者 / morse-rover</value>
+  </data>
+  <data name="cmb_model.Items32" xml:space="preserve">
+    <value>流动站滑移 / rover-skid</value>
+  </data>
+  <data name="cmb_model.Items33" xml:space="preserve">
+    <value>3d 平面 / plane-3d</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>模拟速度 / Sim Speed</value>
+  </data>
+</root>

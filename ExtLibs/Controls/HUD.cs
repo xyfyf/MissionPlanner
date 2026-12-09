@@ -3072,7 +3072,8 @@ namespace MissionPlanner.Controls
                         else
                         {
 
-                            drawstring(gps, font, fontsize, col, this.Width - 13 * fontsize, yPos[textIdx]);
+                            DrawFittedCaption(gps, font, fontsize, col, this.Width - 13 * fontsize,
+                                yPos[textIdx], 13 * fontsize - 6);
                         }
 
                         a++;
@@ -3348,7 +3349,8 @@ namespace MissionPlanner.Controls
                         }
                         else
                         {
-                            drawstring(HUDT.ReadyToArm, font, fontsize + 2, _whiteBrush, prearmhitzone.X, prearmhitzone.Y);
+                            DrawFittedCaption(HUDT.ReadyToArm, font, fontsize + 2, _whiteBrush,
+                                prearmhitzone.X, prearmhitzone.Y, Width - prearmhitzone.X - 6);
                         }
                     }
                     else
@@ -3359,7 +3361,8 @@ namespace MissionPlanner.Controls
                         }
                         else
                         {
-                            drawstring(HUDT.NotReadyToArm, font, fontsize + 2, (SolidBrush)Brushes.Red, prearmhitzone.X, prearmhitzone.Y);
+                            DrawFittedCaption(HUDT.NotReadyToArm, font, fontsize + 2, (SolidBrush)Brushes.Red,
+                                prearmhitzone.X, prearmhitzone.Y, Width - prearmhitzone.X - 6);
                         }
                     }
                 }
@@ -3511,6 +3514,17 @@ namespace MissionPlanner.Controls
         }
 
         readonly float[] texCoords = { 0.0f, 1.0f, 1.0f, 1.0f, 1.0f, 0.0f, 0.0f, 0.0f };
+
+        private void DrawFittedCaption(string text, Font font, float fontsize, SolidBrush brush, float x, float y, float width)
+        {
+            if (MissionPlanner.Utilities.BilingualCatalog.Enabled)
+            {
+                var measured = calcsize(text, fontsize, brush);
+                if (measured.Width > width && width > 0)
+                    fontsize = Math.Max(8, fontsize * width / measured.Width);
+            }
+            drawstring(text, font, fontsize, brush, x, y);
+        }
 
         void drawstring(string text, Font font, float fontsize, SolidBrush brush, float x, float y)
         {

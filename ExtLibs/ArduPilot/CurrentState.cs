@@ -4640,6 +4640,8 @@ namespace MissionPlanner
             {
             }
 
+            desc = BilingualCatalog.Translate(desc);
+
             if (desc.Contains("(dist)"))
                 desc = desc.Replace("(dist)", "(" + DistanceUnit + ")");
             else if (desc.Contains("(speed)"))

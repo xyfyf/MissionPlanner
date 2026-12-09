@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="groupBox22.Text" xml:space="preserve">
+    <value>板方向 / Board Orientation</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>类型 / Type</value>
+  </data>
+  <data name="BUT_test_yaw.Text" xml:space="preserve">
+    <value>测试 / Test</value>
+  </data>
+  <data name="mavlinkCheckBox1.Text" xml:space="preserve">
+    <value>反转 / Reverse</value>
+  </data>
+  <data name="label17.Text" xml:space="preserve">
+    <value>中性 / Neutral</value>
+  </data>
+  <data name="label90.Text" xml:space="preserve">
+    <value>最大 / Max</value>
+  </data>
+  <data name="label91.Text" xml:space="preserve">
+    <value>最小 / Min</value>
+  </data>
+  <data name="groupBox25.Text" xml:space="preserve">
+    <value>偏航伺服 / Yaw Servo</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>类型 / Type</value>
+  </data>
+  <data name="BUT_test_pitch.Text" xml:space="preserve">
+    <value>测试 / Test</value>
+  </data>
+  <data name="mavlinkCheckBox2.Text" xml:space="preserve">
+    <value>反转 / Reverse</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>中性 / Neutral</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>最大 / Max</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>最小 / Min</value>
+  </data>
+  <data name="groupBox3.Text" xml:space="preserve">
+    <value>变桨舵机 / Pitch Servo</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>范围（度） / Range (deg)</value>
+  </data>
+  <data name="groupBox4.Text" xml:space="preserve">
+    <value>偏航运动范围 / Yaw Range of Movement</value>
+  </data>
+  <data name="label18.Text" xml:space="preserve">
+    <value>最大（度） / Max (deg)</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>最小（度） / Min (deg)</value>
+  </data>
+  <data name="groupBox5.Text" xml:space="preserve">
+    <value>俯仰运动范围 / Pitch Range of Movement</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>最大速率 / Rate Max</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>D</value>
+  </data>
+  <data name="label88.Text" xml:space="preserve">
+    <value>I最大 / IMAX</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>我 / I</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>磷 / P</value>
+  </data>
+  <data name="groupBox6.Text" xml:space="preserve">
+    <value>偏航增益 / Yaw Gain</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>最大速率 / Rate Max</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>D</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>I最大 / IMAX</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>我 / I</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>磷 / P</value>
+  </data>
+  <data name="groupBox7.Text" xml:space="preserve">
+    <value>音高增益 / Pitch Gain</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>海拔高度来源 / Altitude Source</value>
+  </data>
+</root>

@@ -1,0 +1,32 @@
+[
+  {
+    "vehicle": "ArduCopter",
+    "url": "https://autotest.ardupilot.org/Parameters/ArduCopter/apm.pdef.xml.gz",
+    "sha256": "a93ac638655b060c90224969437335f255961f369b183fa9f7c1911e25c6d160",
+    "bytes": 2841784
+  },
+  {
+    "vehicle": "ArduPlane",
+    "url": "https://autotest.ardupilot.org/Parameters/ArduPlane/apm.pdef.xml.gz",
+    "sha256": "e6aa558b21e159ab363eb82e3003c75a0a57efb0527334387d11758a01010067",
+    "bytes": 2904107
+  },
+  {
+    "vehicle": "Rover",
+    "url": "https://autotest.ardupilot.org/Parameters/Rover/apm.pdef.xml.gz",
+    "sha256": "82fbdf35bb12890e3a549a88e3aae5237d6fa2f8f8c23d6fc4a8b680a08dcfd8",
+    "bytes": 2598497
+  },
+  {
+    "vehicle": "ArduSub",
+    "url": "https://autotest.ardupilot.org/Parameters/ArduSub/apm.pdef.xml.gz",
+    "sha256": "48ea40f9fe02e33afe31f95b7f1410e3dd469036ab61a0d195d1493204922d22",
+    "bytes": 2849440
+  },
+  {
+    "vehicle": "AntennaTracker",
+    "url": "https://autotest.ardupilot.org/Parameters/AntennaTracker/apm.pdef.xml.gz",
+    "sha256": "2c3212f1c964c5ae2d02e024f85d589afa8c1406b20994671a3963a6a7f19b6e",
+    "bytes": 1960783
+  }
+]

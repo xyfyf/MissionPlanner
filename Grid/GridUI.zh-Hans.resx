@@ -1,0 +1,280 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label44.Text" xml:space="preserve">
+    <value>最小快门速度： / Min Shutter Speed:</value>
+  </data>
+  <data name="label40.Text" xml:space="preserve">
+    <value>地面标高： / Ground Elevation:</value>
+  </data>
+  <data name="label36.Text" xml:space="preserve">
+    <value>转弯直径（45d 时）： / Turn Dia (at 45d):</value>
+  </data>
+  <data name="label35.Text" xml:space="preserve">
+    <value>照片间隔（预计）： / Photo every (est):</value>
+  </data>
+  <data name="label31.Text" xml:space="preserve">
+    <value>飞行时间（预计）： / Flight Time (est):</value>
+  </data>
+  <data name="label25.Text" xml:space="preserve">
+    <value>线间距离： / Dist between lines:</value>
+  </data>
+  <data name="label30.Text" xml:space="preserve">
+    <value>占地面积： / Footprint:</value>
+  </data>
+  <data name="label33.Text" xml:space="preserve">
+    <value>条数： / No of Strips:</value>
+  </data>
+  <data name="label34.Text" xml:space="preserve">
+    <value>图片： / Pictures:</value>
+  </data>
+  <data name="label29.Text" xml:space="preserve">
+    <value>地面分辨率： / Ground Resolution: </value>
+  </data>
+  <data name="label27.Text" xml:space="preserve">
+    <value>图像之间的距离： / Dist between images: </value>
+  </data>
+  <data name="label23.Text" xml:space="preserve">
+    <value>距离: / Distance: </value>
+  </data>
+  <data name="label22.Text" xml:space="preserve">
+    <value>面积： / Area: </value>
+  </data>
+  <data name="groupBox5.Text" xml:space="preserve">
+    <value>统计数据 / Stats</value>
+  </data>
+  <data name="label42.Text" xml:space="preserve">
+    <value>舵机 / Servo</value>
+  </data>
+  <data name="label41.Text" xml:space="preserve">
+    <value>脉宽调制H / PWM H</value>
+  </data>
+  <data name="label39.Text" xml:space="preserve">
+    <value>脉宽调制L / PWM L</value>
+  </data>
+  <data name="rad_do_set_servo.Text" xml:space="preserve">
+    <value>设置舵机 / DO_SET_SERVO</value>
+  </data>
+  <data name="chk_stopstart.Text" xml:space="preserve">
+    <value>分手开始 / Breakup starts</value>
+  </data>
+  <data name="label18.Text" xml:space="preserve">
+    <value>脉宽调制 / PWM</value>
+  </data>
+  <data name="label17.Text" xml:space="preserve">
+    <value>循环时间[秒] / Cycle Time [s]</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>舵机 / Servo</value>
+  </data>
+  <data name="rad_digicam.Text" xml:space="preserve">
+    <value>进行数码相机控制 / DO_DIGICAM_CONTROL</value>
+  </data>
+  <data name="rad_repeatservo.Text" xml:space="preserve">
+    <value>重复伺服 / DO_REPEAT_SERVO</value>
+  </data>
+  <data name="rad_trigdist.Text" xml:space="preserve">
+    <value>CAM_TRIGG_DIST</value>
+  </data>
+  <data name="groupBox3.Text" xml:space="preserve">
+    <value>触发方式 / Trigger Method</value>
+  </data>
+  <data name="BUT_samplephoto.Text" xml:space="preserve">
+    <value>Load Sample Photo</value>
+  </data>
+  <data name="label21.Text" xml:space="preserve">
+    <value>计算值 / Calculated Values</value>
+  </data>
+  <data name="label19.Text" xml:space="preserve">
+    <value>垂直视野 [米] / Field of View Vertical [m]</value>
+  </data>
+  <data name="label20.Text" xml:space="preserve">
+    <value>水平视野 [米] / Field of View Horizontal [m]</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>厘米/像素 / cm/pixel</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>传感器高度 [毫米] / Sensor Height [mm]</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>传感器宽度 [毫米] / Sensor Width [mm]</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>Image Height [Pixels]</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>图像宽度 [像素] / Image Width [Pixels]</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>焦距 [毫米] / Focal Length [mm]</value>
+  </data>
+  <data name="BUT_save.Text" xml:space="preserve">
+    <value>保存 / Save</value>
+  </data>
+  <data name="groupBox2.Text" xml:space="preserve">
+    <value>相机选项 / Camera Options</value>
+  </data>
+  <data name="tabCamera.Text" xml:space="preserve">
+    <value>相机配置 / Camera Config</value>
+  </data>
+  <data name="LBL_laps.Text" xml:space="preserve">
+    <value>圈数 / Number of Laps</value>
+  </data>
+  <data name="CHK_match_spiral_perimeter.Text" xml:space="preserve">
+    <value>将周长与多边形匹配 / Match Perimeter to Polygon</value>
+  </data>
+  <data name="LBL_clockwise_laps.Text" xml:space="preserve">
+    <value>顺时针转圈数 / Number of Clockwise Laps</value>
+  </data>
+  <data name="LBL_clockwise_laps1.Text" xml:space="preserve">
+    <value>（-1 表示顺时针螺旋） / (-1 for Clockwise Spiral)</value>
+  </data>
+  <data name="groupBoxSpiral.Text" xml:space="preserve">
+    <value>螺旋选项 / Spiral Options</value>
+  </data>
+  <data name="chk_optimize_for_distance.Text" xml:space="preserve">
+    <value>针对距离进行优化 / Optimise for Distance</value>
+  </data>
+  <data name="LBL_Alternating_lanes.Text" xml:space="preserve">
+    <value>备用车道 / Alternate Lanes</value>
+  </data>
+  <data name="LBL_Lane_Dist.Text" xml:space="preserve">
+    <value>最小车道间隔 / Min Lane separation</value>
+  </data>
+  <data name="groupBox7.Text" xml:space="preserve">
+    <value>平面选项 / Plane Options</value>
+  </data>
+  <data name="chk_spline.Text" xml:space="preserve">
+    <value>样条线出口/入口 / Spline Exit/Entrys</value>
+  </data>
+  <data name="CHK_copter_headingholdlock.Text" xml:space="preserve">
+    <value>从网格解锁 / Unlock from grid</value>
+  </data>
+  <data name="CHK_copter_headinghold.Text" xml:space="preserve">
+    <value>航向保持 / Heading Hold</value>
+  </data>
+  <data name="LBL_copter_delay.Text" xml:space="preserve">
+    <value>WP 延迟（秒） / Delay at WP (sec)</value>
+  </data>
+  <data name="groupBox_copter.Text" xml:space="preserve">
+    <value>直升机选项 / Copter Options</value>
+  </data>
+  <data name="chk_spiral.Text" xml:space="preserve">
+    <value>螺旋 / Spiral</value>
+  </data>
+  <data name="chk_Corridor.Text" xml:space="preserve">
+    <value>走廊 / Corridor</value>
+  </data>
+  <data name="label43.Text" xml:space="preserve">
+    <value>走廊宽度 [米] / Corridor Width [m]</value>
+  </data>
+  <data name="chk_crossgrid.Text" xml:space="preserve">
+    <value>交叉网格 / Cross Grid</value>
+  </data>
+  <data name="label32.Text" xml:space="preserve">
+    <value>铅含量 [m] / LeadIn [m]</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>重叠 [%] / Overlap [%]</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>开始于 / StartFrom</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>侧向重叠 [%] / Sidelap [%]</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>超调 [m] / OverShoot [m]</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>线间距离 [m] / Distance between lines [m]</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>网格选项 / Grid Options</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>每[m]拍一张照片 / Take a picture every [m]</value>
+  </data>
+  <data name="tabGrid.Text" xml:space="preserve">
+    <value>网格选项 / Grid Options</value>
+  </data>
+  <data name="label38.Text" xml:space="preserve">
+    <value>Control-S 保存到文件
+Control-O 加载表单文件
+
+Control-S to save to file
+Control-O to load form file</value>
+  </data>
+  <data name="label37.Text" xml:space="preserve">
+    <value>分成x段 / Split into x segments</value>
+  </data>
+  <data name="CHK_usespeed.Text" xml:space="preserve">
+    <value>使用速度来执行此任务 / Use speed for this mission</value>
+  </data>
+  <data name="CHK_toandland_RTL.Text" xml:space="preserve">
+    <value>使用RTL / Use RTL</value>
+  </data>
+  <data name="CHK_toandland.Text" xml:space="preserve">
+    <value>添加起飞和着陆 WP / Add Takeoff and Land WP's</value>
+  </data>
+  <data name="label24.Text" xml:space="preserve">
+    <value>飞行速度（估计） / Flying Speed (est)</value>
+  </data>
+  <data name="label26.Text" xml:space="preserve">
+    <value>相机 / Camera</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>角度 [度] / Angle [deg]</value>
+  </data>
+  <data name="CHK_camdirection.Text" xml:space="preserve">
+    <value>相机顶部朝前 / Camera top facing forward</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>高度 / Altitude</value>
+  </data>
+  <data name="groupBox6.Text" xml:space="preserve">
+    <value>简单的选项 / Simple Options</value>
+  </data>
+  <data name="CHK_advanced.Text" xml:space="preserve">
+    <value>高级选项 / Advanced Options</value>
+  </data>
+  <data name="CHK_footprints.Text" xml:space="preserve">
+    <value>足迹 / Footprints</value>
+  </data>
+  <data name="CHK_internals.Text" xml:space="preserve">
+    <value>内部结构 / Internals</value>
+  </data>
+  <data name="CHK_grid.Text" xml:space="preserve">
+    <value>网格 / Grid</value>
+  </data>
+  <data name="CHK_markers.Text" xml:space="preserve">
+    <value>标记 / Markers</value>
+  </data>
+  <data name="CHK_boundary.Text" xml:space="preserve">
+    <value>边界 / Boundary</value>
+  </data>
+  <data name="groupBox4.Text" xml:space="preserve">
+    <value>显示 / Display</value>
+  </data>
+  <data name="BUT_Accept.Text" xml:space="preserve">
+    <value>接受 / Accept</value>
+  </data>
+  <data name="tabSimple.Text" xml:space="preserve">
+    <value>简单 / Simple</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>调查（网格） / Survey (Grid)</value>
+  </data>
+</root>

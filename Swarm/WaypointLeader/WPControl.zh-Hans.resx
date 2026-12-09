@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="textBox1.Text" xml:space="preserve">
+    <value>使用方法：
+1.连接包括主控在内的所有无人机（右键顶部图标栏“连接选项”）
+2.选择正确的车辆并点击设置地面管理员
+3.选择正确的车辆并点击设置空中大师
+4.上传路径到空中大师无人机。
+5. 设置分离和引线选项
+6.允许所有无人机获得GPS锁定，并进行校准。 （如果不这样做意味着他们可能无法通过预报警检查，可以提前进行测试以确保顺利运行）
+7. 确保您的地勤人员已准备好并在飞行路线上等待
+8.点击开始
+
+How to Use:
+1. connect all drones including masters (right click top icon bar "connection options")
+2. select the correct vehicle and click set ground master
+3. select the correct vehicle and click set air master
+4. upload the path to the air master drone.
+5. set the seperation and lead options
+6. allow all drones to get gps lock, and calibrate. (failing to do so means they might fail prearm checks, this could be tested beforhand to ensure smooth operation)
+7. ensure your ground master is ready and waiting on the flight path
+8. click start</value>
+  </data>
+</root>

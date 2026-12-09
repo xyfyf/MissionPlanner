@@ -1,110 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
-    Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
-    associated with the data types.
-    
-    Example:
-    
-    ... ado.net/XML headers & schema ...
-    <resheader name="resmimetype">text/microsoft-resx</resheader>
-    <resheader name="version">2.0</resheader>
-    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
-    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
-    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
-    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
-    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
-        <value>[base64 mime encoded serialized .NET Framework object]</value>
-    </data>
-    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
-        <comment>This is a comment</comment>
-    </data>
-                
-    There are any number of "resheader" rows that contain simple 
-    name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
-    mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
-    extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
-    read any of the formats listed below.
-    
-    mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
-            : and then encoded with base64 encoding.
-    
-    mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
-            : and then encoded with base64 encoding.
-
-    mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
-            : using a System.ComponentModel.TypeConverter
-            : and then encoded with base64 encoding.
-    -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -117,146 +12,339 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="chk_m8p_130p.ToolTip" xml:space="preserve">
-    <value>Якщо ви одночасно використовуєте прошивку 1.30 або вище, позначте цю коробку</value>
-  </data>
-  <data name="txt_surveyinAcc.ToolTip" xml:space="preserve">
-    <value>Дослідження в точності тригера має бути нижче</value>
-  </data>
-  <data name="BaseName1.HeaderText" xml:space="preserve">
-    <value>Ім'я</value>
-  </data>
-  <data name="label10.Text" xml:space="preserve">
-    <value>Опитування через</value>
-  </data>
-  <data name="Use.HeaderText" xml:space="preserve">
-    <value>Використати</value>
-  </data>
-  <data name="label16.Text" xml:space="preserve">
-    <value>Галілео</value>
-  </data>
-  <data name="label11.Text" xml:space="preserve">
-    <value>Основи</value>
-  </data>
-  <data name="chk_rtcmmsg.ToolTip" xml:space="preserve">
-    <value>Це залежить від версії прошивки, яка знаходиться на автопілоті, якщо видимий вихід увімкненим, бо новіше повідомлення обробляє криві даних краще</value>
-  </data>
-  <data name="chk_sendgga.Text" xml:space="preserve">
-    <value>Відправити NTRIP GA? (VRS/Smart)</value>
-  </data>
-  <data name="but_restartsvin.ToolTip" xml:space="preserve">
-    <value>Використовується для збереження поточного позиції базової станції в якості опитаних</value>
-  </data>
-  <data name="label1.ToolTip" xml:space="preserve">
-    <value>Для проходження опитування необхідно зустріти як точність, так і за датою пройденої
-ie менш ніж 2 m точності, і більше 60 секунд спостережень</value>
-  </data>
-  <data name="label9.ToolTip" xml:space="preserve">
-    <value>Опитування в інформації
-Valid: це опитування дійсне
-Ingress: на даний момент ми проводимо опитування на нашій позиції
-тривалість: кількість секунд, яку ми опитували в
-Одержимо: кількість обстеження використовується в нашому опитуванні в
-акци: поточна точність опитувань в точці
-</value>
-  </data>
-  <data name="label2.Text" xml:space="preserve">
-    <value>Час(и)</value>
-  </data>
-  <data name="label3.Text" xml:space="preserve">
-    <value>Вхідна швидкість</value>
-  </data>
-  <data name="label1.Text" xml:space="preserve">
-    <value>Акцент SurveyIn (м)</value>
-  </data>
-  <data name="label6.Text" xml:space="preserve">
-    <value>Переглянуті повідомлення</value>
-  </data>
-  <data name="label7.Text" xml:space="preserve">
-    <value>Опитування через</value>
-  </data>
-  <data name="label4.Text" xml:space="preserve">
-    <value>Вихідна швидкість передачі даних</value>
-  </data>
-  <data name="label5.Text" xml:space="preserve">
-    <value>База RTCM </value>
-  </data>
-  <data name="groupBox3.Text" xml:space="preserve">
-    <value>Посилання статус</value>
-  </data>
-  <data name="label8.Text" xml:space="preserve">
-    <value>Опитування через</value>
-  </data>
-  <data name="groupBox1.Text" xml:space="preserve">
-    <value>Опитування через</value>
-  </data>
-  <data name="label9.Text" xml:space="preserve">
-    <value>Опитування через</value>
-  </data>
-  <data name="lbl_svin.Text" xml:space="preserve">
-    <value>Опитування через</value>
+  <data name="lbl_status1.Text" xml:space="preserve">
+    <value>9999 біт/с / 9999 bps</value>
   </data>
   <data name="chk_rtcmmsg.Text" xml:space="preserve">
-    <value>Прошити тип MSG</value>
+    <value>Тип ін'єкції MSG / Inject MSG Type</value>
   </data>
-  <data name="but_save_basepos.ToolTip" xml:space="preserve">
-    <value>Використовується для збереження поточного позиції базової станції в якості опитаних</value>
+  <data name="chk_rtcmmsg.ToolTip" xml:space="preserve">
+    <value>Це залежить від версії мікропрограми, яка встановлена на вашому автопілоті, якщо можливо, залиште її ввімкненою, оскільки нові повідомлення обробляють пошкодження даних набагато краще
+
+This depends on the version of Firmware that is on your autopilot, if posible leave it enabled, as the newer message handles data curruption alot better</value>
   </data>
-  <data name="chk_sendgga.ToolTip" xml:space="preserve">
-    <value>Це залежить від версії прошивки, яка знаходиться на автопілоті, якщо видимий вихід увімкненим, бо новіше повідомлення обробляє криві даних краще</value>
-  </data>
-  <data name="label7.ToolTip" xml:space="preserve">
-    <value>Опитування в інформації
-Valid: це опитування дійсне
-Ingress: на даний момент ми проводимо опитування на нашій позиції
-тривалість: кількість секунд, яку ми опитували в
-Одержимо: кількість обстеження використовується в нашому опитуванні в
-акци: поточна точність опитувань в точці
-</value>
-  </data>
-  <data name="but_restartsvin.Text" xml:space="preserve">
-    <value>Перезапустити</value>
-  </data>
-  <data name="BUT_connect.Text" xml:space="preserve">
-    <value>Підключитися</value>
-  </data>
-  <data name="but_save_basepos.Text" xml:space="preserve">
-    <value>Зберегти поточну позицію</value>
-  </data>
-  <data name="Delete.HeaderText" xml:space="preserve">
-    <value>Видалити</value>
-  </data>
-  <data name="txt_surveyinDur.ToolTip" xml:space="preserve">
-    <value>Опитування мінімальний час. Має бути більше цього числа</value>
+  <data name="lbl_svin.Text" xml:space="preserve">
+    <value>Опитування В / Survey In</value>
   </data>
   <data name="lbl_svin.ToolTip" xml:space="preserve">
     <value>Опитування в інформації
-Valid: це опитування дійсне
-Ingress: на даний момент ми проводимо опитування на нашій позиції
-тривалість: кількість секунд, яку ми опитували в
-Одержимо: кількість обстеження використовується в нашому опитуванні в
-акци: поточна точність опитувань в точці
+Дійсний: опитування дійсне
+Виконується: чи ми наразі проводимо опитування на нашій позиції?
+Тривалість: кількість секунд, протягом яких ми проводили опитування
+Obs: кількість спостережень, використаних у нашому опитуванні в
+Acc: поточна точність нашого опитування
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
 </value>
+  </data>
+  <data name="chk_autoconfig.Text" xml:space="preserve">
+    <value>Автоматичне налаштування приймача / Automatically Configure Receiver</value>
+  </data>
+  <data name="chk_autoconfig.ToolTip" xml:space="preserve">
+    <value>Автоматично налаштувати приймач, підключений до вибраного порту, для виведення повідомлень про виправлення.
+
+Automatically configure the receiver attached to the selected port to output correction messages.</value>
+  </data>
+  <data name="label22.Text" xml:space="preserve">
+    <value>Під час підключення приймач почне «опитування», щоб визначити точне місцезнаходження GPS.
+Опитування завершено, коли місце розташування бази RTCM більше не змінюється.
+Виходячи з місця розташування та сигналу, це може зайняти кілька хвилин
+
+Після завершення опитування ви готові до роботи.
+
+At connect the receiver  will start a “survey-in” to determine the GPS precision location.
+The survey-in is finished when the RTCM Base location is no longer changing.
+Based on the location and signal it could take a couple minutes
+
+Once the survey is completed, you are ready to go.
+</value>
+  </data>
+  <data name="label21.Text" xml:space="preserve">
+    <value>Використання сузір'я RTCM / RTCM Constellation Usage</value>
+  </data>
+  <data name="label21.ToolTip" xml:space="preserve">
+    <value>Виберіть, для яких сузір’їв приймач виводить поправки. Більше сузір’їв призводить до вищої швидкості передачі даних.
+
+Choose what constellations the receiver outputs corrections for. More constellations result in a higher data rate.</value>
+  </data>
+  <data name="chk_septentriogalileo.Text" xml:space="preserve">
+    <value>Галілей / Galileo</value>
+  </data>
+  <data name="chk_septentriogalileo.ToolTip" xml:space="preserve">
+    <value>Перемкнути вихід повідомлень Galileo RTCM. / Toggle output of Galileo RTCM messages.</value>
+  </data>
+  <data name="chk_septentriobeidou.Text" xml:space="preserve">
+    <value>BeiDou</value>
+  </data>
+  <data name="chk_septentriobeidou.ToolTip" xml:space="preserve">
+    <value>Перемкнути вихід повідомлень BeiDou RTCM. / Toggle output of BeiDou RTCM messages.</value>
+  </data>
+  <data name="chk_septentrioglonass.Text" xml:space="preserve">
+    <value>ГЛОНАСС / GLONASS</value>
+  </data>
+  <data name="chk_septentrioglonass.ToolTip" xml:space="preserve">
+    <value>Перемкнути вихід повідомлень GLONASS RTCM. / Toggle output of GLONASS RTCM messages.</value>
+  </data>
+  <data name="chk_septentriogps.Text" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="chk_septentriogps.ToolTip" xml:space="preserve">
+    <value>Перемкнути вихід повідомлень GPS RTCM. / Toggle output of GPS RTCM messages.</value>
+  </data>
+  <data name="button_septentriortcminterval.Text" xml:space="preserve">
+    <value>Встановити інтервал / Set Interval</value>
+  </data>
+  <data name="label20.Text" xml:space="preserve">
+    <value>Інтервал повідомлень RTCM (с) / RTCM Message Interval (s)</value>
+  </data>
+  <data name="label20.ToolTip" xml:space="preserve">
+    <value>Виберіть частоту виведення повідомлень RTCM приймачем. Менші значення призводять до вищої швидкості передачі даних.
+
+Choose how often RTCM messages are output by the receiver. Lower values result in a higher data rate.</value>
+  </data>
+  <data name="label19.Text" xml:space="preserve">
+    <value>Кількість повідомлень RTCM / RTCM Message Amount</value>
+  </data>
+  <data name="label19.ToolTip" xml:space="preserve">
+    <value>Виберіть кількість деталей у повідомленнях RTCM. Вищі значення призводять до вищої швидкості передачі даних.
+
+Choose the amount of detail in the RTCM messages. Higher values result in a higher data rate.</value>
+  </data>
+  <data name="cmb_septentriortcmamount.Items" xml:space="preserve">
+    <value>Полегшений / Lite</value>
+  </data>
+  <data name="cmb_septentriortcmamount.Items1" xml:space="preserve">
+    <value>Базовий / Basic</value>
+  </data>
+  <data name="cmb_septentriortcmamount.Items2" xml:space="preserve">
+    <value>Повний / Full</value>
+  </data>
+  <data name="chk_septentriofixedposition.Text" xml:space="preserve">
+    <value>Фіксована позиція / Fixed Position</value>
+  </data>
+  <data name="chk_septentriofixedposition.ToolTip" xml:space="preserve">
+    <value>Введіть фіксоване положення для антени базової станції замість того, щоб дозволяти приймачу визначати його автоматично. Це може покращити точність виправлень.
+
+Enter a fixed position for the base station antenna instead of letting the receiver determine it automatically. This can improve the precision of the corrections.
+</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>Відношення (WGS84) / Atitude (WGS84)</value>
+  </data>
+  <data name="label17.Text" xml:space="preserve">
+    <value>Довгота (WGS84) / Longitude (WGS84)</value>
+  </data>
+  <data name="label18.Text" xml:space="preserve">
+    <value>Висота (м) / Altitude (m)</value>
+  </data>
+  <data name="button_septentriosetposition.Text" xml:space="preserve">
+    <value>Встановити позицію / Set Position</value>
+  </data>
+  <data name="but_restartsvin.Text" xml:space="preserve">
+    <value>Перезапустіть / Restart</value>
+  </data>
+  <data name="but_restartsvin.ToolTip" xml:space="preserve">
+    <value>Використовується для збереження поточного положення базової станції під час зйомки / Used to save the current base station positon as surveyed</value>
+  </data>
+  <data name="chk_m8p_130p.Text" xml:space="preserve">
+    <value>M8P fw 130+/F9P</value>
+  </data>
+  <data name="chk_m8p_130p.ToolTip" xml:space="preserve">
+    <value>Якщо на базі та ровері встановлено прошивку ublox 1.30 або новішої версії, поставте прапорець у цьому полі / If you base and rover both have ublox firmware 1.30 or above, tick this box</value>
+  </data>
+  <data name="but_save_basepos.Text" xml:space="preserve">
+    <value>Зберегти поточну позицію / Save Current Position</value>
+  </data>
+  <data name="but_save_basepos.ToolTip" xml:space="preserve">
+    <value>Використовується для збереження поточного положення базової станції під час зйомки / Used to save the current base station positon as surveyed</value>
+  </data>
+  <data name="Lat.HeaderText" xml:space="preserve">
+    <value>Lat/ECEFX</value>
+  </data>
+  <data name="Long.HeaderText" xml:space="preserve">
+    <value>Довгий/ECEFY / Long/ECEFY</value>
+  </data>
+  <data name="Alt.HeaderText" xml:space="preserve">
+    <value>Alt/ECEFZ</value>
+  </data>
+  <data name="BaseName1.HeaderText" xml:space="preserve">
+    <value>Ім'я / Name</value>
+  </data>
+  <data name="Use.HeaderText" xml:space="preserve">
+    <value>використання / Use</value>
+  </data>
+  <data name="Delete.HeaderText" xml:space="preserve">
+    <value>Видалити / Delete</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>час(и) / Time(s)</value>
+  </data>
+  <data name="txt_surveyinAcc.ToolTip" xml:space="preserve">
+    <value>Тригер точності опитування. має бути нижче цього / Survey in accuracy trigger. must get bellow this</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Опитування в рахунках (м) / SurveyIn Acc(m)</value>
+  </data>
+  <data name="label1.ToolTip" xml:space="preserve">
+    <value>Для завершення опитування мають відповідати як точність, так і тривалість
+тобто точність менше 2 м і більше 60 секунд спостережень
+
+Both accuracy and duration must be meet in order for the survey in to complete
+ie less than 2 m accuracy, and Greater than 60 seconds of observations</value>
+  </data>
+  <data name="txt_surveyinDur.ToolTip" xml:space="preserve">
+    <value>Опитування за мінімальний час. Має бути більше цього числа / Survey in minimum time. Must be larger than this number</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>Опитування В / Survey In</value>
   </data>
   <data name="label10.ToolTip" xml:space="preserve">
     <value>Опитування в інформації
-Valid: це опитування дійсне
-Ingress: на даний момент ми проводимо опитування на нашій позиції
-тривалість: кількість секунд, яку ми опитували в
-Одержимо: кількість обстеження використовується в нашому опитуванні в
-акци: поточна точність опитувань в точці
+Дійсний: опитування дійсне
+Виконується: чи ми наразі проводимо опитування на нашій позиції?
+Тривалість: кількість секунд, протягом яких ми проводили опитування
+Obs: кількість спостережень, використаних у нашому опитуванні в
+Acc: поточна точність нашого опитування
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
 </value>
   </data>
-  <data name="chk_ubloxautoconfig.ToolTip" xml:space="preserve">
-    <value>Автоматично конфігурувати ublox m8p</value>
+  <data name="label7.Text" xml:space="preserve">
+    <value>Опитування В / Survey In</value>
+  </data>
+  <data name="label7.ToolTip" xml:space="preserve">
+    <value>Опитування в інформації
+Дійсний: опитування дійсне
+Виконується: чи ми наразі проводимо опитування на нашій позиції?
+Тривалість: кількість секунд, протягом яких ми проводили опитування
+Obs: кількість спостережень, використаних у нашому опитуванні в
+Acc: поточна точність нашого опитування
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
+</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Опитування В / Survey In</value>
+  </data>
+  <data name="label9.ToolTip" xml:space="preserve">
+    <value>Опитування в інформації
+Дійсний: опитування дійсне
+Виконується: чи ми наразі проводимо опитування на нашій позиції?
+Тривалість: кількість секунд, протягом яких ми проводили опитування
+Obs: кількість спостережень, використаних у нашому опитуванні в
+Acc: поточна точність нашого опитування
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
+</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Опитування В / Survey In</value>
   </data>
   <data name="label8.ToolTip" xml:space="preserve">
     <value>Опитування в інформації
-Valid: це опитування дійсне
-Ingress: на даний момент ми проводимо опитування на нашій позиції
-тривалість: кількість секунд, яку ми опитували в
-Одержимо: кількість обстеження використовується в нашому опитуванні в
-акци: поточна точність опитувань в точці
+Дійсний: опитування дійсне
+Виконується: чи ми наразі проводимо опитування на нашій позиції?
+Тривалість: кількість секунд, протягом яких ми проводили опитування
+Obs: кількість спостережень, використаних у нашому опитуванні в
+Acc: поточна точність нашого опитування
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
 </value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Опитування В / Survey In</value>
+  </data>
+  <data name="groupBox_autoconfig.Text" xml:space="preserve">
+    <value>Параметри автоматичної конфігурації / Automatic Config Options</value>
+  </data>
+  <data name="chk_sendgga.Text" xml:space="preserve">
+    <value>Надіслати NTRIP GGA? (VRS/Smart) / Send NTRIP GGA? (VRS/Smart)</value>
+  </data>
+  <data name="chk_sendgga.ToolTip" xml:space="preserve">
+    <value>Це залежить від версії мікропрограми, яка встановлена на вашому автопілоті, якщо можливо, залиште її ввімкненою, оскільки нові повідомлення обробляють пошкодження даних набагато краще
+
+This depends on the version of Firmware that is on your autopilot, if posible leave it enabled, as the newer message handles data curruption alot better</value>
+  </data>
+  <data name="check_sendntripv1.Text" xml:space="preserve">
+    <value>Надіслати протокол NTRIP v1.0? / Send NTRIP protocol v1.0 ?</value>
+  </data>
+  <data name="check_sendntripv1.ToolTip" xml:space="preserve">
+    <value>Деякі старіші кастери NTRIP, такі як RTKLIB, не дозволяють протокол NTRIP v2.0. Поставте прапорець, щоб повернутися до протоколу v1.0
+
+Some older NTRIP casters, such as RTKLIB, don't allow NTRIP protocol v2.0. Check the box to get back on Protocol v1.0</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Швидкість вхідних даних / Input data rate</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Швидкість вихідних даних / Output data rate</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>База RTCM / RTCM Base </value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>Переглянуті повідомлення / Messages Seen</value>
+  </data>
+  <data name="labelmsgseen.Text" xml:space="preserve">
+    <value>rtcm0000
+rtcm0000</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>База / Base</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>GPS / Gps</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>Глонасс / Glonass</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>Галілей / Galileo</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>Бейдоу / Beidou</value>
+  </data>
+  <data name="groupBox2.Text" xml:space="preserve">
+    <value>RTCM</value>
+  </data>
+  <data name="groupBox3.Text" xml:space="preserve">
+    <value>Статус посилання / Link Status</value>
+  </data>
+  <data name="comboBoxConfigType.Items" xml:space="preserve">
+    <value>UBlox M8P/F9P</value>
+  </data>
+  <data name="comboBoxConfigType.Items1" xml:space="preserve">
+    <value>Septentrio</value>
+  </data>
+  <data name="comboBoxConfigType.Items2" xml:space="preserve">
+    <value>Unicore UM982</value>
+  </data>
+  <data name="BUT_connect.Text" xml:space="preserve">
+    <value>Підключитися / Connect</value>
   </data>
 </root>

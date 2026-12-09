@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CHK_rotate.Text" xml:space="preserve">
+    <value>Поворот с каждой точкой данных / Rotate with each data point</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Цельтесь в белые точки.
+Пожалуйста, направьте автопилот на север и поверните его вокруг.
+ось тангажа до уровня.
+тогда
+Поверните автопилот на 90 градусов и вращайте вокруг
+Прокатите ось до уровня.
+
+Этот метод должен поразить каждую белую точку.
+
+Aim for the White dots.
+Please point the autopilot north, and rotate around
+the pitch axis until level.
+then
+Turn the autopilot 90 degrees, and rotate around the
+roll axis until level.
+
+This method should hit every white dot.</value>
+  </data>
+  <data name="chk_auto.Text" xml:space="preserve">
+    <value>Использовать автоматическое принятие / Use Auto Accept</value>
+  </data>
+</root>

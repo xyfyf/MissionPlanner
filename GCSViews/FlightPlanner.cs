@@ -63,6 +63,100 @@ namespace MissionPlanner.GCSViews
         {
             InitializeComponent();
             Init();
+            if (BilingualCatalog.Enabled) ApplyBilingualPlannerLayout();
+        }
+
+        private void ApplyBilingualPlannerLayout()
+        {
+            panelAction.Width = 244;
+            flowLayoutPanel1.Dock = DockStyle.Fill;
+            flowLayoutPanel1.FlowDirection = FlowDirection.TopDown;
+            flowLayoutPanel1.WrapContents = false;
+            flowLayoutPanel1.AutoScroll = true;
+            foreach (var section in new[] { panel2, panel3, panel5 })
+            {
+                section.Width = 222;
+                int y = 6;
+                foreach (Control item in section.Controls.Cast<Control>().OrderBy(c => c.Top).ThenBy(c => c.Left).ToArray())
+                {
+                    item.Dock = DockStyle.None;
+                    item.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+                    item.AutoSize = false;
+                    item.Left = 6;
+                    item.Top = y;
+                    item.Width = 208;
+                    item.Height = item is ComboBox ? 25 : item is ProgressBar ? 18 : 36;
+                    y += item.Height + 6;
+                }
+                section.Height = y;
+            }
+            panel4.Width = 222;
+            coords1.Width = 216;
+            panel1.Width = 222;
+            label4.SetBounds(6, 4, 208, 32);
+            label4.AutoSize = false;
+            var captions = new[] { Label1, label2, label3 };
+            var fields = new[] { TXT_homelat, TXT_homelng, TXT_homealt };
+            for (int i = 0; i < captions.Length; i++)
+            {
+                captions[i].AutoSize = false;
+                captions[i].SetBounds(6, 40 + i * 38, 90, 34);
+                fields[i].SetBounds(100, 44 + i * 38, 114, 24);
+            }
+            panel1.Height = 158;
+            Commands.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            Commands.ColumnHeadersDefaultCellStyle.WrapMode = DataGridViewTriState.True;
+            Commands.RowTemplate.MinimumHeight = 30;
+            foreach (DataGridViewColumn column in Commands.Columns)
+                if (column is DataGridViewTextBoxColumn) column.MinimumWidth = 72;
+            Command.MinimumWidth = 260;
+            Command.Width = 300;
+            var toolbar = new FlowLayoutPanel
+            {
+                Name = "bilingualMissionToolbar", Dock = DockStyle.Top, AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink, WrapContents = true, Padding = new Padding(4)
+            };
+            AddMissionField(toolbar, LBL_WPRad, TXT_WPRad);
+            AddMissionField(toolbar, label5, TXT_loiterrad);
+            AddMissionField(toolbar, LBL_defalutalt, TXT_DefaultAlt);
+            AddMissionField(toolbar, new Label { Text = BilingualCatalog.Translate("Altitude reference") }, CMB_altmode);
+            AddMissionField(toolbar, label17, TXT_altwarn);
+            foreach (var option in new Control[] { CHK_verifyheight, chk_usemavftp, BUT_Add, BUT_verifyheight })
+            {
+                option.Dock = DockStyle.None;
+                option.AutoSize = false;
+                option.Size = new Size(160, 52);
+                option.Margin = new Padding(4, 6, 4, 6);
+                toolbar.Controls.Add(option);
+            }
+            Commands.Dock = DockStyle.Fill;
+            panelWaypoints.Controls.Add(toolbar);
+            Commands.BringToFront();
+            panelWaypoints.Height = 300;
+            toolbar.SizeChanged += (s, e) =>
+            {
+                if (panelWaypoints.Height > 30)
+                    panelWaypoints.Height = Math.Max(240, toolbar.Height + 160);
+            };
+            Commands.CellToolTipTextNeeded += (s, e) =>
+            {
+                if (e.ColumnIndex == Command.Index && e.RowIndex >= 0)
+                    e.ToolTipText = BilingualCatalog.Translate(Commands.Rows[e.RowIndex].Cells[e.ColumnIndex].Value as string);
+            };
+        }
+
+        private static void AddMissionField(FlowLayoutPanel toolbar, Label caption, Control input)
+        {
+            var group = new Panel { Size = new Size(146, 70), Margin = new Padding(4) };
+            caption.AutoSize = false;
+            caption.Dock = DockStyle.Top;
+            caption.Height = 38;
+            caption.MaximumSize = Size.Empty;
+            input.Dock = DockStyle.Bottom;
+            input.Height = 26;
+            group.Controls.Add(input);
+            group.Controls.Add(caption);
+            toolbar.Controls.Add(group);
         }
 
 
@@ -2345,7 +2439,7 @@ namespace MissionPlanner.GCSViews
             {
                 if (cmdParamNames.ContainsKey(command))
                     for (int i = 1; i <= 7; i++)
-                        Commands.Columns[i].HeaderText = cmdParamNames[command][i - 1];
+                        Commands.Columns[i].HeaderText = BilingualCatalog.Translate(cmdParamNames[command][i - 1]);
                 else
                     for (int i = 1; i <= 7; i++)
                         Commands.Columns[i].HeaderText = "setme";
@@ -2668,6 +2762,10 @@ namespace MissionPlanner.GCSViews
                 ((ComboBox) e.Control).SelectionChangeCommitted += Commands_SelectionChangeCommitted;
                 ((ComboBox) e.Control).ForeColor = Color.White;
                 ((ComboBox) e.Control).BackColor = Color.FromArgb(0x43, 0x44, 0x45);
+                temp.DrawMode = DrawMode.Normal;
+                int widest = temp.Items.Cast<object>().Select(item => TextRenderer.MeasureText(
+                    temp.GetItemText(item), temp.Font).Width).DefaultIfEmpty(temp.Width).Max();
+                temp.DropDownWidth = Math.Max(temp.Width, Math.Min(680, widest + SystemInformation.VerticalScrollBarWidth + 24));
                 Debug.WriteLine("Setting event handle");
             }
         }
@@ -2684,7 +2782,7 @@ namespace MissionPlanner.GCSViews
             try
             {
                 selectedrow = e.RowIndex;
-                string option = Commands[Command.Index, selectedrow].EditedFormattedValue.ToString();
+                string option = Commands[Command.Index, selectedrow].Value as string ?? "UNKNOWN";
                 string cmd;
                 try
                 {
@@ -2808,18 +2906,19 @@ namespace MissionPlanner.GCSViews
 
         private void Commands_SelectionChangeCommitted(object sender, EventArgs e)
         {
+            var command = ((ComboBox)sender).SelectedValue as string ?? "UNKNOWN";
             // update row headers
             ((ComboBox) sender).ForeColor = Color.White;
-            ChangeColumnHeader(((ComboBox) sender).Text);
+            ChangeColumnHeader(command);
                 try
             {
                 //Put cmdID to a TAG, in case user delete the command from the list and it must change back to UNKNOWN
-                if (((ComboBox)sender).Text != "UNKNOWN")
+                if (command != "UNKNOWN")
                 {
-                    Commands.Rows[selectedrow].Cells[Command.Index].Tag = getCmdID(((ComboBox)sender).Text);
+                    Commands.Rows[selectedrow].Cells[Command.Index].Tag = getCmdID(command);
                 }
                 // default takeoff to non 0 alt
-                if (((ComboBox) sender).Text == "TAKEOFF")
+                if (command == "TAKEOFF")
                 {
                     if (Commands.Rows[selectedrow].Cells[Alt.Index].Value != null &&
                         Commands.Rows[selectedrow].Cells[Alt.Index].Value.ToString() == "0")
@@ -2835,21 +2934,21 @@ namespace MissionPlanner.GCSViews
                 }
 
                 // default land to 0
-                if (((ComboBox) sender).Text == "LAND")
+                if (command == "LAND")
                 {
                     if (Commands.Rows[selectedrow].Cells[Alt.Index].Value != null)
                         Commands.Rows[selectedrow].Cells[Alt.Index].Value = "0";
                 }
 
                 // default to take shot
-                if (((ComboBox) sender).Text == "DO_DIGICAM_CONTROL")
+                if (command == "DO_DIGICAM_CONTROL")
                 {
                     if (Commands.Rows[selectedrow].Cells[Lat.Index].Value != null &&
                         Commands.Rows[selectedrow].Cells[Lat.Index].Value.ToString() == "0")
                         Commands.Rows[selectedrow].Cells[Lat.Index].Value = (1).ToString();
                 }
 
-                if (((ComboBox) sender).Text == "UNKNOWN")
+                if (command == "UNKNOWN")
                 {
                     string cmdid = "-1";
                     if (InputBox.Show("Mavlink ID", "Please enter the command ID", ref cmdid) == DialogResult.OK)
@@ -7509,7 +7608,11 @@ Column 1: Field type (RALLY is the only one at the moment -- may have RALLY_LAND
 
             cmds.Add("UNKNOWN");
 
-            Command.DataSource = cmds;
+            // Let the native combo render localized captions while every cell keeps its raw MAV_CMD key.
+            Command.DataSource = cmds.Select(command => new KeyValuePair<string, string>(
+                command, BilingualCatalog.Translate(command))).ToList();
+            Command.DisplayMember = "Value";
+            Command.ValueMember = "Key";
 
             log.InfoFormat("Command item count {0} orig list {1}", Command.Items.Count, cmds.Count);
 

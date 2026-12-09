@@ -326,6 +326,7 @@ namespace MissionPlanner.Utilities
                 return;
 
             ApplyTheme(control, 0);
+            BilingualLayout.Apply(control);
         }
 
 

@@ -1,0 +1,350 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="lbl_status1.Text" xml:space="preserve">
+    <value>9999 比特/秒 / 9999 bps</value>
+  </data>
+  <data name="chk_rtcmmsg.Text" xml:space="preserve">
+    <value>注入味精类型 / Inject MSG Type</value>
+  </data>
+  <data name="chk_rtcmmsg.ToolTip" xml:space="preserve">
+    <value>这取决于自动驾驶仪上的固件版本，如果可能，请将其保留为启用状态，因为较新的消息可以更好地处理数据损坏
+
+This depends on the version of Firmware that is on your autopilot, if posible leave it enabled, as the newer message handles data curruption alot better</value>
+  </data>
+  <data name="lbl_svin.Text" xml:space="preserve">
+    <value>调查中 / Survey In</value>
+  </data>
+  <data name="lbl_svin.ToolTip" xml:space="preserve">
+    <value>信息调查
+有效：调查是否有效
+InProgress：我们目前正在测量我们的位置吗？
+持续时间：我们调查的秒数
+观测值：我们的调查中使用的观测值数量
+Acc：我们调查的当前准确度
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
+</value>
+  </data>
+  <data name="chk_autoconfig.Text" xml:space="preserve">
+    <value>自动配置接收器 / Automatically Configure Receiver</value>
+  </data>
+  <data name="chk_autoconfig.ToolTip" xml:space="preserve">
+    <value>自动配置连接到所选端口的接收器以输出校正消息。
+
+Automatically configure the receiver attached to the selected port to output correction messages.</value>
+  </data>
+  <data name="label22.Text" xml:space="preserve">
+    <value>连接时，接收器将开始“勘测”以确定 GPS 精确位置。
+当 RTCM 基地位置不再发生变化时，勘测结束。
+根据位置和信号，可能需要几分钟
+
+调查完成后，您就可以开始了。
+
+At connect the receiver  will start a “survey-in” to determine the GPS precision location.
+The survey-in is finished when the RTCM Base location is no longer changing.
+Based on the location and signal it could take a couple minutes
+
+Once the survey is completed, you are ready to go.
+</value>
+  </data>
+  <data name="label21.Text" xml:space="preserve">
+    <value>RTCM 星座使用 / RTCM Constellation Usage</value>
+  </data>
+  <data name="label21.ToolTip" xml:space="preserve">
+    <value>选择接收器输出校正的星座。更多星座导致更高的数据速率。
+
+Choose what constellations the receiver outputs corrections for. More constellations result in a higher data rate.</value>
+  </data>
+  <data name="chk_septentriogalileo.Text" xml:space="preserve">
+    <value>伽利略 / Galileo</value>
+  </data>
+  <data name="chk_septentriogalileo.ToolTip" xml:space="preserve">
+    <value>切换 Galileo RTCM 消息的输出。 / Toggle output of Galileo RTCM messages.</value>
+  </data>
+  <data name="chk_septentriobeidou.Text" xml:space="preserve">
+    <value>北斗 / BeiDou</value>
+  </data>
+  <data name="chk_septentriobeidou.ToolTip" xml:space="preserve">
+    <value>切换北斗 RTCM 消息的输出。 / Toggle output of BeiDou RTCM messages.</value>
+  </data>
+  <data name="chk_septentrioglonass.Text" xml:space="preserve">
+    <value>格洛纳斯 / GLONASS</value>
+  </data>
+  <data name="chk_septentrioglonass.ToolTip" xml:space="preserve">
+    <value>切换 GLONASS RTCM 消息的输出。 / Toggle output of GLONASS RTCM messages.</value>
+  </data>
+  <data name="chk_septentriogps.Text" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="chk_septentriogps.ToolTip" xml:space="preserve">
+    <value>切换 GPS RTCM 消息的输出。 / Toggle output of GPS RTCM messages.</value>
+  </data>
+  <data name="button_septentriortcminterval.Text" xml:space="preserve">
+    <value>设置间隔 / Set Interval</value>
+  </data>
+  <data name="label20.Text" xml:space="preserve">
+    <value>RTCM 消息间隔（秒） / RTCM Message Interval (s)</value>
+  </data>
+  <data name="label20.ToolTip" xml:space="preserve">
+    <value>选择接收器输出 RTCM 消息的频率。较低的值会导致较高的数据速率。
+
+Choose how often RTCM messages are output by the receiver. Lower values result in a higher data rate.</value>
+  </data>
+  <data name="label19.Text" xml:space="preserve">
+    <value>RTCM 消息量 / RTCM Message Amount</value>
+  </data>
+  <data name="label19.ToolTip" xml:space="preserve">
+    <value>选择 RTCM 消息中的详细信息量。值越高，数据速率越高。
+
+Choose the amount of detail in the RTCM messages. Higher values result in a higher data rate.</value>
+  </data>
+  <data name="cmb_septentriortcmamount.Items" xml:space="preserve">
+    <value>精简版 / Lite</value>
+  </data>
+  <data name="cmb_septentriortcmamount.Items1" xml:space="preserve">
+    <value>基础 / Basic</value>
+  </data>
+  <data name="cmb_septentriortcmamount.Items2" xml:space="preserve">
+    <value>满 / Full</value>
+  </data>
+  <data name="chk_septentriofixedposition.Text" xml:space="preserve">
+    <value>固定位置 / Fixed Position</value>
+  </data>
+  <data name="chk_septentriofixedposition.ToolTip" xml:space="preserve">
+    <value>输入基站天线的固定位置，而不是让接收器自动确定它。这可以提高校正的精度。
+
+Enter a fixed position for the base station antenna instead of letting the receiver determine it automatically. This can improve the precision of the corrections.
+</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>姿态 (WGS84) / Atitude (WGS84)</value>
+  </data>
+  <data name="label17.Text" xml:space="preserve">
+    <value>经度 (WGS84) / Longitude (WGS84)</value>
+  </data>
+  <data name="label18.Text" xml:space="preserve">
+    <value>海拔高度（米） / Altitude (m)</value>
+  </data>
+  <data name="button_septentriosetposition.Text" xml:space="preserve">
+    <value>设置位置 / Set Position</value>
+  </data>
+  <data name="but_restartsvin.Text" xml:space="preserve">
+    <value>重新启动 / Restart</value>
+  </data>
+  <data name="but_restartsvin.ToolTip" xml:space="preserve">
+    <value>用于保存当前测量的基站位置 / Used to save the current base station positon as surveyed</value>
+  </data>
+  <data name="chk_m8p_130p.Text" xml:space="preserve">
+    <value>M8P固件130+/F9P / M8P fw 130+/F9P</value>
+  </data>
+  <data name="chk_m8p_130p.ToolTip" xml:space="preserve">
+    <value>如果您的基站和流动站都有 ublox 固件 1.30 或更高版本，请勾选此框 / If you base and rover both have ublox firmware 1.30 or above, tick this box</value>
+  </data>
+  <data name="but_save_basepos.Text" xml:space="preserve">
+    <value>保存当前位置 / Save Current Position</value>
+  </data>
+  <data name="but_save_basepos.ToolTip" xml:space="preserve">
+    <value>用于保存当前测量的基站位置 / Used to save the current base station positon as surveyed</value>
+  </data>
+  <data name="Lat.HeaderText" xml:space="preserve">
+    <value>纬度/ECEFX / Lat/ECEFX</value>
+  </data>
+  <data name="Long.HeaderText" xml:space="preserve">
+    <value>长/ECEFY / Long/ECEFY</value>
+  </data>
+  <data name="Alt.HeaderText" xml:space="preserve">
+    <value>替代/ECEFZ / Alt/ECEFZ</value>
+  </data>
+  <data name="BaseName1.HeaderText" xml:space="preserve">
+    <value>名称 / Name</value>
+  </data>
+  <data name="Use.HeaderText" xml:space="preserve">
+    <value>使用 / Use</value>
+  </data>
+  <data name="Delete.HeaderText" xml:space="preserve">
+    <value>删除 / Delete</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>时间 / Time(s)</value>
+  </data>
+  <data name="txt_surveyinAcc.ToolTip" xml:space="preserve">
+    <value>准确性触发调查。必须低于这个 / Survey in accuracy trigger. must get bellow this</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>测量 Acc(m) / SurveyIn Acc(m)</value>
+  </data>
+  <data name="label1.ToolTip" xml:space="preserve">
+    <value>准确性和持续时间必须满足才能完成调查
+即精度小于 2 m，且观测时间大于 60 秒
+
+Both accuracy and duration must be meet in order for the survey in to complete
+ie less than 2 m accuracy, and Greater than 60 seconds of observations</value>
+  </data>
+  <data name="txt_surveyinDur.ToolTip" xml:space="preserve">
+    <value>以最短的时间进行调查。必须大于这个数字 / Survey in minimum time. Must be larger than this number</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>调查中 / Survey In</value>
+  </data>
+  <data name="label10.ToolTip" xml:space="preserve">
+    <value>信息调查
+有效：调查是否有效
+InProgress：我们目前正在测量我们的位置吗？
+持续时间：我们调查的秒数
+观测值：我们的调查中使用的观测值数量
+Acc：我们调查的当前准确度
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
+</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>调查中 / Survey In</value>
+  </data>
+  <data name="label7.ToolTip" xml:space="preserve">
+    <value>信息调查
+有效：调查是否有效
+InProgress：我们目前正在测量我们的位置吗？
+持续时间：我们调查的秒数
+观测值：我们的调查中使用的观测值数量
+Acc：我们调查的当前准确度
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
+</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>调查中 / Survey In</value>
+  </data>
+  <data name="label9.ToolTip" xml:space="preserve">
+    <value>信息调查
+有效：调查是否有效
+InProgress：我们目前正在测量我们的位置吗？
+持续时间：我们调查的秒数
+观测值：我们的调查中使用的观测值数量
+Acc：我们调查的当前准确度
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
+</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>调查中 / Survey In</value>
+  </data>
+  <data name="label8.ToolTip" xml:space="preserve">
+    <value>信息调查
+有效：调查是否有效
+InProgress：我们目前正在测量我们的位置吗？
+持续时间：我们调查的秒数
+观测值：我们的调查中使用的观测值数量
+Acc：我们调查的当前准确度
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
+</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>调查中 / Survey In</value>
+  </data>
+  <data name="groupBox_autoconfig.Text" xml:space="preserve">
+    <value>自动配置选项 / Automatic Config Options</value>
+  </data>
+  <data name="chk_sendgga.Text" xml:space="preserve">
+    <value>发送 NTRIP GGA？ （VRS/智能） / Send NTRIP GGA? (VRS/Smart)</value>
+  </data>
+  <data name="chk_sendgga.ToolTip" xml:space="preserve">
+    <value>这取决于自动驾驶仪上的固件版本，如果可能，请将其保留为启用状态，因为较新的消息可以更好地处理数据损坏
+
+This depends on the version of Firmware that is on your autopilot, if posible leave it enabled, as the newer message handles data curruption alot better</value>
+  </data>
+  <data name="check_sendntripv1.Text" xml:space="preserve">
+    <value>发送 NTRIP 协议 v1.0 ？ / Send NTRIP protocol v1.0 ?</value>
+  </data>
+  <data name="check_sendntripv1.ToolTip" xml:space="preserve">
+    <value>一些较旧的 NTRIP 脚轮（例如 RTKLIB）不允许 NTRIP 协议 v2.0。选中该框以返回协议 v1.0
+
+Some older NTRIP casters, such as RTKLIB, don't allow NTRIP protocol v2.0. Check the box to get back on Protocol v1.0</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>输入数据速率 / Input data rate</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>输出数据率 / Output data rate</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>RTCM基地 / RTCM Base </value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>已看到的消息 / Messages Seen</value>
+  </data>
+  <data name="labelmsgseen.Text" xml:space="preserve">
+    <value>rtcm0000
+rtcm0000</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>基地 / Base</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>全球定位系统 / Gps</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>格洛纳斯 / Glonass</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>伽利略 / Galileo</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>北斗 / Beidou</value>
+  </data>
+  <data name="groupBox2.Text" xml:space="preserve">
+    <value>RTCM</value>
+  </data>
+  <data name="groupBox3.Text" xml:space="preserve">
+    <value>链接状态 / Link Status</value>
+  </data>
+  <data name="comboBoxConfigType.Items" xml:space="preserve">
+    <value>UBlox M8P/F9P</value>
+  </data>
+  <data name="comboBoxConfigType.Items1" xml:space="preserve">
+    <value>塞彭特里奥 / Septentrio</value>
+  </data>
+  <data name="comboBoxConfigType.Items2" xml:space="preserve">
+    <value>和芯UM982 / Unicore UM982</value>
+  </data>
+  <data name="BUT_connect.Text" xml:space="preserve">
+    <value>连接 / Connect</value>
+  </data>
+</root>

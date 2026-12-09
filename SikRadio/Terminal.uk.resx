@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="textBox1.Text" xml:space="preserve">
+    <value>ATI - версія шоу радіо 
+ATI2 - показати тип плати 
+ATI3 - показує частоту плати 
+ATI4 - показати версію плати 
+ATI5 - показує всі налаштовані користувачем параметри EEPROM 
+ATI6 - відображення звіту про синхронізацію TDM 
+ATI7 - відображення звіту про сигнал RSSI 
+ATO - вихід з командного режиму AT 
+ATSn? - відображати номер радіопараметра 'n' 
+ATSn=X - встановити номер радіопараметра 'n' на 'X' 
+ATZ - перезавантаження магнітоли 
+AT&amp;W - запис поточних параметрів в EEPROM 
+AT&amp;F - скидання всіх параметрів до заводських 
+AT&amp;T=RSSI - увімкнути звіт про налагодження RSSI 
+AT&amp;T=TDM - увімкнути звіт про налагодження TDM 
+AT&amp;T - вимкнути звіти про налагодження
+
+ATI - show radio version 
+ATI2 - show board type 
+ATI3 - show board frequency 
+ATI4 - show board version 
+ATI5 - show all user settable EEPROM parameters 
+ATI6 - display TDM timing report 
+ATI7 - display RSSI signal report 
+ATO - exit AT command mode 
+ATSn? - display radio parameter number 'n' 
+ATSn=X - set radio parameter number 'n' to 'X' 
+ATZ - reboot the radio 
+AT&amp;W - write current parameters to EEPROM 
+AT&amp;F - reset all parameters to factory default 
+AT&amp;T=RSSI - enable RSSI debug reporting 
+AT&amp;T=TDM - enable TDM debug reporting 
+AT&amp;T - disable debug reporting 
+</value>
+  </data>
+</root>

@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="backstageViewPageaccel.Text" xml:space="preserve">
+    <value>Калибровка ускорения / Accel Calibration</value>
+  </data>
+  <data name="backstageViewPageInitialParams.Text" xml:space="preserve">
+    <value>Начальный параметр настройки / Initial Tune Parameter</value>
+  </data>
+  <data name="backstageViewPageairspeed.Text" xml:space="preserve">
+    <value>Скорость полета / Airspeed</value>
+  </data>
+  <data name="backstageViewPageAntTrack.Text" xml:space="preserve">
+    <value>Антенный трекер / Antenna tracker</value>
+  </data>
+  <data name="backstageViewPagebatmon.Text" xml:space="preserve">
+    <value>Монитор батареи / Battery Monitor</value>
+  </data>
+  <data name="backstageViewPageBatt2.Text" xml:space="preserve">
+    <value>Монитор батареи 2 / Battery Monitor 2</value>
+  </data>
+  <data name="backstageViewPagecompass.Text" xml:space="preserve">
+    <value>Компас / Compass</value>
+  </data>
+  <data name="backstageViewPagecompassmot.Text" xml:space="preserve">
+    <value>Компас/Калибровка двигателя / Compass/Motor Calib</value>
+  </data>
+  <data name="backstageViewPageESC.Text" xml:space="preserve">
+    <value>Калибровка ЭКУ / ESC Calibration</value>
+  </data>
+  <data name="backstageViewPageESP.Text" xml:space="preserve">
+    <value>Настройка ESP8266 / ESP8266 Setup</value>
+  </data>
+  <data name="backstageViewPageflmode.Text" xml:space="preserve">
+    <value>Режимы полета / Flight Modes</value>
+  </data>
+  <data name="backstageViewPageframetype.Text" xml:space="preserve">
+    <value>Тип рамы / Frame Type</value>
+  </data>
+  <data name="backstageViewPagefs.Text" xml:space="preserve">
+    <value>Безопасный / FailSafe</value>
+  </data>
+  <data name="backstageViewPagefw.Text" xml:space="preserve">
+    <value>Установить прошивку / Install Firmware</value>
+  </data>
+  <data name="backstageViewPagefwdisabled.Text" xml:space="preserve">
+    <value>Установить прошивку / Install Firmware</value>
+  </data>
+  <data name="backstageViewPagegimbal.Text" xml:space="preserve">
+    <value>Подвес камеры / Camera Gimbal</value>
+  </data>
+  <data name="backstageViewPagehwbt.Text" xml:space="preserve">
+    <value>Настройка Bluetooth / Bluetooth Setup</value>
+  </data>
+  <data name="backstageViewPageinstfw.Text" xml:space="preserve">
+    <value>Установить прошивку / Install Firmware</value>
+  </data>
+  <data name="backstageViewPagemand.Text" xml:space="preserve">
+    <value>Обязательное оборудование / Mandatory Hardware</value>
+  </data>
+  <data name="backstageViewPageMotorTest.Text" xml:space="preserve">
+    <value>Тест двигателя / Motor Test</value>
+  </data>
+  <data name="backstageViewPageopt.Text" xml:space="preserve">
+    <value>Дополнительное оборудование / Optional Hardware</value>
+  </data>
+  <data name="backstageViewPageoptflow.Text" xml:space="preserve">
+    <value>Оптический поток / Optical Flow</value>
+  </data>
+  <data name="backstageViewPageosd.Text" xml:space="preserve">
+    <value>экранное меню / OSD</value>
+  </data>
+  <data name="backstageViewPageParachute.Text" xml:space="preserve">
+    <value>Парашют / Parachute</value>
+  </data>
+  <data name="backstageViewPagePX4Flow.Text" xml:space="preserve">
+    <value>PX4Flow</value>
+  </data>
+  <data name="backstageViewPageradio.Text" xml:space="preserve">
+    <value>Радиокалибровка / Radio Calibration</value>
+  </data>
+  <data name="backstageViewPageSikradio.Text" xml:space="preserve">
+    <value>Сик Радио / Sik Radio</value>
+  </data>
+  <data name="backstageViewPagesonar.Text" xml:space="preserve">
+    <value>Дальномер / Range Finder</value>
+  </data>
+  <data name="backstageViewPagetradheli.Text" xml:space="preserve">
+    <value>Установка вертолета / Heli Setup</value>
+  </data>
+  <data name="backstageViewPagewizard.Text" xml:space="preserve">
+    <value>Волшебник / Wizard</value>
+  </data>
+  <data name="backstageViewPageSerial.Text" xml:space="preserve">
+    <value>Последовательные порты / Serial Ports</value>
+  </data>
+</root>

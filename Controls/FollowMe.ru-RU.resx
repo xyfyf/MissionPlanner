@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="textBox1.Text" xml:space="preserve">
+    <value>Что это дает.
+1. получает текущие координаты GPS от GPS-приемника nmea.
+2. отправляет WP в управляемом режиме на точку доступа по вашему запросу. (помните, что это ограничено используемым вами GPS)
+
+Как его использовать
+1. подключиться к ап.
+2. взлет, тестовый режим работает.
+3. откройте это и выберите свой порт и скорость передачи данных для вашего GPS-приемника nmea.
+4. Теперь оно должно следовать за вами.
+ПРИМЕЧАНИЕ. Вам необходимо вручную перевести приложение в управляемый режим.
+
+What this does.
+1. gets the current gps coords from a nmea gps.
+2. sends a guided mode WP to the AP at the hz you request. (remember this is limited to the gps you are using)
+
+How to use it
+1. connect to ap.
+2. take off, test guided mode is working.
+3. open this and pick your comport, and baud rate for your nmea gps.
+4. it should now be following you.
+NOTE: you must put the ap into guided mode manually</value>
+  </data>
+</root>

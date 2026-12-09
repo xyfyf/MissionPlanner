@@ -1,0 +1,481 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="RSSI.ToolTip" xml:space="preserve">
+    <value>см. спецификацию графика RSSI в дБм. В конце цифры: 
+txe: количество ошибок передачи (например, таймауты передачи) 
+rxe: количество ошибок приема (ошибка crc, ошибка кадрирования и т. д.) 
+stx: количество переполнений последовательной передачи 
+rrx: количество переполнений при последовательном приеме 
+ecc: количество 12-битных слов, успешно исправленных кодом Голея.
+что приводит к действительному пакетному CRC
+
+see the spec for a RSSI to dBm graph. The numbers at the end are: 
+txe: number of transmit errors (eg. transmit timeouts) 
+rxe: number of receive errors (crc error, framing error etc) 
+stx: number of serial transmit overflows 
+rrx: number of serial receive overflows 
+ecc: number of 12 bit words successfully corrected by the golay code
+which result in a valid packet CRC 
+</value>
+  </data>
+  <data name="linkLabel1.Text" xml:space="preserve">
+    <value>Индикаторы состояния / Status Leds</value>
+  </data>
+  <data name="linkLabel1.ToolTip" xml:space="preserve">
+    <value>Радиостанции 3DR имеют два светодиода состояния: красный и зеленый.
+мигает зеленый светодиод – поиск другого радио 
+Зеленый светодиод горит постоянно — связь с другим радиомодулем установлена. 
+мигает красный светодиод – передача данных 
+красный светодиод горит постоянно – в режиме обновления прошивки
+
+The 3DR Radios have 2 status LEDs, one red and one green.
+green LED blinking - searching for another radio 
+green LED solid - link is established with another radio 
+red LED flashing - transmitting data 
+red LED solid - in firmware update mode</value>
+  </data>
+  <data name="RRTSCTS.ToolTip" xml:space="preserve">
+    <value>Включить или отключить аппаратное управление потоком данных / Enable or disable Hardware flow control</value>
+  </data>
+  <data name="RMAX_FREQ.ToolTip" xml:space="preserve">
+    <value>максимальная частота в кГц / maximum frequency in kHz </value>
+  </data>
+  <data name="RNUM_CHANNELS.ToolTip" xml:space="preserve">
+    <value>количество каналов со скачкообразной перестройкой частоты / number of frequency hopping channels </value>
+  </data>
+  <data name="RDUTY_CYCLE.ToolTip" xml:space="preserve">
+    <value>процент времени, в течение которого разрешена передача / the percentage of time to allow transmit</value>
+  </data>
+  <data name="RLBT_RSSI.ToolTip" xml:space="preserve">
+    <value>Порог «Слушай, прежде чем говорить» / Listen Before Talk threshold</value>
+  </data>
+  <data name="RMIN_FREQ.ToolTip" xml:space="preserve">
+    <value>минимальная частота в кГц / minimum frequency in kHz </value>
+  </data>
+  <data name="RGPO1_1R_COUT.ToolTip" xml:space="preserve">
+    <value>GPI1_1R/COUT Устанавливает GPIO 1.1 как выход R/C(PPM) / GPI1_1R/COUT Sets GPIO 1.1 as R/C(PPM) output</value>
+  </data>
+  <data name="RGPI1_1R_CIN.ToolTip" xml:space="preserve">
+    <value>GPI1_1R/CIN Устанавливает GPIO 1.1 как вход R/C(PPM) / GPI1_1R/CIN Sets GPIO 1.1 as R/C(PPM) input</value>
+  </data>
+  <data name="RSERIAL_SPEED.ToolTip" xml:space="preserve">
+    <value>Последовательная скорость передачи данных в кбит/с с округлением. Итак, 57 означает 57600.
+
+Serial baud rate in rounded kbps. So 57 means 57600. 
+</value>
+  </data>
+  <data name="RAIR_SPEED.ToolTip" xml:space="preserve">
+    <value>AIR_SPEED — это скорость передачи данных между радиостанциями в округленных кбит/с. Итак, 128 означает 128 кбит/с. Максимальное значение — 192, минимальное — 2. Я бы не рекомендовал значения ниже 16, так как время скачкообразной перестройки частоты и синхронизации TDM становится слишком большим.
+
+AIR_SPEED is the inter-radio data rate in rounded kbps. So 128 means 128kbps. Max is 192, min is 2. I would not recommend values below 16 as the frequency hopping and tdm sync times get too long. </value>
+  </data>
+  <data name="RNETID.ToolTip" xml:space="preserve">
+    <value>NETID — это 16-битный «идентификатор сети». Это используется для определения последовательности скачкообразной перестройки частоты и для идентификации пакетов, поступающих от нужного радиомодуля. Убедитесь, что вы используете другой NETID, чем кто-либо другой, использующий такое же радио в этом районе.
+
+NETID is a 16 bit 'network ID'. This is used to seed the frequency hopping sequence and to identify packets as coming from the right radio. Make sure you use a different NETID from anyone else running the same sort of radio in the area. </value>
+  </data>
+  <data name="RTXPOWER.ToolTip" xml:space="preserve">
+    <value>TXPOWER — мощность передачи в дБм. 20 дБм — это 100 мВт. Полезно установить более низкие уровни для тестирования на коротких дистанциях.
+
+TXPOWER is the transmit power in dBm. 20dBm is 100mW. It is useful to set this to lower levels for short range testing.
+</value>
+  </data>
+  <data name="RECC.ToolTip" xml:space="preserve">
+    <value>ECC предназначен для включения/выключения кода исправления ошибок Голея. По умолчанию оно выключено. Если вы включите его, то для отправки пакетов потребуется в два раза больше байтов, поэтому вы потеряете половину своей пропускной способности, но он может исправить до 3 битовых ошибок на 12 бит данных. Используйте это для больших расстояний, обычно в сочетании с более низкой скоростью передачи данных по воздуху. Декодирование Голея занимает 20 микросекунд на каждый передаваемый байт (40 микросекунд на каждый байт пользовательских данных), что означает, что вы также будете немного ограничены в ресурсах ЦП при самых высоких скоростях передачи данных. Поэтому вы обычно используете golay со скоростью 128 кбит/с или меньше.
+
+ECC is to enable/disable the golay error correcting code. It defaults to off. If you enable it then you packets take twice as many bytes to send, so you lose half your air bandwidth, but it can correct up to 3 bit errors per 12 bits of data. Use this for long range, usually in combination with a lower air data rate. The golay decode takes 20 microsecond per transmitted byte (40 microseconds per user data byte) which means you will also be a bit CPU constrained at the highest air data rates. So you usually use golay at 128kbps or less. 
+</value>
+  </data>
+  <data name="ROPPRESEND.ToolTip" xml:space="preserve">
+    <value>OPPRESEND включает/отключает «оппортунистическую повторную отправку». Если этот параметр включен, радиостанция отправит пакет дважды, если в буфере последовательного ввода меньше 256 байт. Вторая отправка помечается как повторная и отбрасывается принимающей радиостанцией, если первый пакет получен успешно. Это существенно влияет на качество связи, особенно для команд восходящей линии связи.
+
+OPPRESEND enables/disables "opportunistic resend". When enabled the radio will send a packet twice if the serial input buffer has less than 256 bytes in it. The 2nd send is marked as a resend and discarded by the receiving radio if it got the first packet OK. This makes a big difference to the link quality, especially for uplink commands. 
+</value>
+  </data>
+  <data name="RTSCTS.ToolTip" xml:space="preserve">
+    <value>Включить или отключить аппаратное управление потоком данных / Enable or disable Hardware flow control</value>
+  </data>
+  <data name="MAX_FREQ.ToolTip" xml:space="preserve">
+    <value>максимальная частота в кГц / maximum frequency in kHz </value>
+  </data>
+  <data name="NUM_CHANNELS.ToolTip" xml:space="preserve">
+    <value>количество каналов со скачкообразной перестройкой частоты / number of frequency hopping channels </value>
+  </data>
+  <data name="LBT_RSSI.ToolTip" xml:space="preserve">
+    <value>Порог «Слушай, прежде чем говорить» / Listen Before Talk threshold</value>
+  </data>
+  <data name="MIN_FREQ.ToolTip" xml:space="preserve">
+    <value>минимальная частота в кГц / minimum frequency in kHz </value>
+  </data>
+  <data name="DUTY_CYCLE.ToolTip" xml:space="preserve">
+    <value>процент времени, в течение которого разрешена передача / the percentage of time to allow transmit</value>
+  </data>
+  <data name="GPO1_1R_COUT.ToolTip" xml:space="preserve">
+    <value>GPI1_1R/COUT Устанавливает GPIO 1.1 как выход R/C(PPM) / GPI1_1R/COUT Sets GPIO 1.1 as R/C(PPM) output</value>
+  </data>
+  <data name="GPI1_1R_CIN.ToolTip" xml:space="preserve">
+    <value>GPI1_1R/CIN Устанавливает GPIO 1.1 как вход R/C(PPM) / GPI1_1R/CIN Sets GPIO 1.1 as R/C(PPM) input</value>
+  </data>
+  <data name="MAVLINK.ToolTip" xml:space="preserve">
+    <value>Мавлинк / Mavlink</value>
+  </data>
+  <data name="SERIAL_SPEED.ToolTip" xml:space="preserve">
+    <value>Последовательная скорость передачи данных в кбит/с с округлением. Итак, 57 означает 57600.
+
+Serial baud rate in rounded kbps. So 57 means 57600. 
+</value>
+  </data>
+  <data name="AIR_SPEED.ToolTip" xml:space="preserve">
+    <value>AIR_SPEED — это скорость передачи данных между радиостанциями в округленных кбит/с. Итак, 128 означает 128 кбит/с. Максимальное значение — 192, минимальное — 2. Я бы не рекомендовал значения ниже 16, так как время скачкообразной перестройки частоты и синхронизации TDM становится слишком большим.
+
+AIR_SPEED is the inter-radio data rate in rounded kbps. So 128 means 128kbps. Max is 192, min is 2. I would not recommend values below 16 as the frequency hopping and tdm sync times get too long. </value>
+  </data>
+  <data name="NETID.ToolTip" xml:space="preserve">
+    <value>NETID — это 16-битный «идентификатор сети». Это используется для определения последовательности скачкообразной перестройки частоты и для идентификации пакетов, поступающих от нужного радиомодуля. Убедитесь, что вы используете другой NETID, чем кто-либо другой, использующий такое же радио в этом районе.
+
+NETID is a 16 bit 'network ID'. This is used to seed the frequency hopping sequence and to identify packets as coming from the right radio. Make sure you use a different NETID from anyone else running the same sort of radio in the area. </value>
+  </data>
+  <data name="TXPOWER.ToolTip" xml:space="preserve">
+    <value>TXPOWER — мощность передачи в дБм. 20 дБм — это 100 мВт. Полезно установить более низкие уровни для тестирования на коротких дистанциях.
+
+TXPOWER is the transmit power in dBm. 20dBm is 100mW. It is useful to set this to lower levels for short range testing.
+</value>
+  </data>
+  <data name="ECC.ToolTip" xml:space="preserve">
+    <value>ECC предназначен для включения/выключения кода исправления ошибок Голея. По умолчанию оно выключено. Если вы включите его, то для отправки пакетов потребуется в два раза больше байтов, поэтому вы потеряете половину своей пропускной способности, но он может исправить до 3 битовых ошибок на 12 бит данных. Используйте это для больших расстояний, обычно в сочетании с более низкой скоростью передачи данных по воздуху. Декодирование Голея занимает 20 микросекунд на каждый передаваемый байт (40 микросекунд на каждый байт пользовательских данных), что означает, что вы также будете немного ограничены в ресурсах ЦП при самых высоких скоростях передачи данных. Поэтому вы обычно используете golay со скоростью 128 кбит/с или меньше.
+
+ECC is to enable/disable the golay error correcting code. It defaults to off. If you enable it then you packets take twice as many bytes to send, so you lose half your air bandwidth, but it can correct up to 3 bit errors per 12 bits of data. Use this for long range, usually in combination with a lower air data rate. The golay decode takes 20 microsecond per transmitted byte (40 microseconds per user data byte) which means you will also be a bit CPU constrained at the highest air data rates. So you usually use golay at 128kbps or less. 
+</value>
+  </data>
+  <data name="OPPRESEND.ToolTip" xml:space="preserve">
+    <value>OPPRESEND включает/отключает «оппортунистическую повторную отправку». Если этот параметр включен, радиостанция отправит пакет дважды, если в буфере последовательного ввода меньше 256 байт. Вторая отправка помечается как повторная и отбрасывается принимающей радиостанцией, если первый пакет получен успешно. Это существенно влияет на качество связи, особенно для команд восходящей линии связи.
+
+OPPRESEND enables/disables "opportunistic resend". When enabled the radio will send a packet twice if the serial input buffer has less than 256 bytes in it. The 2nd send is marked as a resend and discarded by the receiving radio if it got the first packet OK. This makes a big difference to the link quality, especially for uplink commands. 
+</value>
+  </data>
+  <data name="ENCRYPTION_LEVEL.ToolTip" xml:space="preserve">
+    <value>Уровень шифрования AES / AES Encryption Level</value>
+  </data>
+  <data name="RENCRYPTION_LEVEL.ToolTip" xml:space="preserve">
+    <value>Уровень шифрования AES / AES Encryption Level</value>
+  </data>
+  <data name="FSFRAMELOSS.ToolTip" xml:space="preserve">
+    <value>Количество выходных кадров для SBUS или PPM, отсутствующих перед переходом в режим отказоустойчивости. / The number of output frames for SBUS or PPM missing before enters failsafe.</value>
+  </data>
+  <data name="RFSFRAMELOSS.ToolTip" xml:space="preserve">
+    <value>Количество выходных кадров для SBUS или PPM, отсутствующих перед переходом в режим отказоустойчивости. / The number of output frames for SBUS or PPM missing before enters failsafe.</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>Версия / Version</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>РССИ / RSSI</value>
+  </data>
+  <data name="lbl_status.Text" xml:space="preserve">
+    <value>ПРИМЕЧАНИЕ. Всегда нажимайте «Копировать на удаленный компьютер» при изменении
+это гарантирует, что вы не потеряете радиосвязь
+
+NOTE: Always click "Copy required to remote" when modifying
+this ensures you wont lose radio link</value>
+  </data>
+  <data name="groupBoxLocal.Text" xml:space="preserve">
+    <value>Местный / Local</value>
+  </data>
+  <data name="label54.Text" xml:space="preserve">
+    <value>Безопасная потеря кадров / Failsafe Frame Loss</value>
+  </data>
+  <data name="lblGPO1_3AUXOUT.Text" xml:space="preserve">
+    <value>GPO1_3AUXOUT</value>
+  </data>
+  <data name="lblGPI1_2AUXIN.Text" xml:space="preserve">
+    <value>GPI1_2AUXIN</value>
+  </data>
+  <data name="lblGPIO1_1FUNC.Text" xml:space="preserve">
+    <value>GPIO1_1FUNC</value>
+  </data>
+  <data name="lblGPO1_0TXEN485.Text" xml:space="preserve">
+    <value>Объект групповой политики1 0TXEN485 / GPO1_0TXEN485</value>
+  </data>
+  <data name="lblGPO1_3STATLED.Text" xml:space="preserve">
+    <value>GPO1 3СТАВЛИРОВАН / GPO1_3STATLED</value>
+  </data>
+  <data name="label49.Text" xml:space="preserve">
+    <value>Страна: / Country:</value>
+  </data>
+  <data name="label45.Text" xml:space="preserve">
+    <value>Скорость/частотный диапазон / Rate/FreqBand</value>
+  </data>
+  <data name="lblSBUSOUT.Text" xml:space="preserve">
+    <value>GPO1_3SBUSOUT:</value>
+  </data>
+  <data name="lblSBUSIN.Text" xml:space="preserve">
+    <value>GPO1_3SBUSIN</value>
+  </data>
+  <data name="btnRandom.Text" xml:space="preserve">
+    <value>Случайный / Random</value>
+  </data>
+  <data name="lblRX_ENCAP_METHOD.Text" xml:space="preserve">
+    <value>РКСЕНКАП / RXENCAP</value>
+  </data>
+  <data name="lblTX_ENCAP_METHOD.Text" xml:space="preserve">
+    <value>ТКСЕНКАП / TXENCAP</value>
+  </data>
+  <data name="lblDESTID.Text" xml:space="preserve">
+    <value>Идентификатор назначения / Dest ID</value>
+  </data>
+  <data name="lblNODEID.Text" xml:space="preserve">
+    <value>Идентификатор узла / Node ID</value>
+  </data>
+  <data name="lblGPO1_1R_COUT.Text" xml:space="preserve">
+    <value>GPO1_1R/COUT</value>
+  </data>
+  <data name="lblGPI1_1R_CIN.Text" xml:space="preserve">
+    <value>GPI1_1R/CIN</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Формат / Format</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Бод / Baud</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Скорость воздуха / Air Speed</value>
+  </data>
+  <data name="lblNETID.Text" xml:space="preserve">
+    <value>Сетевой идентификатор / Net ID</value>
+  </data>
+  <data name="lblTXPOWER.Text" xml:space="preserve">
+    <value>Мощность передачи / Tx Power</value>
+  </data>
+  <data name="lblECC.Text" xml:space="preserve">
+    <value>ЕСС / ECC</value>
+  </data>
+  <data name="lblOPPRESEND.Text" xml:space="preserve">
+    <value>Опция повторной отправки / Op Resend</value>
+  </data>
+  <data name="lblMAVLINK.Text" xml:space="preserve">
+    <value>Мавлинк / Mavlink</value>
+  </data>
+  <data name="lblANT_MODE.Text" xml:space="preserve">
+    <value>Режим антенны / Antenna Mode</value>
+  </data>
+  <data name="lblSER_BRK_DETMS.Text" xml:space="preserve">
+    <value>Обнаружение разрыва / Break Detection</value>
+  </data>
+  <data name="lblGLOBAL_RETRIES.Text" xml:space="preserve">
+    <value>Глобальные повторы / Global Retries</value>
+  </data>
+  <data name="lblMAX_RETRIES.Text" xml:space="preserve">
+    <value>Макс. повторов / Max Retries</value>
+  </data>
+  <data name="lblMAX_DATA.Text" xml:space="preserve">
+    <value>Макс. данные / Max Data</value>
+  </data>
+  <data name="lblENCRYPTION_LEVEL.Text" xml:space="preserve">
+    <value>AES-шифрование / AES Encryption</value>
+  </data>
+  <data name="label35.Text" xml:space="preserve">
+    <value>AES-ключ / AES Key</value>
+  </data>
+  <data name="lblRTSCTS.Text" xml:space="preserve">
+    <value>РТС ЦТС / RTS CTS</value>
+  </data>
+  <data name="linkLabel_mavlink.Text" xml:space="preserve">
+    <value>Настройки для стандартного Mavlink / Settings for Standard Mavlink</value>
+  </data>
+  <data name="linkLabel_lowlatency.Text" xml:space="preserve">
+    <value>Настройки для низкой задержки / Settings for Low Latency</value>
+  </data>
+  <data name="lblMAX_WINDOW.Text" xml:space="preserve">
+    <value>Макс. окно (мс) / Max Window (ms)</value>
+  </data>
+  <data name="lblMIN_FREQ.Text" xml:space="preserve">
+    <value>Мин. частота / Min Freq</value>
+  </data>
+  <data name="lblLBT_RSSI.Text" xml:space="preserve">
+    <value>ЛБТ Росси / LBT Rssi</value>
+  </data>
+  <data name="lblDUTY_CYCLE.Text" xml:space="preserve">
+    <value>Рабочий цикл / Duty Cycle</value>
+  </data>
+  <data name="lblNUM_CHANNELS.Text" xml:space="preserve">
+    <value>Количество каналов / # of Channels</value>
+  </data>
+  <data name="lblMAX_FREQ.Text" xml:space="preserve">
+    <value>Макс. частота / Max Freq</value>
+  </data>
+  <data name="btnRemoteLoadFromFile.Text" xml:space="preserve">
+    <value>Загрузить из файла... / Load from File...</value>
+  </data>
+  <data name="btnRemoteSaveToFile.Text" xml:space="preserve">
+    <value>Сохранить в файл... / Save to File...</value>
+  </data>
+  <data name="lblRFSFRAMELOSS.Text" xml:space="preserve">
+    <value>Безопасная потеря кадров / Failsafe Frame Loss</value>
+  </data>
+  <data name="lblRGPO1_3AUXOUT.Text" xml:space="preserve">
+    <value>GPO1_3AUXOUT</value>
+  </data>
+  <data name="lblRGPI1_2AUXIN.Text" xml:space="preserve">
+    <value>GPI1_2AUXIN</value>
+  </data>
+  <data name="lblRGPIO1_1FUNC.Text" xml:space="preserve">
+    <value>GPIO1_1FUNC</value>
+  </data>
+  <data name="lblRGPO1_0TXEN485.Text" xml:space="preserve">
+    <value>Объект групповой политики1 0TXEN485 / GPO1_0TXEN485</value>
+  </data>
+  <data name="lblRGPO1_3STATLED.Text" xml:space="preserve">
+    <value>GPO1 3СТАВЛИРОВАН / GPO1_3STATLED</value>
+  </data>
+  <data name="BUT_SetPPMFailSafeRemote.Text" xml:space="preserve">
+    <value>Установить отказоустойчивость PPM / Set PPM Fail Safe</value>
+  </data>
+  <data name="BUT_SetPPMFailSafeRemote.ToolTip" xml:space="preserve">
+    <value>Запись потока PPM по умолчанию для вывода PPM (со стороны автомобиля) / Record default PPM stream for PPM output (vehicle side)</value>
+  </data>
+  <data name="label50.Text" xml:space="preserve">
+    <value>Страна: / Country:</value>
+  </data>
+  <data name="lblRSBUSOUT.Text" xml:space="preserve">
+    <value>GPO1_3SBUSOUT:</value>
+  </data>
+  <data name="lblRSBUSIN.Text" xml:space="preserve">
+    <value>GPO1_3SBUSIN</value>
+  </data>
+  <data name="label46.Text" xml:space="preserve">
+    <value>Скорость/частотный диапазон / Rate/FreqBand</value>
+  </data>
+  <data name="lblRRX_ENCAP_METHOD.Text" xml:space="preserve">
+    <value>РКСЕНКАП / RXENCAP</value>
+  </data>
+  <data name="lblRTX_ENCAP_METHOD.Text" xml:space="preserve">
+    <value>ТКСЕНКАП / TXENCAP</value>
+  </data>
+  <data name="lblRDESTID.Text" xml:space="preserve">
+    <value>Идентификатор назначения / Dest ID</value>
+  </data>
+  <data name="lblRNODEID.Text" xml:space="preserve">
+    <value>Идентификатор узла / Node ID</value>
+  </data>
+  <data name="lblRGPO1_1R_COUT.Text" xml:space="preserve">
+    <value>GPO1_1R/COUT</value>
+  </data>
+  <data name="lblRGPI1_1R_CIN.Text" xml:space="preserve">
+    <value>GPI1_1R/CIN</value>
+  </data>
+  <data name="lblROPPRESEND.Text" xml:space="preserve">
+    <value>Опция повторной отправки / Op Resend</value>
+  </data>
+  <data name="lblRMAVLINK.Text" xml:space="preserve">
+    <value>Мавлинк / Mavlink</value>
+  </data>
+  <data name="lblRECC.Text" xml:space="preserve">
+    <value>ЕСС / ECC</value>
+  </data>
+  <data name="lblRTXPOWER.Text" xml:space="preserve">
+    <value>Мощность передачи / Tx Power</value>
+  </data>
+  <data name="lblRNETID.Text" xml:space="preserve">
+    <value>Сетевой идентификатор / Net ID</value>
+  </data>
+  <data name="label32.Text" xml:space="preserve">
+    <value>Бод / Baud</value>
+  </data>
+  <data name="label30.Text" xml:space="preserve">
+    <value>Скорость воздуха / Air Speed</value>
+  </data>
+  <data name="label31.Text" xml:space="preserve">
+    <value>Формат / Format</value>
+  </data>
+  <data name="lblRANT_MODE.Text" xml:space="preserve">
+    <value>Режим антенны / Antenna Mode</value>
+  </data>
+  <data name="lblRSER_BRK_DETMS.Text" xml:space="preserve">
+    <value>Обнаружение разрыва / Break Detection</value>
+  </data>
+  <data name="lblRGLOBAL_RETRIES.Text" xml:space="preserve">
+    <value>Глобальные повторы / Global Retries</value>
+  </data>
+  <data name="lblRMAX_RETRIES.Text" xml:space="preserve">
+    <value>Макс. повторов / Max Retries</value>
+  </data>
+  <data name="lblRMAX_DATA.Text" xml:space="preserve">
+    <value>Макс. данные / Max Data</value>
+  </data>
+  <data name="label38.Text" xml:space="preserve">
+    <value>AES-ключ / AES Key</value>
+  </data>
+  <data name="lblRENCRYPTION_LEVEL.Text" xml:space="preserve">
+    <value>AES-шифрование / AES Encryption</value>
+  </data>
+  <data name="lblRRTSCTS.Text" xml:space="preserve">
+    <value>РТС ЦТС / RTS CTS</value>
+  </data>
+  <data name="lblRMAX_WINDOW.Text" xml:space="preserve">
+    <value>Макс. окно (мс) / Max Window (ms)</value>
+  </data>
+  <data name="lblRMIN_FREQ.Text" xml:space="preserve">
+    <value>Мин. частота / Min Freq</value>
+  </data>
+  <data name="lblRMAX_FREQ.Text" xml:space="preserve">
+    <value>Макс. частота / Max Freq</value>
+  </data>
+  <data name="lblRNUM_CHANNELS.Text" xml:space="preserve">
+    <value>Количество каналов / # of Channels</value>
+  </data>
+  <data name="lblRDUTY_CYCLE.Text" xml:space="preserve">
+    <value>Рабочий цикл / Duty Cycle</value>
+  </data>
+  <data name="lblRLBT_RSSI.Text" xml:space="preserve">
+    <value>ЛБТ Росси / LBT Rssi</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Версия / Version</value>
+  </data>
+  <data name="groupBoxRemote.Text" xml:space="preserve">
+    <value>Удаленный / Remote</value>
+  </data>
+  <data name="BUT_loadcustom.Text" xml:space="preserve">
+    <value>Загрузить прошивку (индивидуальную) / Upload Firmware (custom)</value>
+  </data>
+  <data name="BUT_resettodefault.Text" xml:space="preserve">
+    <value>Сброс к настройкам по умолчанию / Reset to Defaults</value>
+  </data>
+  <data name="BUT_SetPPMFailSafe.Text" xml:space="preserve">
+    <value>Установить отказоустойчивость PPM / Set PPM Fail Safe</value>
+  </data>
+  <data name="BUT_SetPPMFailSafe.ToolTip" xml:space="preserve">
+    <value>Запись потока PPM по умолчанию для вывода PPM (со стороны автомобиля) / Record default PPM stream for PPM output (vehicle side)</value>
+  </data>
+  <data name="BUT_savesettings.Text" xml:space="preserve">
+    <value>Сохранить настройки / Save Settings</value>
+  </data>
+  <data name="BUT_getcurrent.Text" xml:space="preserve">
+    <value>Загрузить настройки / Load Settings</value>
+  </data>
+  <data name="BUT_upload.Text" xml:space="preserve">
+    <value>Загрузить прошивку (стандартно) / Upload Firmware (standard)</value>
+  </data>
+  <data name="BUT_Syncoptions.Text" xml:space="preserve">
+    <value>Требуется копия для удаленного доступа / Copy required to remote</value>
+  </data>
+  <data name="btnSaveToFile.Text" xml:space="preserve">
+    <value>Сохранить в файл... / Save to File...</value>
+  </data>
+  <data name="btnLoadFromFile.Text" xml:space="preserve">
+    <value>Загрузить из файла... / Load from File...</value>
+  </data>
+</root>

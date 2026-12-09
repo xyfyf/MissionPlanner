@@ -45,6 +45,16 @@ namespace MissionPlanner.GCSViews.ConfigurationView
         public ConfigRawParams()
         {
             InitializeComponent();
+            if (BilingualCatalog.Enabled)
+            {
+                Params.ColumnHeadersDefaultCellStyle.WrapMode = DataGridViewTriState.True;
+                Params.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+                Desc.MinimumWidth = 320;
+                Desc.DefaultCellStyle.WrapMode = DataGridViewTriState.True;
+                Params.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.DisplayedCellsExceptHeaders;
+                Params.RowTemplate.MinimumHeight = 34;
+                Params.DefaultCellStyle.Padding = new Padding(4, 5, 4, 5);
+            }
         }
 
         public void Activate()

@@ -1,0 +1,372 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BUT_forcecal_accel.Text" xml:space="preserve">
+    <value>Калибровка принудительного ускорения / Force Accel Cal</value>
+  </data>
+  <data name="BUT_forcecal_mag.Text" xml:space="preserve">
+    <value>Принудительная калибровка компаса / Force Compass Cal</value>
+  </data>
+  <data name="but_apjtool.Text" xml:space="preserve">
+    <value>Инструмент APJ / APJ Tool</value>
+  </data>
+  <data name="BUT_CoT.Text" xml:space="preserve">
+    <value>ЦТ / CoT</value>
+  </data>
+  <data name="but_proximity.Text" xml:space="preserve">
+    <value>Близость / Proximity</value>
+  </data>
+  <data name="but_followswarm.Text" xml:space="preserve">
+    <value>Следуйте за Роем / Follow Swarm</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>Конфигурация подписи mavlink2 / mavlink2 signing configuration</value>
+  </data>
+  <data name="but_lockup.Text" xml:space="preserve">
+    <value>Блокировка МАВ / Lockup MAV</value>
+  </data>
+  <data name="but_td.Text" xml:space="preserve">
+    <value>захватить threads.txt / grab threads.txt</value>
+  </data>
+  <data name="but_gpsinj.Text" xml:space="preserve">
+    <value>извлечь gps_inject / extract gps_inject</value>
+  </data>
+  <data name="but_dem.Text" xml:space="preserve">
+    <value>немецкая марка / DEM</value>
+  </data>
+  <data name="BUT_magfit2.Text" xml:space="preserve">
+    <value>журнал магических калибровок / mag calb log</value>
+  </data>
+  <data name="but_GDAL.Text" xml:space="preserve">
+    <value>Пользовательский GDAL / Custom GDAL</value>
+  </data>
+  <data name="but_sortlogs.Text" xml:space="preserve">
+    <value>Повторная сортировка всех журналов / ReSort All logs</value>
+  </data>
+  <data name="but_optflowcalib.Text" xml:space="preserve">
+    <value>калибровка оптического потока / opticalflow calib</value>
+  </data>
+  <data name="but_logdlscp.Text" xml:space="preserve">
+    <value>журнал скачать scp / logdownload scp</value>
+  </data>
+  <data name="but_signkey.Text" xml:space="preserve">
+    <value>подписание / signing</value>
+  </data>
+  <data name="but_acbarohight.Text" xml:space="preserve">
+    <value>отрегулировать высоту баро самолета / adjust aircraft baro height</value>
+  </data>
+  <data name="myButton1.Text" xml:space="preserve">
+    <value>Разделить DFLog / Split DFLog</value>
+  </data>
+  <data name="but_driverclean.Text" xml:space="preserve">
+    <value>водитель чистый / driver clean</value>
+  </data>
+  <data name="but_agemapdata.Text" xml:space="preserve">
+    <value>Данные карты возраста / Age Map Data</value>
+  </data>
+  <data name="but_packetbytes.Text" xml:space="preserve">
+    <value>анализировать байты пакета / parse packet bytes</value>
+  </data>
+  <data name="myButton_vlc.Text" xml:space="preserve">
+    <value>ВЛК / vlc</value>
+  </data>
+  <data name="label22.Text" xml:space="preserve">
+    <value>Создать входной файл даты Dashware / Create dashware date input file</value>
+  </data>
+  <data name="but_trimble.Text" xml:space="preserve">
+    <value>Последовательность Рой / Sequence Swarm</value>
+  </data>
+  <data name="but_hwids.Text" xml:space="preserve">
+    <value>декодировать HWID / decode HWIDs</value>
+  </data>
+  <data name="BUT_QNH.Text" xml:space="preserve">
+    <value>КНХ / QNH</value>
+  </data>
+  <data name="but_reboot.Text" xml:space="preserve">
+    <value>перезагрузить пиксхок / reboot pixhawk</value>
+  </data>
+  <data name="but_3dmap.Text" xml:space="preserve">
+    <value>3D-карта / 3D Map</value>
+  </data>
+  <data name="but_messageinterval.Text" xml:space="preserve">
+    <value>Интервал сообщений / Message Interval</value>
+  </data>
+  <data name="but_blupdate.Text" xml:space="preserve">
+    <value>Обновление загрузчика / Bootloader Upgrade</value>
+  </data>
+  <data name="BUT_fft.Text" xml:space="preserve">
+    <value>БПФ / FFT</value>
+  </data>
+  <data name="but_disablearmswitch.Text" xml:space="preserve">
+    <value>Переключить предохранительный выключатель / Toggle Safety Switch</value>
+  </data>
+  <data name="but_paramrestore.Text" xml:space="preserve">
+    <value>Восстановление параметров / Param Restore</value>
+  </data>
+  <data name="but_mavinspector.Text" xml:space="preserve">
+    <value>Инспектор MAVLink / MAVLink Inspector</value>
+  </data>
+  <data name="but_sitl_comb.Text" xml:space="preserve">
+    <value>ситл потокобъединитель / sitl streamcombiner</value>
+  </data>
+  <data name="but_anonlog.Text" xml:space="preserve">
+    <value>Анон Лог / Anon Log</value>
+  </data>
+  <data name="but_dashware.Text" xml:space="preserve">
+    <value>DashWare</value>
+  </data>
+  <data name="label26.Text" xml:space="preserve">
+    <value>браузер тлогов / tlog browser</value>
+  </data>
+  <data name="label25.Text" xml:space="preserve">
+    <value>создать файлы JPG карты для всех TLogs в каталоге / create map JPGs for all TLogs in a dir</value>
+  </data>
+  <data name="label24.Text" xml:space="preserve">
+    <value>запустить алгоритм наведения подвеса / run the gimbal pointing algo</value>
+  </data>
+  <data name="label23.Text" xml:space="preserve">
+    <value>четверной: рука и взлет / quad: arm and takeoff</value>
+  </data>
+  <data name="label21.Text" xml:space="preserve">
+    <value>тест скорости преобразования структур / struct conversion speed test</value>
+  </data>
+  <data name="label20.Text" xml:space="preserve">
+    <value>стереть пользовательские изображения / wipe custom imagery</value>
+  </data>
+  <data name="label19.Text" xml:space="preserve">
+    <value>добавить собственные изображения в mp / add custom imagery to mp</value>
+  </data>
+  <data name="label18.Text" xml:space="preserve">
+    <value>скачать все текущие прошивки / download all current fw's</value>
+  </data>
+  <data name="butlogindex.Text" xml:space="preserve">
+    <value>логиндекс / logindex</value>
+  </data>
+  <data name="but_armandtakeoff.Text" xml:space="preserve">
+    <value>рука и взлет / arm and takeoff</value>
+  </data>
+  <data name="but_maplogs.Text" xml:space="preserve">
+    <value>журналы карт / map logs</value>
+  </data>
+  <data name="label17.Text" xml:space="preserve">
+    <value>Сортируйте TLogs по их типам и системным каталогам. / Sort TLogs into their type and sysid directories</value>
+  </data>
+  <data name="but_gimbaltest.Text" xml:space="preserve">
+    <value>тест подвеса / gimbal test</value>
+  </data>
+  <data name="but_structtest.Text" xml:space="preserve">
+    <value>структурный тест / structtest</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>создать эксклюзивный проход к GPS (порт 500) / create a exclusive passthrough to the gps (port 500)</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>следовать за лидером роя / follow the leader swarm</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>многопользовательский интерфейс MAV Swarm / multi mav swarm interface</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>конвертировать файл shp в файл многоугольника / convert shp file to a polygon file</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>показать дополнительный значок на карте вашего текущего местоположения. / show an extra icon on the map of your current location.</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>наложите HUD на записанные видео / overlay the hud into your recorded videos</value>
+  </data>
+  <data name="BUT_clearcustommaps.Text" xml:space="preserve">
+    <value>Очистить пользовательские карты / Clear Custom Maps</value>
+  </data>
+  <data name="but_getfw.Text" xml:space="preserve">
+    <value>вырвать все / rip all fw</value>
+  </data>
+  <data name="BUT_geinjection.Text" xml:space="preserve">
+    <value>Ввести GE / Inject GE</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>редактор языка перевода / translation language editor</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>восстановить информацию о параметрах, используемую внутри mp / regenerate the param info used inside mp</value>
+  </data>
+  <data name="BUT_sorttlogs.Text" xml:space="preserve">
+    <value>Сортировка журналов TLogs / Sort TLogs</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>отражает поток mavlink, полученный mp / mirrors the mavlink stream received by mp</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>выводит местоположение MAV в формате микродрона / outputs the mav location in microdrone format</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>выводит местоположение MAV в формате nmea / outputs the mav location in nmea</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>используйте GPS NMEA, чтобы следовать за мной / use a nmea gps to follow me</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Создавайте собственные звуковые предупреждения / Create custom audio warnings</value>
+  </data>
+  <data name="BUT_outputMavlink.Text" xml:space="preserve">
+    <value>Мавлинк / Mavlink</value>
+  </data>
+  <data name="BUT_outputMD.Text" xml:space="preserve">
+    <value>МикроДрон / MicroDrone</value>
+  </data>
+  <data name="BUT_outputnmea.Text" xml:space="preserve">
+    <value>НМЕА / NMEA</value>
+  </data>
+  <data name="BUT_georefimage.Text" xml:space="preserve">
+    <value>Географические ссылки на изображения / Geo ref images</value>
+  </data>
+  <data name="button3.Text" xml:space="preserve">
+    <value>Менеджер предупреждений / Warning Manager</value>
+  </data>
+  <data name="BUT_lang_edit.Text" xml:space="preserve">
+    <value>Ланг Править / Lang Edit</value>
+  </data>
+  <data name="BUT_follow_me.Text" xml:space="preserve">
+    <value>Следуй за мной / Follow Me</value>
+  </data>
+  <data name="BUT_paramgen.Text" xml:space="preserve">
+    <value>Ген. параметров / Param gen</value>
+  </data>
+  <data name="but_osdvideo.Text" xml:space="preserve">
+    <value>OSDВидео / OSDVideo</value>
+  </data>
+  <data name="BUT_movingbase.Text" xml:space="preserve">
+    <value>Передвижная база / Moving Base</value>
+  </data>
+  <data name="BUT_shptopoly.Text" xml:space="preserve">
+    <value>Шп в Поли / Shp to Poly</value>
+  </data>
+  <data name="BUT_swarm.Text" xml:space="preserve">
+    <value>Рой / Swarm</value>
+  </data>
+  <data name="BUT_followleader.Text" xml:space="preserve">
+    <value>Следуй за лидером / Follow the leader</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>перенесен на вкладку dataflash / moved to dataflash tab</value>
+  </data>
+  <data name="but_mavserialport.Text" xml:space="preserve">
+    <value>MAVПоследовательный пропуск / MAVSerial pass</value>
+  </data>
+  <data name="but_hexmavlink.Text" xml:space="preserve">
+    <value>шестнадцатеричное декодирование Mavlink / hex Mavlink decode</value>
+  </data>
+  <data name="label27.Text" xml:space="preserve">
+    <value>получить смещения магнитов из журнала / get mag offsets from a log</value>
+  </data>
+  <data name="label29.Text" xml:space="preserve">
+    <value>отображать данные изображения с оптического датчика потока px4 / display the image data from the px4 optical flow sensor</value>
+  </data>
+  <data name="label30.Text" xml:space="preserve">
+    <value>удалить установленные драйвера / remove installed drivers</value>
+  </data>
+  <data name="label31.Text" xml:space="preserve">
+    <value>виртуальное нажатие кнопки безопасности / virtual press the safety button</value>
+  </data>
+  <data name="label32.Text" xml:space="preserve">
+    <value>установить собственные интервалы сообщений для сообщений / set custom message intervals for messages</value>
+  </data>
+  <data name="label33.Text" xml:space="preserve">
+    <value>Проверьте все передаваемые пакеты mavlink. / Inspect all mavlink packets being transmitted</value>
+  </data>
+  <data name="label34.Text" xml:space="preserve">
+    <value>обновить загрузчик / update the bootloader</value>
+  </data>
+  <data name="label35.Text" xml:space="preserve">
+    <value>тестирование 3D-карты / 3d map testing</value>
+  </data>
+  <data name="label36.Text" xml:space="preserve">
+    <value>отображать информацию о введенном идентификаторе оборудования / display info about a hardware id typed in</value>
+  </data>
+  <data name="label37.Text" xml:space="preserve">
+    <value>отладка пакета mavlink шестнадцатеричной строки / debug a hex string mavlink packet</value>
+  </data>
+  <data name="label38.Text" xml:space="preserve">
+    <value>изменить баро alt ссылку alt / modify baro alt reference alt</value>
+  </data>
+  <data name="label39.Text" xml:space="preserve">
+    <value>вызвать блокировку автопилота / cause the autopilot to lockup</value>
+  </data>
+  <data name="label40.Text" xml:space="preserve">
+    <value>отображать информацию о загруженных в данный момент ЦМР / display information about the currently loaded DEMs</value>
+  </data>
+  <data name="label41.Text" xml:space="preserve">
+    <value>загрузка журнала через scp - ssh (apsync) / logdownload via scp - ssh (apsync)</value>
+  </data>
+  <data name="label42.Text" xml:space="preserve">
+    <value>хранить все журналы в папке журналов MP / resort all the logs in the MP logging folder</value>
+  </data>
+  <data name="label43.Text" xml:space="preserve">
+    <value>загрузить собственный источник фрагментов карты через GDAL / load a custom map tile source via GDAL</value>
+  </data>
+  <data name="label47.Text" xml:space="preserve">
+    <value>перезагрузить автопилот / reboot the autopilot</value>
+  </data>
+  <data name="label48.Text" xml:space="preserve">
+    <value>отрегулировать qnh / adjust the qnh</value>
+  </data>
+  <data name="label49.Text" xml:space="preserve">
+    <value>этикетка49 / label49</value>
+  </data>
+  <data name="label50.Text" xml:space="preserve">
+    <value>отображать видеопоток через vlc — вместо этого ИСПОЛЬЗУЙТЕ Gstream / display video stream via vlc - USE Gstream instead</value>
+  </data>
+  <data name="label51.Text" xml:space="preserve">
+    <value>удалить плитки изображений старше 30 дней / remove image tiles older than 30 days</value>
+  </data>
+  <data name="label52.Text" xml:space="preserve">
+    <value>разделить dflog на x частей / split dflog into x pieces</value>
+  </data>
+  <data name="label53.Text" xml:space="preserve">
+    <value>извлечь данные rtcm из tlog / extract rtcm data from tlog</value>
+  </data>
+  <data name="label54.Text" xml:space="preserve">
+    <value>отобразить интерфейс близости / display the proximity ui</value>
+  </data>
+  <data name="label55.Text" xml:space="preserve">
+    <value>стиль роя / swarm style</value>
+  </data>
+  <data name="but_remotedflogger.Text" xml:space="preserve">
+    <value>Запустить удаленный регистратор df / Start Remote df logger</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>Выводы: курсор на цели / Outputs Cursor-on-Target</value>
+  </data>
+  <data name="but_ManageCMDList.Text" xml:space="preserve">
+    <value>Управление списком команд / Manage Command List</value>
+  </data>
+  <data name="label28.Text" xml:space="preserve">
+    <value>Управление списком команд планировщика / Manage Planner's Command List</value>
+  </data>
+  <data name="but_dfumode.Text" xml:space="preserve">
+    <value>Режим ДФУ / DFU Mode</value>
+  </data>
+  <data name="label56.Text" xml:space="preserve">
+    <value>Режим ДФУ / DFU Mode</value>
+  </data>
+  <data name="label57.Text" xml:space="preserve">
+    <value>Отметить ускорение как вызванное после восстановления параметров / Mark accel as cal'd after param restore</value>
+  </data>
+  <data name="label58.Text" xml:space="preserve">
+    <value>Пометить магазин как именованный после восстановления параметров / Mark mag as cal'd after param restore</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>температура / temp</value>
+  </data>
+</root>

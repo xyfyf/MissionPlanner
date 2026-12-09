@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="chk_ele.Text" xml:space="preserve">
+    <value>Высота / Elevation</value>
+  </data>
+  <data name="chk_terrain.Text" xml:space="preserve">
+    <value>Местность / Terrain</value>
+  </data>
+  <data name="chk_rf.Text" xml:space="preserve">
+    <value>Карта РФ / RF Map</value>
+  </data>
+  <data name="chk_dronedist.Text" xml:space="preserve">
+    <value>Дрон влево / Drone Dist Left</value>
+  </data>
+  <data name="chk_homedist.Text" xml:space="preserve">
+    <value>Домой слева / Home Dist Left</value>
+  </data>
+  <data name="cb_showscale.Text" xml:space="preserve">
+    <value>Показать масштаб / Show Scale</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Фильтр высоты / Altitude Filter</value>
+  </data>
+  <data name="label91.Text" xml:space="preserve">
+    <value>Высота / Elevation</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Макс Альт / Max Alt</value>
+  </data>
+  <data name="label89.Text" xml:space="preserve">
+    <value>Клиренс [м] / Clearance [m]</value>
+  </data>
+  <data name="label100.Text" xml:space="preserve">
+    <value>Распространение / Propagation</value>
+  </data>
+  <data name="label113.Text" xml:space="preserve">
+    <value>кмслева / Kmleft</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Мин Альт / Min Alt</value>
+  </data>
+  <data name="label109.Text" xml:space="preserve">
+    <value>Шаг по азимуту / Azimuth Step</value>
+  </data>
+  <data name="label90.Text" xml:space="preserve">
+    <value>Разрешение / Resolution</value>
+  </data>
+  <data name="label111.Text" xml:space="preserve">
+    <value>Дальность [км] / Range [Km]</value>
+  </data>
+  <data name="label112.Text" xml:space="preserve">
+    <value>Высота основания [м] / Base Height [m]</value>
+  </data>
+  <data name="label114.Text" xml:space="preserve">
+    <value>Толерантность / Tolerance</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Наложение карты / Map Overlay</value>
+  </data>
+  <data name="chk_setalt.Text" xml:space="preserve">
+    <value>Фильтр высоты / Altitude Filter</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Настройки распространения / Propagation Settings</value>
+  </data>
+</root>

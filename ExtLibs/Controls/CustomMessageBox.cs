@@ -72,6 +72,10 @@ namespace MissionPlanner.MsgBox
 
         static DialogResult ShowUI(string text, string caption, MessageBoxButtons buttons, MessageBoxIcon icon, string YesText = "Yes", string NoText = "No", bool label = true)
         {
+            text = MissionPlanner.Utilities.BilingualCatalog.Translate(text, true);
+            caption = MissionPlanner.Utilities.BilingualCatalog.Translate(caption);
+            YesText = MissionPlanner.Utilities.BilingualCatalog.Translate(YesText);
+            NoText = MissionPlanner.Utilities.BilingualCatalog.Translate(NoText);
             DialogResult answer = DialogResult.Abort;
 
             if (text == null)

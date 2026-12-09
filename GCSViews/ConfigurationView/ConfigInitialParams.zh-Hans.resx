@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="textBox1.Text" xml:space="preserve">
+    <value>您必须根据电池和道具尺寸为新的直升机设置设置一些参数。
+在此处输入数据和更新参数之前，请确保：
+
+  -- 所有初始设置均已完成（校准、框架设置、电机测试）
+  -- 电池电压监控已设置并正在运行
+
+注意：INS_GYRO_FILTER 的值不是 20 是可选的，并且可能仅适用于小框架/道具。一开始，你可以将其保持在20
+
+You have to set some parameters based on battery and prop size for a new copter setup.
+Please make sure that before entering data here and updating parameters:
+
+  -- ALL INITIAL SETUPS ARE DONE (Calibrations, frame settings, motor tests)
+  -- BATTERY VOLTAGE MONITORING IS SET AND WORKING
+
+Note: INS_GYRO_FILTER with a value other than 20 is optional and probably only for small frames/props. At first, you can keep it at 20</value>
+  </data>
+</root>

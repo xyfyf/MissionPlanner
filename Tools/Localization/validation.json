@@ -1,0 +1,33 @@
+{
+  "languages": {
+    "zh-Hans": {
+      "catalog_entries": 12330,
+      "ui_resource_files": 93,
+      "ui_resource_strings": 2347,
+      "unique_ui_strings": 1764,
+      "dynamic_strings": 2353,
+      "parameter_strings": 8512,
+      "missing": 0
+    },
+    "ru-RU": {
+      "catalog_entries": 12330,
+      "ui_resource_files": 93,
+      "ui_resource_strings": 2347,
+      "unique_ui_strings": 1764,
+      "dynamic_strings": 2353,
+      "parameter_strings": 8512,
+      "missing": 0
+    },
+    "uk": {
+      "catalog_entries": 12330,
+      "ui_resource_files": 93,
+      "ui_resource_strings": 2347,
+      "unique_ui_strings": 1764,
+      "dynamic_strings": 2353,
+      "parameter_strings": 8512,
+      "missing": 0
+    }
+  },
+  "errors": [],
+  "human_review": "Terminology overrides and priority pages reviewed; generated long prose has not been exhaustively reviewed."
+}

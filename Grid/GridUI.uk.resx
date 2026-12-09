@@ -1,110 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
-    Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
-    associated with the data types.
-    
-    Example:
-    
-    ... ado.net/XML headers & schema ...
-    <resheader name="resmimetype">text/microsoft-resx</resheader>
-    <resheader name="version">2.0</resheader>
-    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
-    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
-    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
-    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
-    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
-        <value>[base64 mime encoded serialized .NET Framework object]</value>
-    </data>
-    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
-        <comment>This is a comment</comment>
-    </data>
-                
-    There are any number of "resheader" rows that contain simple 
-    name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
-    mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
-    extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
-    read any of the formats listed below.
-    
-    mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
-            : and then encoded with base64 encoding.
-    
-    mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
-            : and then encoded with base64 encoding.
-
-    mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
-            : using a System.ComponentModel.TypeConverter
-            : and then encoded with base64 encoding.
-    -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -117,236 +12,269 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="groupBoxSpiral.Text" xml:space="preserve">
-    <value>Спіральні можливості</value>
-  </data>
-  <data name="tabGrid.Text" xml:space="preserve">
-    <value>Параметри сітки</value>
-  </data>
-  <data name="chk_spline.Text" xml:space="preserve">
-    <value>Цей сплайн вийшов/запис</value>
-  </data>
-  <data name="label10.Text" xml:space="preserve">
-    <value>Ширина датчика [mm]</value>
-  </data>
-  <data name="label13.Text" xml:space="preserve">
-    <value>Ширина зображення [Pixels]</value>
-  </data>
-  <data name="label11.Text" xml:space="preserve">
-    <value>Фокусна відстань [mm]</value>
-  </data>
-  <data name="chk_stopstart.Text" xml:space="preserve">
-    <value>Розрив починається</value>
-  </data>
-  <data name="label14.Text" xml:space="preserve">
-    <value>Висота зображення [Pixels]</value>
-  </data>
-  <data name="$this.Text" xml:space="preserve">
-    <value>Опитування (сітка)</value>
-  </data>
-  <data name="label17.Text" xml:space="preserve">
-    <value>Час циклу [s]</value>
-  </data>
-  <data name="CHK_copter_headinghold.Text" xml:space="preserve">
-    <value>Заголовок</value>
-  </data>
-  <data name="tabCamera.Text" xml:space="preserve">
-    <value>Налаштування камери</value>
-  </data>
-  <data name="label19.Text" xml:space="preserve">
-    <value>Поле перегляду вертикального [m]</value>
-  </data>
-  <data name="label20.Text" xml:space="preserve">
-    <value>Поле зору горизонтально [m]</value>
-  </data>
-  <data name="groupBox_copter.Text" xml:space="preserve">
-    <value>Параметри Коптера</value>
-  </data>
-  <data name="label21.Text" xml:space="preserve">
-    <value>Розрахункові значення</value>
-  </data>
-  <data name="label22.Text" xml:space="preserve">
-    <value>Площа: </value>
-  </data>
-  <data name="LBL_Lane_Dist.Text" xml:space="preserve">
-    <value>Мінімальна відстань між лініями</value>
-  </data>
-  <data name="label23.Text" xml:space="preserve">
-    <value>Відстань: </value>
-  </data>
-  <data name="label24.Text" xml:space="preserve">
-    <value>Літаюча швидкість (найкраща)</value>
-  </data>
-  <data name="chk_optimize_for_distance.Text" xml:space="preserve">
-    <value>Оптимізація для відстані</value>
-  </data>
-  <data name="label2.Text" xml:space="preserve">
-    <value>Відстань між лініями [m]</value>
-  </data>
-  <data name="label25.Text" xml:space="preserve">
-    <value>Відст. між рядками:</value>
-  </data>
-  <data name="chk_spiral.Text" xml:space="preserve">
-    <value>Спіраль</value>
-  </data>
-  <data name="label3.Text" xml:space="preserve">
-    <value>Робити фото кожні [m]</value>
-  </data>
-  <data name="label26.Text" xml:space="preserve">
-    <value>Камера</value>
-  </data>
-  <data name="label27.Text" xml:space="preserve">
-    <value>Відст. між зображеннями: </value>
-  </data>
-  <data name="label1.Text" xml:space="preserve">
-    <value>Висота</value>
-  </data>
-  <data name="groupBox6.Text" xml:space="preserve">
-    <value>Прості параметри</value>
-  </data>
-  <data name="label29.Text" xml:space="preserve">
-    <value>Заземлена роздільність: </value>
-  </data>
-  <data name="groupBox7.Text" xml:space="preserve">
-    <value>Параметри площини</value>
-  </data>
-  <data name="groupBox4.Text" xml:space="preserve">
-    <value>Відображати</value>
-  </data>
-  <data name="label4.Text" xml:space="preserve">
-    <value>Кут [deg]</value>
-  </data>
-  <data name="LBL_clockwise_laps.Text" xml:space="preserve">
-    <value>Кількість за годинниковою стрілкою</value>
-  </data>
-  <data name="groupBox5.Text" xml:space="preserve">
-    <value>Статистика</value>
-  </data>
-  <data name="label5.Text" xml:space="preserve">
-    <value>Володіння [m]</value>
-  </data>
-  <data name="groupBox2.Text" xml:space="preserve">
-    <value>Опції Камери</value>
-  </data>
-  <data name="CHK_boundary.Text" xml:space="preserve">
-    <value>Межа</value>
-  </data>
-  <data name="groupBox3.Text" xml:space="preserve">
-    <value>Метод виклику</value>
-  </data>
-  <data name="label8.Text" xml:space="preserve">
-    <value>Перекриття [%]</value>
-  </data>
-  <data name="groupBox1.Text" xml:space="preserve">
-    <value>Параметри сітки</value>
-  </data>
-  <data name="label9.Text" xml:space="preserve">
-    <value>Висота датчика [mm]</value>
-  </data>
-  <data name="BUT_Accept.Text" xml:space="preserve">
-    <value>Прийняти</value>
-  </data>
-  <data name="CHK_grid.Text" xml:space="preserve">
-    <value>Сітка</value>
-  </data>
-  <data name="LBL_clockwise_laps1.Text" xml:space="preserve">
-    <value>(-1 для кругової за годинниковою стрілкою)</value>
-  </data>
-  <data name="CHK_advanced.Text" xml:space="preserve">
-    <value>Розширені налаштування</value>
-  </data>
-  <data name="BUT_samplephoto.Text" xml:space="preserve">
-    <value>Завантажити приклад фото</value>
-  </data>
-  <data name="tabSimple.Text" xml:space="preserve">
-    <value>Просте</value>
-  </data>
-  <data name="CHK_copter_headingholdlock.Text" xml:space="preserve">
-    <value>Розблокувати з сітки</value>
-  </data>
-  <data name="LBL_laps.Text" xml:space="preserve">
-    <value>Кількість Laps</value>
-  </data>
-  <data name="label30.Text" xml:space="preserve">
-    <value>Розташування:</value>
-  </data>
-  <data name="label32.Text" xml:space="preserve">
-    <value>Лідери [m]</value>
-  </data>
-  <data name="label31.Text" xml:space="preserve">
-    <value>Час політу (найкраще):</value>
-  </data>
-  <data name="label34.Text" xml:space="preserve">
-    <value>Зображення:</value>
-  </data>
-  <data name="LBL_Alternating_lanes.Text" xml:space="preserve">
-    <value>Альтернативні лінії</value>
-  </data>
-  <data name="label33.Text" xml:space="preserve">
-    <value>№ маршрутів:</value>
-  </data>
-  <data name="label36.Text" xml:space="preserve">
-    <value>Увімкнути Дію (о 45д):</value>
-  </data>
-  <data name="label35.Text" xml:space="preserve">
-    <value>Фото кожні (найкраще):</value>
-  </data>
-  <data name="label38.Text" xml:space="preserve">
-    <value>Контроль - S для збереження у файл
-Control-O для завантаження файлу форми</value>
-  </data>
-  <data name="label37.Text" xml:space="preserve">
-    <value>Розділити на сегменти x</value>
-  </data>
-  <data name="rad_trigdist.Text" xml:space="preserve">
-    <value>Дата відкриття угоди</value>
-  </data>
-  <data name="CHK_footprints.Text" xml:space="preserve">
-    <value>Місця розташування</value>
-  </data>
-  <data name="CHK_usespeed.Text" xml:space="preserve">
-    <value>Швидкість для цієї місії</value>
-  </data>
-  <data name="BUT_save.Text" xml:space="preserve">
-    <value>Зберегти</value>
-  </data>
-  <data name="CHK_toandland.Text" xml:space="preserve">
-    <value>Додати Зліт та Злиття</value>
-  </data>
-  <data name="CHK_camdirection.Text" xml:space="preserve">
-    <value>Рух камери у напрямку вперед</value>
-  </data>
-  <data name="CHK_match_spiral_perimeter.Text" xml:space="preserve">
-    <value>Матч Периметр за Полігоном</value>
-  </data>
-  <data name="chk_Corridor.Text" xml:space="preserve">
-    <value>Коридор</value>
-  </data>
-  <data name="CHK_markers.Text" xml:space="preserve">
-    <value>Маркери</value>
-  </data>
-  <data name="rad_digicam.Text" xml:space="preserve">
-    <value>ПОВЕРНИЙ КОНТРОЛЬ</value>
-  </data>
-  <data name="rad_repeatservo.Text" xml:space="preserve">
-    <value>ПОВЕРНУТИ ПЕРЕВЕРДИ</value>
-  </data>
-  <data name="rad_do_set_servo.Text" xml:space="preserve">
-    <value>Виберіть SEO для завантаження</value>
-  </data>
-  <data name="CHK_internals.Text" xml:space="preserve">
-    <value>Міжрядкові</value>
-  </data>
-  <data name="chk_crossgrid.Text" xml:space="preserve">
-    <value>Крос-сітка</value>
-  </data>
-  <data name="LBL_copter_delay.Text" xml:space="preserve">
-    <value>Затримка на WP (сек)</value>
-  </data>
   <data name="label44.Text" xml:space="preserve">
-    <value>Мінімальна швидкість затвору:</value>
+    <value>Мін. швидкість затвора: / Min Shutter Speed:</value>
   </data>
   <data name="label40.Text" xml:space="preserve">
-    <value>Висота землі:</value>
+    <value>Висота землі: / Ground Elevation:</value>
+  </data>
+  <data name="label36.Text" xml:space="preserve">
+    <value>Діаметр повороту (на 45d): / Turn Dia (at 45d):</value>
+  </data>
+  <data name="label35.Text" xml:space="preserve">
+    <value>Фото кожного (приблизно): / Photo every (est):</value>
+  </data>
+  <data name="label31.Text" xml:space="preserve">
+    <value>Час польоту (приблизно): / Flight Time (est):</value>
+  </data>
+  <data name="label25.Text" xml:space="preserve">
+    <value>Відстань між лініями: / Dist between lines:</value>
+  </data>
+  <data name="label30.Text" xml:space="preserve">
+    <value>Площа: / Footprint:</value>
+  </data>
+  <data name="label33.Text" xml:space="preserve">
+    <value>Кількість смуг: / No of Strips:</value>
+  </data>
+  <data name="label34.Text" xml:space="preserve">
+    <value>фотографії: / Pictures:</value>
+  </data>
+  <data name="label29.Text" xml:space="preserve">
+    <value>Роздільна здатність землі: / Ground Resolution: </value>
+  </data>
+  <data name="label27.Text" xml:space="preserve">
+    <value>Відстань між зображеннями: / Dist between images: </value>
+  </data>
+  <data name="label23.Text" xml:space="preserve">
+    <value>Відстань: / Distance: </value>
+  </data>
+  <data name="label22.Text" xml:space="preserve">
+    <value>Площа: / Area: </value>
+  </data>
+  <data name="groupBox5.Text" xml:space="preserve">
+    <value>статистика / Stats</value>
+  </data>
+  <data name="label42.Text" xml:space="preserve">
+    <value>Сервопривод / Servo</value>
+  </data>
+  <data name="label41.Text" xml:space="preserve">
+    <value>ШІМ H / PWM H</value>
+  </data>
+  <data name="label39.Text" xml:space="preserve">
+    <value>PWM L</value>
+  </data>
+  <data name="rad_do_set_servo.Text" xml:space="preserve">
+    <value>ВСТАНОВИТИ СЕРВО / DO_SET_SERVO</value>
+  </data>
+  <data name="chk_stopstart.Text" xml:space="preserve">
+    <value>Починається розрив / Breakup starts</value>
+  </data>
+  <data name="label18.Text" xml:space="preserve">
+    <value>ШІМ / PWM</value>
+  </data>
+  <data name="label17.Text" xml:space="preserve">
+    <value>Час циклу [с] / Cycle Time [s]</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>Сервопривод / Servo</value>
+  </data>
+  <data name="rad_digicam.Text" xml:space="preserve">
+    <value>ЗРОБІТЬ КЕРУВАННЯ DIGICAM / DO_DIGICAM_CONTROL</value>
+  </data>
+  <data name="rad_repeatservo.Text" xml:space="preserve">
+    <value>ПОВТОРИ СЕРВО / DO_REPEAT_SERVO</value>
+  </data>
+  <data name="rad_trigdist.Text" xml:space="preserve">
+    <value>CAM_TRIGG_DIST</value>
+  </data>
+  <data name="groupBox3.Text" xml:space="preserve">
+    <value>Тригерний метод / Trigger Method</value>
+  </data>
+  <data name="BUT_samplephoto.Text" xml:space="preserve">
+    <value>Завантажити зразок фотографії / Load Sample Photo</value>
+  </data>
+  <data name="label21.Text" xml:space="preserve">
+    <value>Обчислені значення / Calculated Values</value>
+  </data>
+  <data name="label19.Text" xml:space="preserve">
+    <value>Поле зору по вертикалі [м] / Field of View Vertical [m]</value>
+  </data>
+  <data name="label20.Text" xml:space="preserve">
+    <value>Поле зору по горизонталі [м] / Field of View Horizontal [m]</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>см/піксель / cm/pixel</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Висота датчика [мм] / Sensor Height [mm]</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>Ширина датчика [мм] / Sensor Width [mm]</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>Висота зображення [пікселі] / Image Height [Pixels]</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>Ширина зображення [пікселі] / Image Width [Pixels]</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>Фокусна відстань [мм] / Focal Length [mm]</value>
+  </data>
+  <data name="BUT_save.Text" xml:space="preserve">
+    <value>зберегти / Save</value>
+  </data>
+  <data name="groupBox2.Text" xml:space="preserve">
+    <value>Параметри камери / Camera Options</value>
+  </data>
+  <data name="tabCamera.Text" xml:space="preserve">
+    <value>Конфігурація камери / Camera Config</value>
+  </data>
+  <data name="LBL_laps.Text" xml:space="preserve">
+    <value>Кількість кіл / Number of Laps</value>
+  </data>
+  <data name="CHK_match_spiral_perimeter.Text" xml:space="preserve">
+    <value>Установіть відповідність між периметром і багатокутником / Match Perimeter to Polygon</value>
+  </data>
+  <data name="LBL_clockwise_laps.Text" xml:space="preserve">
+    <value>Кількість кіл за годинниковою стрілкою / Number of Clockwise Laps</value>
+  </data>
+  <data name="LBL_clockwise_laps1.Text" xml:space="preserve">
+    <value>(-1 для спіралі за годинниковою стрілкою) / (-1 for Clockwise Spiral)</value>
+  </data>
+  <data name="groupBoxSpiral.Text" xml:space="preserve">
+    <value>Спіральні параметри / Spiral Options</value>
+  </data>
+  <data name="chk_optimize_for_distance.Text" xml:space="preserve">
+    <value>Оптимізація для відстані / Optimise for Distance</value>
+  </data>
+  <data name="LBL_Alternating_lanes.Text" xml:space="preserve">
+    <value>Альтернативні смуги / Alternate Lanes</value>
+  </data>
+  <data name="LBL_Lane_Dist.Text" xml:space="preserve">
+    <value>Мінімальне розділення смуг / Min Lane separation</value>
+  </data>
+  <data name="groupBox7.Text" xml:space="preserve">
+    <value>Параметри літака / Plane Options</value>
+  </data>
+  <data name="chk_spline.Text" xml:space="preserve">
+    <value>Сплайн Вихід/Входи / Spline Exit/Entrys</value>
+  </data>
+  <data name="CHK_copter_headingholdlock.Text" xml:space="preserve">
+    <value>Розблокувати з сітки / Unlock from grid</value>
+  </data>
+  <data name="CHK_copter_headinghold.Text" xml:space="preserve">
+    <value>Утримання заголовка / Heading Hold</value>
+  </data>
+  <data name="LBL_copter_delay.Text" xml:space="preserve">
+    <value>Затримка на WP (с) / Delay at WP (sec)</value>
+  </data>
+  <data name="groupBox_copter.Text" xml:space="preserve">
+    <value>Параметри коптера / Copter Options</value>
+  </data>
+  <data name="chk_spiral.Text" xml:space="preserve">
+    <value>Спіраль / Spiral</value>
+  </data>
+  <data name="chk_Corridor.Text" xml:space="preserve">
+    <value>Коридор / Corridor</value>
+  </data>
+  <data name="label43.Text" xml:space="preserve">
+    <value>Ширина коридору [м] / Corridor Width [m]</value>
+  </data>
+  <data name="chk_crossgrid.Text" xml:space="preserve">
+    <value>Поперечна сітка / Cross Grid</value>
+  </data>
+  <data name="label32.Text" xml:space="preserve">
+    <value>LeadIn [м] / LeadIn [m]</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Перекриття [%] / Overlap [%]</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>StartFrom</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>Бокова планка [%] / Sidelap [%]</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Перевищення [м] / OverShoot [m]</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Відстань між лініями [м] / Distance between lines [m]</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Параметри сітки / Grid Options</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Робити фото кожні [м] / Take a picture every [m]</value>
+  </data>
+  <data name="tabGrid.Text" xml:space="preserve">
+    <value>Параметри сітки / Grid Options</value>
+  </data>
+  <data name="label38.Text" xml:space="preserve">
+    <value>Control-S, щоб зберегти у файл
+Control-O, щоб завантажити файл форми
+
+Control-S to save to file
+Control-O to load form file</value>
+  </data>
+  <data name="label37.Text" xml:space="preserve">
+    <value>Розбити на х сегментів / Split into x segments</value>
+  </data>
+  <data name="CHK_usespeed.Text" xml:space="preserve">
+    <value>Використовуйте швидкість для цієї місії / Use speed for this mission</value>
+  </data>
+  <data name="CHK_toandland_RTL.Text" xml:space="preserve">
+    <value>Використовуйте RTL / Use RTL</value>
+  </data>
+  <data name="CHK_toandland.Text" xml:space="preserve">
+    <value>Додайте WP зльоту та посадки / Add Takeoff and Land WP's</value>
+  </data>
+  <data name="label24.Text" xml:space="preserve">
+    <value>Швидкість польоту (оцінка) / Flying Speed (est)</value>
+  </data>
+  <data name="label26.Text" xml:space="preserve">
+    <value>Камера / Camera</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Кут [град] / Angle [deg]</value>
+  </data>
+  <data name="CHK_camdirection.Text" xml:space="preserve">
+    <value>Верхня частина камери спрямована вперед / Camera top facing forward</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Висота / Altitude</value>
+  </data>
+  <data name="groupBox6.Text" xml:space="preserve">
+    <value>Прості параметри / Simple Options</value>
+  </data>
+  <data name="CHK_advanced.Text" xml:space="preserve">
+    <value>Додаткові параметри / Advanced Options</value>
+  </data>
+  <data name="CHK_footprints.Text" xml:space="preserve">
+    <value>Сліди / Footprints</value>
+  </data>
+  <data name="CHK_internals.Text" xml:space="preserve">
+    <value>Внутрішні органи / Internals</value>
+  </data>
+  <data name="CHK_grid.Text" xml:space="preserve">
+    <value>Сітка / Grid</value>
+  </data>
+  <data name="CHK_markers.Text" xml:space="preserve">
+    <value>Маркери / Markers</value>
+  </data>
+  <data name="CHK_boundary.Text" xml:space="preserve">
+    <value>Межа / Boundary</value>
+  </data>
+  <data name="groupBox4.Text" xml:space="preserve">
+    <value>Дисплей / Display</value>
+  </data>
+  <data name="BUT_Accept.Text" xml:space="preserve">
+    <value>прийняти / Accept</value>
+  </data>
+  <data name="tabSimple.Text" xml:space="preserve">
+    <value>просто / Simple</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Опитування (сітка) / Survey (Grid)</value>
   </data>
 </root>

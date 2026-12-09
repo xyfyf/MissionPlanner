@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CHK_mixmode.Text" xml:space="preserve">
+    <value>Элевоны / Elevons</value>
+  </data>
+  <data name="CHK_elevonch2rev.Text" xml:space="preserve">
+    <value>Элевоны CH2 Ред. / Elevons CH2 Rev</value>
+  </data>
+  <data name="CHK_elevonrev.Text" xml:space="preserve">
+    <value>Элевонс Рев. / Elevons Rev</value>
+  </data>
+  <data name="CHK_elevonch1rev.Text" xml:space="preserve">
+    <value>Элевоны CH1 Ред. / Elevons CH1 Rev</value>
+  </data>
+  <data name="groupBoxElevons.Text" xml:space="preserve">
+    <value>Конфигурация Элевона / Elevon Config</value>
+  </data>
+  <data name="BUT_BindDSM8.Text" xml:space="preserve">
+    <value>Привязать DSM8 / Bind DSM8</value>
+  </data>
+  <data name="BUT_BindDSMX.Text" xml:space="preserve">
+    <value>Привязать DSMX / Bind DSMX</value>
+  </data>
+  <data name="BUT_BindDSM2.Text" xml:space="preserve">
+    <value>Привязать DSM2 / Bind DSM2</value>
+  </data>
+  <data name="BUT_Calibrateradio.Text" xml:space="preserve">
+    <value>Калибровка радио / Calibrate Radio</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Привязка спектра / Spektrum Bind</value>
+  </data>
+  <data name="CHK_revch3.Text" xml:space="preserve">
+    <value>Реверс / Reverse</value>
+  </data>
+  <data name="CHK_revch4.Text" xml:space="preserve">
+    <value>Реверс / Reverse</value>
+  </data>
+  <data name="CHK_revch2.Text" xml:space="preserve">
+    <value>Реверс / Reverse</value>
+  </data>
+  <data name="CHK_revch1.Text" xml:space="preserve">
+    <value>Реверс / Reverse</value>
+  </data>
+</root>

@@ -1,0 +1,820 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BadCoords" xml:space="preserve">
+    <value>Плохая широта/долгота / Bad Lat/Lng</value>
+  </data>
+  <data name="CannotGraphField" xml:space="preserve">
+    <value>Невозможно построить график этого поля / Cannot graph this field</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Команду не удалось выполнить
+
+The Command failed to execute
+</value>
+  </data>
+  <data name="ERROR" xml:space="preserve">
+    <value>Ошибка / Error</value>
+  </data>
+  <data name="ErrorClosingLogFile" xml:space="preserve">
+    <value>Ошибка закрытия файлов журнала / Error closing log files</value>
+  </data>
+  <data name="ErrorCommunicating" xml:space="preserve">
+    <value>Ошибка связи с автопилотом / Error communicating with the autopilot</value>
+  </data>
+  <data name="ErrorConnecting" xml:space="preserve">
+    <value>Ошибка подключения
+
+Error Connecting
+</value>
+  </data>
+  <data name="ErrorFeatureNotEnabled" xml:space="preserve">
+    <value>Эта функция не включена в вашей прошивке. / This feature is not enabled in your firmware.</value>
+  </data>
+  <data name="ErrorFirmwareFile" xml:space="preserve">
+    <value>Ошибка загрузки файла прошивки / Error loading firmware file</value>
+  </data>
+  <data name="ErrorLogList" xml:space="preserve">
+    <value>Ошибка получения списка журналов / Error receiving log list</value>
+  </data>
+  <data name="ErrorNoResponse" xml:space="preserve">
+    <value>Ошибка: нет ответа от MAV. / Error: no response from MAV</value>
+  </data>
+  <data name="ErrorNotConnected" xml:space="preserve">
+    <value>Вы не подключены. / You are not connected.</value>
+  </data>
+  <data name="ErrorReceivingParams" xml:space="preserve">
+    <value>Ошибка получения списка
+
+Error receiving list
+</value>
+  </data>
+  <data name="ErrorRejectedByMAV" xml:space="preserve">
+    <value>Ошибка: команда отклонена MAV. / Error: command rejected by MAV</value>
+  </data>
+  <data name="ErrorRenameFile" xml:space="preserve">
+    <value>Ошибка переименования файла / Error renaming file</value>
+  </data>
+  <data name="ErrorSettingParameter" xml:space="preserve">
+    <value>Ошибка настройки параметра / Error setting parameter </value>
+  </data>
+  <data name="ErrorSetValueFailed" xml:space="preserve">
+    <value>Установить {0} не удалось / Set {0} Failed</value>
+  </data>
+  <data name="InvalidAlt" xml:space="preserve">
+    <value>Неверный Alt / Invalid Alt</value>
+  </data>
+  <data name="InvalidBaudRate" xml:space="preserve">
+    <value>Неверная скорость передачи данных / Invalid BaudRate</value>
+  </data>
+  <data name="InvalidField" xml:space="preserve">
+    <value>Неверное поле / Invalid Field</value>
+  </data>
+  <data name="InvalidFileName" xml:space="preserve">
+    <value>Неверное имя файла / Invalid FileName</value>
+  </data>
+  <data name="InvalidNumberEntered" xml:space="preserve">
+    <value>Введен неверный номер
+
+Invalid number entered
+</value>
+  </data>
+  <data name="InvalidPanRange" xml:space="preserve">
+    <value>Неверный диапазон панорамирования / Invalid Pan Range</value>
+  </data>
+  <data name="InvalidPortName" xml:space="preserve">
+    <value>Неверное имя порта / Invalid PortName</value>
+  </data>
+  <data name="InvalidTiltRange" xml:space="preserve">
+    <value>Неверный диапазон наклона / Invalid Tilt Range</value>
+  </data>
+  <data name="InvalidUpdateRate" xml:space="preserve">
+    <value>Неверная частота обновления / Invalid Update Rate</value>
+  </data>
+  <data name="NoFMTMessage" xml:space="preserve">
+    <value>Нет сообщения FMT для / No FMT message for </value>
+  </data>
+  <data name="PleaseConnect" xml:space="preserve">
+    <value>Пожалуйста, сначала подключитесь / Please connect first</value>
+  </data>
+  <data name="PleaseLoadValidFile" xml:space="preserve">
+    <value>Пожалуйста, загрузите действительный файл / Please load a valid file</value>
+  </data>
+  <data name="PleaseSelectCell" xml:space="preserve">
+    <value>Пожалуйста, сначала выберите ячейку / Please select a cell first</value>
+  </data>
+  <data name="SelectComport" xml:space="preserve">
+    <value>Пожалуйста, выберите порт / Please select a comport</value>
+  </data>
+  <data name="WarningLogBrowseFMTMissing" xml:space="preserve">
+    <value>Просмотр журнала не будет работать правильно без сообщений FMT в вашем журнале.
+Кажется, они отсутствуют в вашем журнале.
+
+Log Browse will not function correctly without FMT messages in your log.
+These appear to be missing from your log.</value>
+  </data>
+  <data name="WarningUpdateParamList" xml:space="preserve">
+    <value>Обновить параметры
+НЕ ДЕЛАЙТЕ ЭТОГО, ЕСЛИ ВЫ В ВОЗДУХЕ
+
+Update Params
+DON'T DO THIS IF YOU ARE IN THE AIR
+</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Проверка / Checking </value>
+  </data>
+  <data name="DownloadedFromInternet" xml:space="preserve">
+    <value>Скачано из интернета / Downloaded from internet</value>
+  </data>
+  <data name="Getting" xml:space="preserve">
+    <value>Получение / Getting </value>
+  </data>
+  <data name="GettingUpdatedParams" xml:space="preserve">
+    <value>Получение обновленных параметров / Getting updated parameters</value>
+  </data>
+  <data name="AdvancedParams" xml:space="preserve">
+    <value>Расширенные параметры / Advanced Params</value>
+  </data>
+  <data name="BasicTuning" xml:space="preserve">
+    <value>Базовая настройка / Basic Tuning</value>
+  </data>
+  <data name="BatteryCapacityAsDecimal" xml:space="preserve">
+    <value>"{0}" читается как {1} мАч: '.' и ',' здесь являются десятичными точками. Вы уверены? / "{0}" is read as {1} mAh: '.' and ',' are decimal points here. Are you sure?</value>
+  </data>
+  <data name="Desc" xml:space="preserve">
+    <value>Описание: / Description: </value>
+  </data>
+  <data name="ExtendedTuning" xml:space="preserve">
+    <value>Расширенная настройка / Extended Tuning</value>
+  </data>
+  <data name="FlightModes" xml:space="preserve">
+    <value>Режимы полета / Flight Modes</value>
+  </data>
+  <data name="FullParameterList" xml:space="preserve">
+    <value>Полный список параметров / Full Parameter List</value>
+  </data>
+  <data name="FullParameterTree" xml:space="preserve">
+    <value>Полное дерево параметров / Full Parameter Tree</value>
+  </data>
+  <data name="GeoFence" xml:space="preserve">
+    <value>Геозона / GeoFence</value>
+  </data>
+  <data name="StandardParams" xml:space="preserve">
+    <value>Стандартные параметры / Standard Params</value>
+  </data>
+  <data name="Units" xml:space="preserve">
+    <value>Единицы: {0}{1} / Units: {0}{1}</value>
+  </data>
+  <data name="ProgrammedOK" xml:space="preserve">
+    <value>Успешно запрограммировано / Sucessfully programmed</value>
+  </data>
+  <data name="CONNECTc" xml:space="preserve">
+    <value>ПОДКЛЮЧИТЬ / CONNECT</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Отключить / Disconnect</value>
+  </data>
+  <data name="DISCONNECTc" xml:space="preserve">
+    <value>ОТКЛЮЧИТЬ / DISCONNECT</value>
+  </data>
+  <data name="Failclog" xml:space="preserve">
+    <value>Не удалось создать журнал наземной станции. Этот сеанс не будет записываться. / Failed to create ground station log - wont log this session</value>
+  </data>
+  <data name="NewFirmware" xml:space="preserve">
+    <value>Новая прошивка / New Firmware</value>
+  </data>
+  <data name="NewFirmwareA" xml:space="preserve">
+    <value>Доступна новая прошивка
+
+New firmware available
+</value>
+  </data>
+  <data name="Pleaseup" xml:space="preserve">
+    <value>Пожалуйста, обновите
+
+
+Please upgrade</value>
+  </data>
+  <data name="Stillmoving" xml:space="preserve">
+    <value>Ваша модель все еще движется. Вы уверены, что хотите отключиться? / Your model is still moving are you sure you want to disconnect?</value>
+  </data>
+  <data name="Timeout" xml:space="preserve">
+    <value>Тайм-аут ожидания автосканирования/устройство mavlink не подключено / Timeout waiting for autoscan/no mavlink device connected</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Не удалось подключиться / Connect Failed</value>
+  </data>
+  <data name="ConnectingMavlink" xml:space="preserve">
+    <value>Подключение Мавлинка / Connecting Mavlink</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Готово / Done</value>
+  </data>
+  <data name="GettingParams" xml:space="preserve">
+    <value>Получение параметров / Getting Params</value>
+  </data>
+  <data name="GettingParamsD" xml:space="preserve">
+    <value>Получение параметров... / Getting Params...</value>
+  </data>
+  <data name="Gotparam" xml:space="preserve">
+    <value>Есть параметры / Got param </value>
+  </data>
+  <data name="MavlinkConnecting" xml:space="preserve">
+    <value>Мавлинк подключается... / Mavlink Connecting...</value>
+  </data>
+  <data name="Only1Hb" xml:space="preserve">
+    <value>Получен только 1 Heatbeat / Only 1 Heatbeat Received</value>
+  </data>
+  <data name="Only1HbD" xml:space="preserve">
+    <value>С этого порта был прочитан только 1 пакет Mavlink Heartbeat. Убедитесь, что ваше оборудование настроено правильно.
+Планировщик миссий ожидает 2 действительных пакета пульса перед подключением
+
+Only 1 Mavlink Heartbeat Packets was read from this port - Verify your hardware is setup correctly
+Mission Planner waits for 2 valid heartbeat packets before connecting</value>
+  </data>
+  <data name="Trying" xml:space="preserve">
+    <value>Пытаюсь подключиться.
+Тайм-аут через {0}
+
+Trying to connect.
+Timeout in {0}</value>
+  </data>
+  <data name="CantDetectBoardVersion" xml:space="preserve">
+    <value>Не могу определить версию вашей платы. Пожалуйста, проверьте кабель / Cant detect your Board version. Please check your cabling</value>
+  </data>
+  <data name="CheckPortSettingsOr" xml:space="preserve">
+    <value>Проверить настройки порта или порт используется? / Check port settings or Port in use?</value>
+  </data>
+  <data name="CommunicationErrorNoConnection" xml:space="preserve">
+    <value>Ошибка связи – нет соединения / Communication Error - no connection</value>
+  </data>
+  <data name="DetectedA" xml:space="preserve">
+    <value>Обнаружен / Detected a </value>
+  </data>
+  <data name="DetectingBoardVersion" xml:space="preserve">
+    <value>Версия платы обнаружения / Detecting Board Version</value>
+  </data>
+  <data name="DownloadingFromInternet" xml:space="preserve">
+    <value>Загрузка из Интернета / Downloading from Internet</value>
+  </data>
+  <data name="EppromChanged" xml:space="preserve">
+    <value>Еппром поменял, все ваши настройки при обновлении потеряются,
+Хотите продолжить?
+
+Epprom changed, all your setting will be lost during the update,
+Do you wish to continue?</value>
+  </data>
+  <data name="EppromFormatChanged" xml:space="preserve">
+    <value>Формат Epprom изменен ({0) вместо {1}) / Epprom format changed ({0) vs {1})</value>
+  </data>
+  <data name="FailedDownload" xml:space="preserve">
+    <value>Не удалось загрузить / Failed download</value>
+  </data>
+  <data name="FailedReadHEX" xml:space="preserve">
+    <value>Не удалось прочитать HEX / Failed read HEX</value>
+  </data>
+  <data name="FailedToReadHex" xml:space="preserve">
+    <value>Не удалось прочитать файл прошивки.hex: / Failed to read firmware.hex :</value>
+  </data>
+  <data name="FailedUpload" xml:space="preserve">
+    <value>Не удалось загрузить / Failed upload</value>
+  </data>
+  <data name="GettingFWList" xml:space="preserve">
+    <value>Получение списка прошивки / Getting FW List</value>
+  </data>
+  <data name="GettingFWVersion" xml:space="preserve">
+    <value>Получение версии прошивки / Getting FW Version</value>
+  </data>
+  <data name="InvalidBoardType" xml:space="preserve">
+    <value>Неверный тип платы / Invalid Board Type</value>
+  </data>
+  <data name="PleaseConnectAndBackupConfig" xml:space="preserve">
+    <value>Пожалуйста, подключитесь и сделайте резервную копию вашей конфигурации на вкладке конфигурации. / Please connect and backup your config in the configuration tab.</value>
+  </data>
+  <data name="ReadingHexFile" xml:space="preserve">
+    <value>Чтение шестнадцатеричного файла / Reading Hex File</value>
+  </data>
+  <data name="ReceivedList" xml:space="preserve">
+    <value>Список полученных / Received List</value>
+  </data>
+  <data name="UploadComplete" xml:space="preserve">
+    <value>Загрузка завершена / Upload Complete</value>
+  </data>
+  <data name="UploadingBytesToBoard" xml:space="preserve">
+    <value>Загрузка {0} байт в Board: / Uploading {0} bytes to Board:</value>
+  </data>
+  <data name="VerifyComplete" xml:space="preserve">
+    <value>Проверка завершена / Verify Complete</value>
+  </data>
+  <data name="VerifyFirmware" xml:space="preserve">
+    <value>Проверка прошивки / Verify Firmware</value>
+  </data>
+  <data name="VerifyHeightTitle" xml:space="preserve">
+    <value>Проверьте высоту / Verify Height</value>
+  </data>
+  <data name="VerifyHeightTickRows" xml:space="preserve">
+    <value>Установите флажок для каждой путевой точки, которую необходимо проверить, или установите флажок в заголовке столбца для всех из них.
+
+Tick the box of each waypoint to verify, or the box in the column header for all of them.</value>
+  </data>
+  <data name="VerifyHeightBadDefaultAlt" xml:space="preserve">
+    <value>Значение Alt по умолчанию должно быть целым числом, отличным от 0, в той же единице измерения, что и столбец Alt. / Default Alt must be a whole number other than 0, in the same unit as the Alt column.</value>
+  </data>
+  <data name="VerifyHeightUpdated" xml:space="preserve">
+    <value>Обновлено {0} строк. / {0} row(s) updated.</value>
+  </data>
+  <data name="VerifyHeightNoTerrain" xml:space="preserve">
+    <value>{0} пропущен: данных о местности пока нет. Он загружается в фоновом режиме. Повторите попытку позже. / {0} skipped: no terrain data yet. It downloads in the background, try again shortly.</value>
+  </data>
+  <data name="VerifyHeightNoAltitude" xml:space="preserve">
+    <value>{0} пропущен: команда не имеет ни положения, ни высоты. / {0} skipped: the command has no position or no altitude.</value>
+  </data>
+  <data name="VerifyHeightNoHome" xml:space="preserve">
+    <value>Сначала установите местоположение дома. Относительная высота измеряется от высоты дома. / Set the home location first. Relative altitudes are measured from the home altitude.</value>
+  </data>
+  <data name="UploadSucceededButVerifyFailed" xml:space="preserve">
+    <value>Загрузка прошла успешно, но проверка не удалась: exp {0} получил {1} в / Upload succeeded, but verify failed: exp {0} got {1} at </value>
+  </data>
+  <data name="ReadingHex" xml:space="preserve">
+    <value>Чтение шестнадцатеричного кода / Reading Hex</value>
+  </data>
+  <data name="Warningrallypointdistance" xml:space="preserve">
+    <value>Предупреждение: точки сбора расположены на расстоянии более RALLY_LIMIT_KM. / Warning rally points are located greater than RALLY_LIMIT_KM</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Предупреждение / Warning</value>
+  </data>
+  <data name="WarningAC32" xml:space="preserve">
+    <value>Внимание: если вы устанавливаете AC 3.2 впервые, вам НЕОБХОДИМО повторить калибровку компаса.
+
+Warning, if you are installing AC 3.2 for the first time you MUST redo a Compass calibration.</value>
+  </data>
+  <data name="WarningAC31" xml:space="preserve">
+    <value>Внимание: начиная с версии AC 3.1 двигатели будут вращаться при включенной охране, это настраивается с помощью параметра MOT_SPIN_ARMED.
+
+Warning, as of AC 3.1 motors will spin when armed, configurable through the MOT_SPIN_ARMED parameter</value>
+  </data>
+  <data name="MagCalibMsg" xml:space="preserve">
+    <value>Нажмите «ОК» и перемещайте автопилот вокруг всех осей круговыми движениями. / Please click ok and move the autopilot around all axises in a circular motion</value>
+  </data>
+  <data name="MissingDataPoints" xml:space="preserve">
+    <value>Вам не хватает точек данных. Вы все равно хотите провести калибровку? / You are missing data points. do you want to run the calibration anyway?</value>
+  </data>
+  <data name="RunAnyway" xml:space="preserve">
+    <value>все равно беги / run anyway</value>
+  </data>
+  <data name="UpdateFound" xml:space="preserve">
+    <value>Обновление найдено
+
+Хотите обновить сейчас?
+
+Update Found
+
+Do you wish to update now? </value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Обновить сейчас / Update Now</value>
+  </data>
+  <data name="RawParamWarning" xml:space="preserve">
+    <value>Предупреждение о необработанных параметрах / Raw Param Warning</value>
+  </data>
+  <data name="RawParamWarningi" xml:space="preserve">
+    <value>Все значения на этом экране не проверяются по минимальному/максимальному значению. Пожалуйста, дважды проверьте свой ввод.
+Пожалуйста, используйте стандартные/расширенные параметры для безопасных настроек.
+
+All values on this screen are not min/max checked. Please double check your input.
+Please use Standard/Advanced Params for the safe settings</value>
+  </data>
+  <data name="ShowMeAgain" xml:space="preserve">
+    <value>Показать мне еще раз? / Show me again?</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>ОК / OK</value>
+  </data>
+  <data name="LinkStats" xml:space="preserve">
+    <value>Статистика ссылок / Link Stats</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Стоп / Stop</value>
+  </data>
+  <data name="Connect" xml:space="preserve">
+    <value>Подключиться / Connect</value>
+  </data>
+  <data name="CotStarting" xml:space="preserve">
+    <value>Начало... / Starting...</value>
+  </data>
+  <data name="CotNotSending" xml:space="preserve">
+    <value>Не отправляю / Not sending</value>
+  </data>
+  <data name="CotSentSoFar" xml:space="preserve">
+    <value>{0}, отправлено {1} сообщений / {0}, {1} messages sent</value>
+  </data>
+  <data name="CotSendFailed" xml:space="preserve">
+    <value>Не удалось отправить: {0} / Sending failed: {0}</value>
+  </data>
+  <data name="CotCouldNotStart" xml:space="preserve">
+    <value>Не удалось запустить: {0} / Could not start: {0}</value>
+  </data>
+  <data name="CotStopped" xml:space="preserve">
+    <value>Остановлено / Stopped</value>
+  </data>
+  <data name="CotSendingUdp" xml:space="preserve">
+    <value>Отправка в {0} по UDP / Sending to {0} over UDP</value>
+  </data>
+  <data name="CotSendingMulticast" xml:space="preserve">
+    <value>Отправка на адрес {0} в {1} / Sending to {0} on {1}</value>
+  </data>
+  <data name="CotSendingTcp" xml:space="preserve">
+    <value>Подключено к {0} по TCP / Connected to {0} over TCP</value>
+  </data>
+  <data name="CotReconnecting" xml:space="preserve">
+    <value>Не подключено к {0}, повторите попытку: {1} / Not connected to {0}, trying again: {1}</value>
+  </data>
+  <data name="CotNoAnswer" xml:space="preserve">
+    <value>{0} не ответил / {0} did not answer</value>
+  </data>
+  <data name="CotNoIPv4Address" xml:space="preserve">
+    <value>нет IPv4-адреса для {0} / no IPv4 address for {0}</value>
+  </data>
+  <data name="CotWaitingForClient" xml:space="preserve">
+    <value>Ожидание клиента на TCP-порту {0} / Waiting for a client on TCP port {0}</value>
+  </data>
+  <data name="CotSendingToClients" xml:space="preserve">
+    <value>Отправка клиенту(ам) ({0}) через TCP-порт {1}: {2} / Sending to {0} client(s) on TCP port {1}: {2}</value>
+  </data>
+  <data name="CotSendingSerial" xml:space="preserve">
+    <value>Отправка на {0} со скоростью {1} бод. / Sending to {0} at {1} baud</value>
+  </data>
+  <data name="CotPortInUse" xml:space="preserve">
+    <value>порт {0} используется другой программой / port {0} is in use by another program</value>
+  </data>
+  <data name="CotNoAdapter" xml:space="preserve">
+    <value>сетевой адаптер не включен / no network adapter is up</value>
+  </data>
+  <data name="CotModeTakMulticast" xml:space="preserve">
+    <value>ТАК многоадресная рассылка / TAK Multicast</value>
+  </data>
+  <data name="CotModeUdpClient" xml:space="preserve">
+    <value>UDP-клиент / UDP Client</value>
+  </data>
+  <data name="CotModeTcpClient" xml:space="preserve">
+    <value>TCP-клиент / TCP Client</value>
+  </data>
+  <data name="CotModeTcpHost" xml:space="preserve">
+    <value>TCP-хост / TCP Host</value>
+  </data>
+  <data name="CotAllAdapters" xml:space="preserve">
+    <value>Все адаптеры / All adapters</value>
+  </data>
+  <data name="CotThisPcOnly" xml:space="preserve">
+    <value>Только этот компьютер / This PC only</value>
+  </data>
+  <data name="CotHost" xml:space="preserve">
+    <value>Хост / Host</value>
+  </data>
+  <data name="CotGroup" xml:space="preserve">
+    <value>Группа / Group</value>
+  </data>
+  <data name="CotAdapter" xml:space="preserve">
+    <value>Адаптер / Adapter</value>
+  </data>
+  <data name="CotListenOn" xml:space="preserve">
+    <value>Слушай дальше / Listen on</value>
+  </data>
+  <data name="CotBaud" xml:space="preserve">
+    <value>Бод / Baud</value>
+  </data>
+  <data name="CotEnterHost" xml:space="preserve">
+    <value>Введите адрес для отправки. / Enter the address to send to.</value>
+  </data>
+  <data name="CotEnterPort" xml:space="preserve">
+    <value>Введите порт от 1 до 65535. / Enter a port from 1 to 65535.</value>
+  </data>
+  <data name="CotEnterGroup" xml:space="preserve">
+    <value>Введите группу многоадресной рассылки от 224.0.0.0 до 239.255.255.255. / Enter a multicast group, 224.0.0.0 to 239.255.255.255.</value>
+  </data>
+  <data name="Start" xml:space="preserve">
+    <value>Старт / Start</value>
+  </data>
+  <data name="AreYouSureYouWantToUpload" xml:space="preserve">
+    <value>Вы уверены, что хотите загрузить / Are you sure you want to upload </value>
+  </data>
+  <data name="Beta" xml:space="preserve">
+    <value>Бета / Beta</value>
+  </data>
+  <data name="BetaWarning" xml:space="preserve">
+    <value>Это бета-прошивка, используйте на свой страх и риск!!! / These are beta firmware, use at your own risk!!!</value>
+  </data>
+  <data name="CanNotConnectToComPortAnd" xml:space="preserve">
+    <value>Невозможно подключиться к COM-порту и определить тип платы. / Can not connect to com port and detect board type</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Продолжить / Continue</value>
+  </data>
+  <data name="ErrorUploadingFirmware" xml:space="preserve">
+    <value>Ошибка при загрузке прошивки / Error uploading firmware</value>
+  </data>
+  <data name="Trunk" xml:space="preserve">
+    <value>багажник / trunk</value>
+  </data>
+  <data name="TrunkWarning" xml:space="preserve">
+    <value>Это последняя прошивка багажника, используйте на свой страх и риск!!! / These are the latest trunk firmware, use at your own risk!!!</value>
+  </data>
+  <data name="BadGPSHealth" xml:space="preserve">
+    <value>Нездоровый GPS-сигнал / Unhealthy GPS Signal</value>
+  </data>
+  <data name="BadAirspeed" xml:space="preserve">
+    <value>Нездоровая скорость полета / Unhealthy Airspeed</value>
+  </data>
+  <data name="BadGyroHealth" xml:space="preserve">
+    <value>Плохое здоровье гироскопа / Bad Gyro Health</value>
+  </data>
+  <data name="BadAccelHealth" xml:space="preserve">
+    <value>Плохое здоровье ускорения / Bad Accel Health</value>
+  </data>
+  <data name="BadCompassHealth" xml:space="preserve">
+    <value>Плохое здоровье компаса / Bad Compass Health</value>
+  </data>
+  <data name="BadBaroHealth" xml:space="preserve">
+    <value>Плохое здоровье Баро / Bad Baro Health</value>
+  </data>
+  <data name="BadLiDARHealth" xml:space="preserve">
+    <value>Плохое здоровье LiDAR / Bad LiDAR Health</value>
+  </data>
+  <data name="BadOptFlowHealth" xml:space="preserve">
+    <value>Плохое состояние OptFlow / Bad OptFlow Health</value>
+  </data>
+  <data name="BadorNoTerrainData" xml:space="preserve">
+    <value>Плохие данные о местности или их отсутствие / Bad or No Terrain Data</value>
+  </data>
+  <data name="GeofenceBreach" xml:space="preserve">
+    <value>Нарушение геозоны / Geofence Breach</value>
+  </data>
+  <data name="BadAHRS" xml:space="preserve">
+    <value>Нездоровый AHRS / Unhealthy AHRS</value>
+  </data>
+  <data name="NORCReceiver" xml:space="preserve">
+    <value>НЕТ RC-приемника / NO RC Receiver</value>
+  </data>
+  <data name="AutoWP" xml:space="preserve">
+    <value>Авто WP / Auto WP</value>
+  </data>
+  <data name="EnsurePropsNotOn" xml:space="preserve">
+    <value>Убедитесь, что ваш реквизит не находится на плоскости/квадрокоптере. / Ensure your props are not on the Plane/Quad</value>
+  </data>
+  <data name="FailSafe" xml:space="preserve">
+    <value>Безопасный / FailSafe</value>
+  </data>
+  <data name="Error_binding" xml:space="preserve">
+    <value>Ошибка привязки / Error binding</value>
+  </data>
+  <data name="Put_the_transmitter_in_bind_mode__Receiver_is_waiting" xml:space="preserve">
+    <value>Переведите передатчик в режим привязки. Получатель ждет. / Put the transmitter in bind mode. Receiver is waiting.</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Завершено / Completed</value>
+  </data>
+  <data name="Click_when_Done" xml:space="preserve">
+    <value>Нажмите, когда готово / Click when Done</value>
+  </data>
+  <data name="Saving" xml:space="preserve">
+    <value>Сохранение / Saving</value>
+  </data>
+  <data name="InvalidCert" xml:space="preserve">
+    <value>Неверный сертификат / Invalid Cert</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>Примечание / Note</value>
+  </data>
+  <data name="PleaseUnplugTheBoardAnd" xml:space="preserve">
+    <value>Пожалуйста, отключите плату, затем нажмите «ОК» и снова подключите ее.
+Планировщик миссий будет искать доску в течение 30 секунд.
+
+Please unplug the board, and then press OK and plug back in.
+Mission Planner will look for 30 seconds to find the board</value>
+  </data>
+  <data name="ThisBoardHasBeenRetired" xml:space="preserve">
+    <value>Эта доска удалена. Планировщик миссий загрузит на вашу доску последнюю доступную версию (AC 3.2.1/AP 3.4.0).
+
+This board has been retired, Mission Planner this will upload the last available version to your board (AC 3.2.1/AP 3.4.0)</value>
+  </data>
+  <data name="YouAreUsingUnsupportedHardware" xml:space="preserve">
+    <value>Вы используете неподдерживаемое оборудование.
+Эта плата не содержит действующего сертификата подлинности.
+Пожалуйста, свяжитесь с поставщиком оборудования по поводу подписания вашего оборудования.
+
+You are using unsupported hardware.
+This board does not contain a valid certificate of authenticity.
+Please contact your hardware vendor about signing your hardware.</value>
+  </data>
+  <data name="NoNeedToUpload" xml:space="preserve">
+    <value>Нет необходимости загружать. уже на доске / No need to upload. already on the board</value>
+  </data>
+  <data name="PleaseWaitForTheMusicalTones" xml:space="preserve">
+    <value>Пожалуйста, дождитесь окончания музыкальных звуков, прежде чем нажимать «ОК». / Please wait for the musical tones to finish before clicking OK</value>
+  </data>
+  <data name="ObtainFromModule" xml:space="preserve">
+    <value>Получить из модуля / Obtain From Module</value>
+  </data>
+  <data name="SetHere" xml:space="preserve">
+    <value>Установить здесь / Set Here</value>
+  </data>
+  <data name="TrackerHome" xml:space="preserve">
+    <value>Трекер Главная / Tracker Home</value>
+  </data>
+  <data name="velocity_variance" xml:space="preserve">
+    <value>отклонение скорости / velocity variance</value>
+  </data>
+  <data name="compass_variance" xml:space="preserve">
+    <value>отклонение компаса / compass variance</value>
+  </data>
+  <data name="pos_horiz_variance" xml:space="preserve">
+    <value>Отклонение положения по горизонту / pos horiz variance</value>
+  </data>
+  <data name="pos_vert_variance" xml:space="preserve">
+    <value>Позиционная вертикальная дисперсия / pos vert variance</value>
+  </data>
+  <data name="terrain_alt_variance" xml:space="preserve">
+    <value>Альтернативное изменение местности / terrain alt variance</value>
+  </data>
+  <data name="ekf_accel_error" xml:space="preserve">
+    <value>Ошибка акселерометра EKF / EKF accelerometer error</value>
+  </data>
+  <data name="ChangeThrottle" xml:space="preserve">
+    <value>Изменить дроссель / Change Throttle</value>
+  </data>
+  <data name="Invalid_home_location" xml:space="preserve">
+    <value>Неверное местоположение дома / Invalid home location</value>
+  </data>
+  <data name="Converting_bin_to_log" xml:space="preserve">
+    <value>Преобразование бункера в журнал / Converting bin to log</value>
+  </data>
+  <data name="UpdateNotFound" xml:space="preserve">
+    <value>Обновление недоступно. / No update available.</value>
+  </data>
+  <data name="Failed_to_connect_to_SITL_instance" xml:space="preserve">
+    <value>Не удалось подключиться к экземпляру SITL. / Failed to connect to SITL instance</value>
+  </data>
+  <data name="Scanning_File" xml:space="preserve">
+    <value>Сканирование файла / Scanning File</value>
+  </data>
+  <data name="Zoom_to_the_center_or_the_loaded_file" xml:space="preserve">
+    <value>Масштабировать в центр или загруженный файл? / Zoom to the center or the loaded file?</value>
+  </data>
+  <data name="Zoom_To" xml:space="preserve">
+    <value>Увеличить масштаб / Zoom To</value>
+  </data>
+  <data name="Do_you_want_to_load_this_into_the_flight_data_screen" xml:space="preserve">
+    <value>Хотите загрузить это на экран полетных данных? / Do you want to load this into the flight data screen?</value>
+  </data>
+  <data name="Load_data" xml:space="preserve">
+    <value>Загрузить данные / Load data</value>
+  </data>
+  <data name="Bad_KML_File" xml:space="preserve">
+    <value>Неверный файл KML: / Bad KML File :</value>
+  </data>
+  <data name="No_valid_heartbeats_read_from_port" xml:space="preserve">
+    <value>Нет действительных пульсов, считанных из порта / No valid heartbeats read from port</value>
+  </data>
+  <data name="Bad_Vision_Position" xml:space="preserve">
+    <value>Позиция для плохого зрения / Bad Vision Position</value>
+  </data>
+  <data name="BadLogging" xml:space="preserve">
+    <value>Плохая регистрация / Bad Logging</value>
+  </data>
+  <data name="ParamRefreshRequired" xml:space="preserve">
+    <value>Требуется обновление параметров. Нажмите F5.
+старый №{0} новый №{1}
+
+A Param refresh is required - Please press F5
+old #{0}  new #{1}</value>
+  </data>
+  <data name="Failed_to_download_the_SITL_image" xml:space="preserve">
+    <value>Не удалось загрузить образ SITL. / Failed to download the SITL image.</value>
+  </data>
+  <data name="Not_available_when_used_as_a_windows_store_app" xml:space="preserve">
+    <value>Недоступно при использовании в качестве приложения магазина Windows. / Not available when used as a windows store app</value>
+  </data>
+  <data name="No_firmware_available_for_this_board" xml:space="preserve">
+    <value>Для этой платы нет прошивки! / No firmware available for this board!</value>
+  </data>
+  <data name="OnboardOSD" xml:space="preserve">
+    <value>Встроенное экранное меню / Onboard OSD</value>
+  </data>
+  <data name="User_Params" xml:space="preserve">
+    <value>Параметры пользователя / User Params</value>
+  </data>
+  <data name="Planner" xml:space="preserve">
+    <value>Планировщик / Planner</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Отмена / Cancel</value>
+  </data>
+  <data name="No_valid_sik_radio" xml:space="preserve">
+    <value>Нет действительного сик-радио. / No valid sik radio</value>
+  </data>
+  <data name="MAVFtp" xml:space="preserve">
+    <value>МАВФтп / MAVFtp</value>
+  </data>
+  <data name="Bad_Battery" xml:space="preserve">
+    <value>Плохая батарея / Bad Battery</value>
+  </data>
+  <data name="Bad_Proximity" xml:space="preserve">
+    <value>Плохая близость / Bad Proximity</value>
+  </data>
+  <data name="Bad_SatCom" xml:space="preserve">
+    <value>Плохая спутниковая связь / Bad SatCom</value>
+  </data>
+  <data name="Prearm_check_failed" xml:space="preserve">
+    <value>Предварительная проверка не удалась – проверьте сообщения / Prearm check failed - check messages</value>
+  </data>
+  <data name="Invalid_Location" xml:space="preserve">
+    <value>Неверное местоположение / Invalid Location</value>
+  </data>
+  <data name="Loading" xml:space="preserve">
+    <value>Загрузка / Loading</value>
+  </data>
+  <data name="ZeroAltWarningCopter" xml:space="preserve">
+    <value>WP# {0} имеет нулевую высоту, это означает отсутствие изменения высоты! Если вы хотите нулевую высоту, измените ее на 0,01. Вы хотите продолжить или отменить загрузку wp?
+
+WP# {0} has zero altitude, this means no altitude change! If you want zero altitude, change it to 0.01. Do you want to continue or cancel wp upload?</value>
+  </data>
+  <data name="ZeroAltWarningTitle" xml:space="preserve">
+    <value>Предупреждение о нулевой высоте / Zero Altitude Warning</value>
+  </data>
+  <data name="ZeroAltWarningPlane" xml:space="preserve">
+    <value>WP# {0} имеет нулевую высоту. Если вам действительно нужна нулевая высота, измените ее на 0,01, чтобы обеспечить предсказуемое поведение.
+
+В ArduPlane нулевую высоту можно интерпретировать двумя разными способами: фактическую нулевую высоту или сохранение текущей высоты. Команды WAYPOINT обычно учитывают нулевую высоту, а команды LOITER обычно интерпретируют ее как «использовать текущую высоту», но только если рамка высоты является «относительной». Исключений может быть больше, и это может измениться в будущих версиях.
+
+УСТАНОВИТЕ НОЛЬ ТОЛЬКО ЕСЛИ ВЫ ДЕЙСТВИТЕЛЬНО ПОНИМАЕТЕ, ЧТО ПРОИЗОЙДЕТ В ВАШЕМ СЛУЧАЕ (для уверенности используйте симулятор). [ссылка; https://ardupilot.org/plane/docs/common-mavlink-mission-command-messages-mav_cmd.html;Command Документация]
+
+WP# {0} has zero altitude. If you actually want zero altitude, change it to 0.01 instead for predictable behavior.
+
+On ArduPlane, zero altitudes may interpreted in two different ways: actual zero altitude, or keep current altitude. WAYPOINT commands will generally honor a zero altitude and LOITER commands will generally interpret it as "use current altitude", but only if the altitude frame is "relative". There may be more exceptions and this could change in future versions.
+
+ONLY SET TO ZERO IF YOU REALLY UNDERSTAND EXACTLY WHAT IS GOING TO HAPPEN IN YOUR CASE (use a simulator to be sure).[link;https://ardupilot.org/plane/docs/common-mavlink-mission-command-messages-mav_cmd.html;Command Documentation]</value>
+  </data>
+  <data name="FirmwareSelectionTitle" xml:space="preserve">
+    <value>Выберите прошивку / Select Firmware</value>
+  </data>
+  <data name="FirmwareSelectionPrompt" xml:space="preserve">
+    <value>К этой плате подходит более одной прошивки. Используйте фильтры, чтобы сузить список до нужного.
+
+More than one firmware matches this board. Use the filters to narrow it down to the one you want.</value>
+  </data>
+  <data name="FirmwareSelectionAny" xml:space="preserve">
+    <value>Любой / Any</value>
+  </data>
+  <data name="FirmwareSelectionTooMany" xml:space="preserve">
+    <value>Слишком много совпадений ({0}) – примените дополнительные фильтры. / Too many matches ({0}) - apply more filters</value>
+  </data>
+  <data name="FirmwareSelectionNoMatches" xml:space="preserve">
+    <value>Ни одна прошивка не соответствует текущим фильтрам / No firmware matches the current filters</value>
+  </data>
+  <data name="FirmwareSelectionUpload" xml:space="preserve">
+    <value>Загрузить прошивку / Upload Firmware</value>
+  </data>
+  <data name="FirmwareSelectionVehicleType" xml:space="preserve">
+    <value>Тип транспортного средства / Vehicle Type</value>
+  </data>
+  <data name="FirmwareSelectionReleaseType" xml:space="preserve">
+    <value>Тип выпуска / Release Type</value>
+  </data>
+  <data name="FirmwareSelectionPlatform" xml:space="preserve">
+    <value>Платформа / Platform</value>
+  </data>
+  <data name="FirmwareSelectionVersion" xml:space="preserve">
+    <value>Версия / Version</value>
+  </data>
+  <data name="FirmwareSelectionFormat" xml:space="preserve">
+    <value>Формат / Format</value>
+  </data>
+  <data name="FirmwareSelectionUsbId" xml:space="preserve">
+    <value>USB-идентификатор / USB ID</value>
+  </data>
+  <data name="FirmwareSelectionBoardId" xml:space="preserve">
+    <value>Идентификатор доски / Board ID</value>
+  </data>
+  <data name="FirmwareSelectionBootloaderId" xml:space="preserve">
+    <value>Идентификатор загрузчика / Bootloader ID</value>
+  </data>
+  <data name="FirmwareSelectionFile" xml:space="preserve">
+    <value>Файл / File</value>
+  </data>
+  <data name="FirmwareSelectionPickFile" xml:space="preserve">
+    <value>Пожалуйста, выберите файл для загрузки и загрузки (.apj). / Please pick a file to download and upload (.apj)</value>
+  </data>
+</root>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="textBox1.Text" xml:space="preserve">
+    <value>Как использовать:
+1. Подключите все дроны, включая мастеров (щелкните правой кнопкой мыши на верхней панели значков «Параметры подключения»)
+2. выберите правильный автомобиль и нажмите «Установить наземный мастер».
+3. выберите правильный автомобиль и нажмите «Установить мастер воздуха».
+4. Загрузите путь к дрону Air Master.
+5. установите параметры разделения и отведения
+6. Разрешить всем дронам получить GPS-привязку и выполнить калибровку. (невыполнение этого требования означает, что они могут не пройти предварительную проверку, это можно проверить заранее, чтобы обеспечить бесперебойную работу)
+7. Убедитесь, что ваш наземный мастер готов и ждет на траектории полета.
+8. нажмите «Пуск»
+
+How to Use:
+1. connect all drones including masters (right click top icon bar "connection options")
+2. select the correct vehicle and click set ground master
+3. select the correct vehicle and click set air master
+4. upload the path to the air master drone.
+5. set the seperation and lead options
+6. allow all drones to get gps lock, and calibrate. (failing to do so means they might fail prearm checks, this could be tested beforhand to ensure smooth operation)
+7. ensure your ground master is ready and waiting on the flight path
+8. click start</value>
+  </data>
+</root>

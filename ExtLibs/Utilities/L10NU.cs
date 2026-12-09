@@ -47,6 +47,7 @@ namespace MissionPlanner.Utilities
 
         public static string GetString(string key, string defaultTo)
         {
+            if (BilingualCatalog.Enabled) return BilingualCatalog.Translate(defaultTo);
             if (strings.ContainsKey(key))
             {
                 return strings[key];

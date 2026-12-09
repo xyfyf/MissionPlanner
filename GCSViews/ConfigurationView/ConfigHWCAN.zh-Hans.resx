@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label6.Text" xml:space="preserve">
+    <value>CAN</value>
+  </data>
+  <data name="but_startenum.Text" xml:space="preserve">
+    <value>开始枚举 / Start Enumeration</value>
+  </data>
+  <data name="but_stopenum.Text" xml:space="preserve">
+    <value>停止枚举 / Stop Enumeration</value>
+  </data>
+  <data name="but_saveconfig.Text" xml:space="preserve">
+    <value>保存所有配置 / Save All Config</value>
+  </data>
+  <data name="but_factoryreset.Text" xml:space="preserve">
+    <value>重置配置 / Reset config</value>
+  </data>
+  <data name="checkBox1.Text" xml:space="preserve">
+    <value>恢复出厂设置 / Factory Reset</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>启用 CAN / Enable CAN</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>注意：更改此选项后需要重新启动 / NOTE: a restart is required after changing this option</value>
+  </data>
+</root>

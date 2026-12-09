@@ -54,7 +54,7 @@ namespace MissionPlanner.Controls
 
             form.TopMost = true;
             form.TopLevel = true;
-            form.Text = title;
+            form.Text = MissionPlanner.Utilities.BilingualCatalog.Translate(title);
             form.ClientSize = new Size(396, 150); // Keep the same form width
             form.FormBorderStyle = FormBorderStyle.FixedSingle;
             form.StartPosition = FormStartPosition.CenterScreen;
@@ -66,17 +66,17 @@ namespace MissionPlanner.Controls
             label.AutoSize = true;
             label.Location = new Point(9, y);
             label.Size = new Size(372, 13);
-            label.Text = promptText;
+            label.Text = MissionPlanner.Utilities.BilingualCatalog.Translate(promptText, true);
             label.MaximumSize = new Size(372, 0);
 
             // ComboBox for altitude frame selection (reduce width, aligned next to TextBox)
-            comboBoxFrame.Size = new Size(70, 20);
+            comboBoxFrame.Size = new Size(170, 24);
             comboBoxFrame.DropDownStyle = ComboBoxStyle.DropDownList;
 
             // Add KeyValuePair items for each option
-            comboBoxFrame.Items.Add(new KeyValuePair<string, MAVLink.MAV_FRAME>("Absolute", MAVLink.MAV_FRAME.GLOBAL));
-            comboBoxFrame.Items.Add(new KeyValuePair<string, MAVLink.MAV_FRAME>("Relative", MAVLink.MAV_FRAME.GLOBAL_RELATIVE_ALT));
-            comboBoxFrame.Items.Add(new KeyValuePair<string, MAVLink.MAV_FRAME>("Terrain", MAVLink.MAV_FRAME.GLOBAL_TERRAIN_ALT));
+            comboBoxFrame.Items.Add(new KeyValuePair<string, MAVLink.MAV_FRAME>(MissionPlanner.Utilities.BilingualCatalog.Translate("Absolute"), MAVLink.MAV_FRAME.GLOBAL));
+            comboBoxFrame.Items.Add(new KeyValuePair<string, MAVLink.MAV_FRAME>(MissionPlanner.Utilities.BilingualCatalog.Translate("Relative"), MAVLink.MAV_FRAME.GLOBAL_RELATIVE_ALT));
+            comboBoxFrame.Items.Add(new KeyValuePair<string, MAVLink.MAV_FRAME>(MissionPlanner.Utilities.BilingualCatalog.Translate("Terrain"), MAVLink.MAV_FRAME.GLOBAL_TERRAIN_ALT));
             comboBoxFrame.DisplayMember = "Key";
             comboBoxFrame.ValueMember = "Value";
 
@@ -89,13 +89,13 @@ namespace MissionPlanner.Controls
             textBoxAlt.Text = alt;
 
             // OK Button
-            buttonOk.Size = new Size(75, 23);
-            buttonOk.Text = "OK";
+            buttonOk.Size = new Size(110, 32);
+            buttonOk.Text = MissionPlanner.Utilities.BilingualCatalog.Translate("OK");
             buttonOk.DialogResult = DialogResult.OK;
 
             // Cancel Button
-            buttonCancel.Size = new Size(75, 23);
-            buttonCancel.Text = "Cancel";
+            buttonCancel.Size = new Size(140, 32);
+            buttonCancel.Text = MissionPlanner.Utilities.BilingualCatalog.Translate("Cancel");
             buttonCancel.DialogResult = DialogResult.Cancel;
 
             // Add controls to the form
@@ -117,8 +117,8 @@ namespace MissionPlanner.Controls
             comboBoxFrame.Location = new Point(xMargin, y);
             textBoxAlt.Location = new Point(comboBoxFrame.Location.X + comboBoxFrame.Width + xMargin, y + 4);
             y = y + textBoxAlt.Height + yMargin;
-            buttonOk.Location = new Point(228, y);
-            buttonCancel.Location = new Point(309, y);
+            buttonOk.Location = new Point(126, y);
+            buttonCancel.Location = new Point(244, y);
             // Increase the size of the form.
             form.ClientSize = new Size(396, y + buttonOk.Height + yMargin);
 

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Байты / Bytes</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Байт/с / Bytes/s</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Пакеты / Packets</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Пктс потерян / Pkts Lost</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Качество / Quality</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>Всего байт / Total Bytes</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>Байт/с / Bytes/s</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Пакеты/ы / Packets/s</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>Максимальное время между пакетами (мс) / Max time between packets (ms)</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Скачать / Download</value>
+  </data>
+  <data name="groupBox2.Text" xml:space="preserve">
+    <value>Загрузить / Upload</value>
+  </data>
+  <data name="chk_signing.Text" xml:space="preserve">
+    <value>Подписание / Signing</value>
+  </data>
+  <data name="chk_mavlink2.Text" xml:space="preserve">
+    <value>Мавлинк 2 / Mavlink 2</value>
+  </data>
+  <data name="but_reset.Text" xml:space="preserve">
+    <value>Сброс / Reset</value>
+  </data>
+</root>

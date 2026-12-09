@@ -1,0 +1,350 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="lbl_status1.Text" xml:space="preserve">
+    <value>9999 бит/с / 9999 bps</value>
+  </data>
+  <data name="chk_rtcmmsg.Text" xml:space="preserve">
+    <value>Введите тип MSG / Inject MSG Type</value>
+  </data>
+  <data name="chk_rtcmmsg.ToolTip" xml:space="preserve">
+    <value>Это зависит от версии прошивки, установленной на вашем автопилоте. Если возможно, оставьте ее включенной, поскольку новое сообщение намного лучше справляется с искажениями данных.
+
+This depends on the version of Firmware that is on your autopilot, if posible leave it enabled, as the newer message handles data curruption alot better</value>
+  </data>
+  <data name="lbl_svin.Text" xml:space="preserve">
+    <value>Опрос в / Survey In</value>
+  </data>
+  <data name="lbl_svin.ToolTip" xml:space="preserve">
+    <value>Опрос в информации
+Действителен: является ли опрос действительным
+ИнПрогресс: проводим ли мы сейчас изыскания в своей позиции
+Продолжительность: количество секунд, в течение которых мы проводили опрос.
+Obs: количество наблюдений, использованных в нашем опросе в
+Acc: текущая точность нашего опроса в точке
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
+</value>
+  </data>
+  <data name="chk_autoconfig.Text" xml:space="preserve">
+    <value>Автоматическая настройка приемника / Automatically Configure Receiver</value>
+  </data>
+  <data name="chk_autoconfig.ToolTip" xml:space="preserve">
+    <value>Автоматически настройте приемник, подключенный к выбранному порту, для вывода корректирующих сообщений.
+
+Automatically configure the receiver attached to the selected port to output correction messages.</value>
+  </data>
+  <data name="label22.Text" xml:space="preserve">
+    <value>При подключении приемник начнет «обследование» для определения точного местоположения GPS.
+Съемка завершается, когда местоположение базы RTCM больше не меняется.
+В зависимости от местоположения и сигнала это может занять пару минут.
+
+После завершения опроса вы готовы к работе.
+
+At connect the receiver  will start a “survey-in” to determine the GPS precision location.
+The survey-in is finished when the RTCM Base location is no longer changing.
+Based on the location and signal it could take a couple minutes
+
+Once the survey is completed, you are ready to go.
+</value>
+  </data>
+  <data name="label21.Text" xml:space="preserve">
+    <value>Использование созвездия RTCM / RTCM Constellation Usage</value>
+  </data>
+  <data name="label21.ToolTip" xml:space="preserve">
+    <value>Выберите, для каких созвездий приемник выводит поправки. Большее количество созвездий приводит к более высокой скорости передачи данных.
+
+Choose what constellations the receiver outputs corrections for. More constellations result in a higher data rate.</value>
+  </data>
+  <data name="chk_septentriogalileo.Text" xml:space="preserve">
+    <value>Галилей / Galileo</value>
+  </data>
+  <data name="chk_septentriogalileo.ToolTip" xml:space="preserve">
+    <value>Переключить вывод сообщений Galileo RTCM. / Toggle output of Galileo RTCM messages.</value>
+  </data>
+  <data name="chk_septentriobeidou.Text" xml:space="preserve">
+    <value>Бэйдоу / BeiDou</value>
+  </data>
+  <data name="chk_septentriobeidou.ToolTip" xml:space="preserve">
+    <value>Переключить вывод сообщений BeiDou RTCM. / Toggle output of BeiDou RTCM messages.</value>
+  </data>
+  <data name="chk_septentrioglonass.Text" xml:space="preserve">
+    <value>ГЛОНАСС / GLONASS</value>
+  </data>
+  <data name="chk_septentrioglonass.ToolTip" xml:space="preserve">
+    <value>Переключить вывод сообщений ГЛОНАСС RTCM. / Toggle output of GLONASS RTCM messages.</value>
+  </data>
+  <data name="chk_septentriogps.Text" xml:space="preserve">
+    <value>GPS</value>
+  </data>
+  <data name="chk_septentriogps.ToolTip" xml:space="preserve">
+    <value>Переключить вывод сообщений GPS RTCM. / Toggle output of GPS RTCM messages.</value>
+  </data>
+  <data name="button_septentriortcminterval.Text" xml:space="preserve">
+    <value>Установить интервал / Set Interval</value>
+  </data>
+  <data name="label20.Text" xml:space="preserve">
+    <value>Интервал сообщений RTCM (с) / RTCM Message Interval (s)</value>
+  </data>
+  <data name="label20.ToolTip" xml:space="preserve">
+    <value>Выберите, как часто получатель будет выводить сообщения RTCM. Более низкие значения приводят к более высокой скорости передачи данных.
+
+Choose how often RTCM messages are output by the receiver. Lower values result in a higher data rate.</value>
+  </data>
+  <data name="label19.Text" xml:space="preserve">
+    <value>Сумма сообщения RTCM / RTCM Message Amount</value>
+  </data>
+  <data name="label19.ToolTip" xml:space="preserve">
+    <value>Выберите степень детализации сообщений RTCM. Более высокие значения приводят к более высокой скорости передачи данных.
+
+Choose the amount of detail in the RTCM messages. Higher values result in a higher data rate.</value>
+  </data>
+  <data name="cmb_septentriortcmamount.Items" xml:space="preserve">
+    <value>Лайт / Lite</value>
+  </data>
+  <data name="cmb_septentriortcmamount.Items1" xml:space="preserve">
+    <value>Базовый / Basic</value>
+  </data>
+  <data name="cmb_septentriortcmamount.Items2" xml:space="preserve">
+    <value>Полный / Full</value>
+  </data>
+  <data name="chk_septentriofixedposition.Text" xml:space="preserve">
+    <value>Фиксированное положение / Fixed Position</value>
+  </data>
+  <data name="chk_septentriofixedposition.ToolTip" xml:space="preserve">
+    <value>Введите фиксированное положение антенны базовой станции вместо того, чтобы позволить приемнику определить его автоматически. Это может повысить точность поправок.
+
+Enter a fixed position for the base station antenna instead of letting the receiver determine it automatically. This can improve the precision of the corrections.
+</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>Отношение (WGS84) / Atitude (WGS84)</value>
+  </data>
+  <data name="label17.Text" xml:space="preserve">
+    <value>Долгота (WGS84) / Longitude (WGS84)</value>
+  </data>
+  <data name="label18.Text" xml:space="preserve">
+    <value>Высота (м) / Altitude (m)</value>
+  </data>
+  <data name="button_septentriosetposition.Text" xml:space="preserve">
+    <value>Установить положение / Set Position</value>
+  </data>
+  <data name="but_restartsvin.Text" xml:space="preserve">
+    <value>Перезапустить / Restart</value>
+  </data>
+  <data name="but_restartsvin.ToolTip" xml:space="preserve">
+    <value>Используется для сохранения текущего положения базовой станции при съемке. / Used to save the current base station positon as surveyed</value>
+  </data>
+  <data name="chk_m8p_130p.Text" xml:space="preserve">
+    <value>M8P fw 130+/F9P</value>
+  </data>
+  <data name="chk_m8p_130p.ToolTip" xml:space="preserve">
+    <value>Если на вашей базе и вездеходе установлена прошивка ublox 1.30 или выше, установите этот флажок. / If you base and rover both have ublox firmware 1.30 or above, tick this box</value>
+  </data>
+  <data name="but_save_basepos.Text" xml:space="preserve">
+    <value>Сохранить текущую позицию / Save Current Position</value>
+  </data>
+  <data name="but_save_basepos.ToolTip" xml:space="preserve">
+    <value>Используется для сохранения текущего положения базовой станции при съемке. / Used to save the current base station positon as surveyed</value>
+  </data>
+  <data name="Lat.HeaderText" xml:space="preserve">
+    <value>Широта/ECEFX / Lat/ECEFX</value>
+  </data>
+  <data name="Long.HeaderText" xml:space="preserve">
+    <value>Длинный/ECEFY / Long/ECEFY</value>
+  </data>
+  <data name="Alt.HeaderText" xml:space="preserve">
+    <value>Альтернативный/ECEFZ / Alt/ECEFZ</value>
+  </data>
+  <data name="BaseName1.HeaderText" xml:space="preserve">
+    <value>Имя / Name</value>
+  </data>
+  <data name="Use.HeaderText" xml:space="preserve">
+    <value>Использование / Use</value>
+  </data>
+  <data name="Delete.HeaderText" xml:space="preserve">
+    <value>Удалить / Delete</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Время(а) / Time(s)</value>
+  </data>
+  <data name="txt_surveyinAcc.ToolTip" xml:space="preserve">
+    <value>Опрос на точность триггера. должен получить это ниже / Survey in accuracy trigger. must get bellow this</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>SurveyIn Acc(м) / SurveyIn Acc(m)</value>
+  </data>
+  <data name="label1.ToolTip" xml:space="preserve">
+    <value>Для завершения опроса должны быть соблюдены как точность, так и продолжительность.
+т.е. точность менее 2 м и длительность наблюдений более 60 секунд.
+
+Both accuracy and duration must be meet in order for the survey in to complete
+ie less than 2 m accuracy, and Greater than 60 seconds of observations</value>
+  </data>
+  <data name="txt_surveyinDur.ToolTip" xml:space="preserve">
+    <value>Обследование в минимальные сроки. Должно быть больше этого числа / Survey in minimum time. Must be larger than this number</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>Опрос в / Survey In</value>
+  </data>
+  <data name="label10.ToolTip" xml:space="preserve">
+    <value>Опрос в информации
+Действителен: является ли опрос действительным
+ИнПрогресс: проводим ли мы сейчас изыскания в своей позиции
+Продолжительность: количество секунд, в течение которых мы проводили опрос.
+Obs: количество наблюдений, использованных в нашем опросе в
+Acc: текущая точность нашего опроса в точке
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
+</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>Опрос в / Survey In</value>
+  </data>
+  <data name="label7.ToolTip" xml:space="preserve">
+    <value>Опрос в информации
+Действителен: является ли опрос действительным
+ИнПрогресс: проводим ли мы сейчас изыскания в своей позиции
+Продолжительность: количество секунд, в течение которых мы проводили опрос.
+Obs: количество наблюдений, использованных в нашем опросе в
+Acc: текущая точность нашего опроса в точке
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
+</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Опрос в / Survey In</value>
+  </data>
+  <data name="label9.ToolTip" xml:space="preserve">
+    <value>Опрос в информации
+Действителен: является ли опрос действительным
+ИнПрогресс: проводим ли мы сейчас изыскания в своей позиции
+Продолжительность: количество секунд, в течение которых мы проводили опрос.
+Obs: количество наблюдений, использованных в нашем опросе в
+Acc: текущая точность нашего опроса в точке
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
+</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Опрос в / Survey In</value>
+  </data>
+  <data name="label8.ToolTip" xml:space="preserve">
+    <value>Опрос в информации
+Действителен: является ли опрос действительным
+ИнПрогресс: проводим ли мы сейчас изыскания в своей позиции
+Продолжительность: количество секунд, в течение которых мы проводили опрос.
+Obs: количество наблюдений, использованных в нашем опросе в
+Acc: текущая точность нашего опроса в точке
+
+Survey in information
+Valid: is the survey in valid
+InProgress: are we currently surveying in our position
+Duration: the number of seconds we have surveyed in
+Obs: number of obsivation used in our survey in
+Acc: current accuracy of our survey in point
+</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Опрос в / Survey In</value>
+  </data>
+  <data name="groupBox_autoconfig.Text" xml:space="preserve">
+    <value>Параметры автоматической настройки / Automatic Config Options</value>
+  </data>
+  <data name="chk_sendgga.Text" xml:space="preserve">
+    <value>Отправить NTRIP GGA? (ВРС/Смарт) / Send NTRIP GGA? (VRS/Smart)</value>
+  </data>
+  <data name="chk_sendgga.ToolTip" xml:space="preserve">
+    <value>Это зависит от версии прошивки, установленной на вашем автопилоте. Если возможно, оставьте ее включенной, поскольку новое сообщение намного лучше справляется с искажениями данных.
+
+This depends on the version of Firmware that is on your autopilot, if posible leave it enabled, as the newer message handles data curruption alot better</value>
+  </data>
+  <data name="check_sendntripv1.Text" xml:space="preserve">
+    <value>Отправить протокол NTRIP v1.0? / Send NTRIP protocol v1.0 ?</value>
+  </data>
+  <data name="check_sendntripv1.ToolTip" xml:space="preserve">
+    <value>Некоторые старые устройства NTRIP, такие как RTKLIB, не поддерживают протокол NTRIP версии 2.0. Установите флажок, чтобы вернуться к протоколу v1.0.
+
+Some older NTRIP casters, such as RTKLIB, don't allow NTRIP protocol v2.0. Check the box to get back on Protocol v1.0</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Скорость входных данных / Input data rate</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Скорость выходных данных / Output data rate</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>База РТКМ / RTCM Base </value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>Просмотрено сообщений / Messages Seen</value>
+  </data>
+  <data name="labelmsgseen.Text" xml:space="preserve">
+    <value>rtcm0000
+rtcm0000</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>База / Base</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>GPS / Gps</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>Глонасс / Glonass</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>Галилей / Galileo</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>Бэйдоу / Beidou</value>
+  </data>
+  <data name="groupBox2.Text" xml:space="preserve">
+    <value>РТКМ / RTCM</value>
+  </data>
+  <data name="groupBox3.Text" xml:space="preserve">
+    <value>Статус ссылки / Link Status</value>
+  </data>
+  <data name="comboBoxConfigType.Items" xml:space="preserve">
+    <value>УБлокс M8P/F9P / UBlox M8P/F9P</value>
+  </data>
+  <data name="comboBoxConfigType.Items1" xml:space="preserve">
+    <value>Септентрио / Septentrio</value>
+  </data>
+  <data name="comboBoxConfigType.Items2" xml:space="preserve">
+    <value>Юникор UM982 / Unicore UM982</value>
+  </data>
+  <data name="BUT_connect.Text" xml:space="preserve">
+    <value>Подключиться / Connect</value>
+  </data>
+</root>

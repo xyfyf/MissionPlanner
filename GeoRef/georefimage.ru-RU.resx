@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Смещение секунд / Seconds offset</value>
+  </data>
+  <data name="BUT_Geotagimages.Text" xml:space="preserve">
+    <value>Изображения с геотегами / GeoTag Images</value>
+  </data>
+  <data name="BUT_estoffset.Text" xml:space="preserve">
+    <value>Оценить смещение / Estimate Offset</value>
+  </data>
+  <data name="BUT_doit.Text" xml:space="preserve">
+    <value>Предварительная обработка / Pre-process</value>
+  </data>
+  <data name="BUT_browsedir.Text" xml:space="preserve">
+    <value>Просмотр изображений / Browse Pictures</value>
+  </data>
+  <data name="BUT_browselog.Text" xml:space="preserve">
+    <value>Просмотр журнала / Browse Log</value>
+  </data>
+  <data name="BUT_networklinkgeoref.Text" xml:space="preserve">
+    <value>Местоположение кмл / Location Kml</value>
+  </data>
+  <data name="RDIO_TimeOffset.Text" xml:space="preserve">
+    <value>Смещение времени / Time offset</value>
+  </data>
+  <data name="RDIO_CAMMsgSynchro.Text" xml:space="preserve">
+    <value>CAM-сообщение / CAM Message</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Вращение / Rotation</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Перекрестное поле зрения / Cross fov</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>Направление обзора / Dir fov</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Минимальная выдержка (с) (CAM) / Min Shutter (s) (CAM)</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Удалить изображение в конце / Drop image at end</value>
+  </data>
+  <data name="lbldrpstart.Text" xml:space="preserve">
+    <value>Удалить изображение в начале / Drop image at start</value>
+  </data>
+  <data name="chk_usegps2.Text" xml:space="preserve">
+    <value>Используйте GPS2 / Use GPS2</value>
+  </data>
+  <data name="label28.Text" xml:space="preserve">
+    <value>Относительная альтернативная база / Rel Alt base</value>
+  </data>
+  <data name="CHECK_AMSLAlt_Use.Text" xml:space="preserve">
+    <value>Используйте альтернативный вариант AMSL / Use AMSL Alt</value>
+  </data>
+  <data name="label27.Text" xml:space="preserve">
+    <value>Задержка срабатывания затвора (мс) / Shutter lag (ms)</value>
+  </data>
+  <data name="chk_cammsg.Text" xml:space="preserve">
+    <value>Используйте сообщения камеры / Use Cam Messages</value>
+  </data>
+  <data name="RDIO_trigmsg.Text" xml:space="preserve">
+    <value>Триггерное сообщение / Trigger Message</value>
+  </data>
+  <data name="chk_camusegpsalt.Text" xml:space="preserve">
+    <value>Используйте GPSAlt / Use GPSAlt</value>
+  </data>
+  <data name="chk_trigusergpsalt.Text" xml:space="preserve">
+    <value>Используйте GPSAlt / Use GPSAlt</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Географические ссылки на изображения / Geo Ref Images</value>
+  </data>
+</root>

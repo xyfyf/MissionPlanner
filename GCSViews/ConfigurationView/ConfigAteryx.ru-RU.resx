@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="groupBox3.Text" xml:space="preserve">
+    <value>Дроссель 0-100% / Throttle 0-100%</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Значение ФС / FS Value</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>Макс / Max</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>Мин / Min</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Круиз / Cruise</value>
+  </data>
+  <data name="groupBox8.Text" xml:space="preserve">
+    <value>Пид сервопривода / Servo Roll Pid</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Интер Лим / Int Lim</value>
+  </data>
+  <data name="label49.Text" xml:space="preserve">
+    <value>Лим усилий / Effort Lim</value>
+  </data>
+  <data name="label50.Text" xml:space="preserve">
+    <value>Д / D</value>
+  </data>
+  <data name="label51.Text" xml:space="preserve">
+    <value>я / I</value>
+  </data>
+  <data name="label52.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Пид шага сервопривода / Servo Pitch Pid</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Интер Лим / Int Lim</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Лим усилий / Effort Lim</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Д / D</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>я / I</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox2.Text" xml:space="preserve">
+    <value>Энергетическая высота / Energy Height</value>
+  </data>
+  <data name="label26.Text" xml:space="preserve">
+    <value>Диапазон ЕН / EH Range</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>Интер Лим / Int Lim</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>Лим усилий / Effort Lim</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>Д / D</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>я / I</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox4.Text" xml:space="preserve">
+    <value>Направляемся к рулону / Heading to Roll</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>Интер Лим / Int Lim</value>
+  </data>
+  <data name="label17.Text" xml:space="preserve">
+    <value>Лим усилий / Effort Lim</value>
+  </data>
+  <data name="label18.Text" xml:space="preserve">
+    <value>Д / D</value>
+  </data>
+  <data name="label19.Text" xml:space="preserve">
+    <value>я / I</value>
+  </data>
+  <data name="label20.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox5.Text" xml:space="preserve">
+    <value>Скорость полета по тангажу / Airspeed to Pitch</value>
+  </data>
+  <data name="label21.Text" xml:space="preserve">
+    <value>Интер Лим / Int Lim</value>
+  </data>
+  <data name="label22.Text" xml:space="preserve">
+    <value>Лим усилий / Effort Lim</value>
+  </data>
+  <data name="label23.Text" xml:space="preserve">
+    <value>Д / D</value>
+  </data>
+  <data name="label24.Text" xml:space="preserve">
+    <value>я / I</value>
+  </data>
+  <data name="label25.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox6.Text" xml:space="preserve">
+    <value>Сервопривод отклонения от курса / Servo Yaw Pid</value>
+  </data>
+  <data name="label30.Text" xml:space="preserve">
+    <value>Предел скорости отклонения от курса / Yaw Rate Limit</value>
+  </data>
+  <data name="label31.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox7.Text" xml:space="preserve">
+    <value>Трек и орбита / Track and Orbit</value>
+  </data>
+  <data name="label28.Text" xml:space="preserve">
+    <value>Радиус по умолчанию / Default Radius</value>
+  </data>
+  <data name="label29.Text" xml:space="preserve">
+    <value>Усиление орбиты / Orbit Gain</value>
+  </data>
+  <data name="label32.Text" xml:space="preserve">
+    <value>Угол входа / Entry Angle</value>
+  </data>
+  <data name="label33.Text" xml:space="preserve">
+    <value>Отслеживание усиления / Track Gain</value>
+  </data>
+  <data name="groupBox9.Text" xml:space="preserve">
+    <value>Углы навигации / Navigation Angles</value>
+  </data>
+  <data name="label27.Text" xml:space="preserve">
+    <value>Минимальная подача / Pitch Min</value>
+  </data>
+  <data name="label34.Text" xml:space="preserve">
+    <value>Максимальный шаг / Pitch Max</value>
+  </data>
+  <data name="label35.Text" xml:space="preserve">
+    <value>Банк Мин / Bank Min</value>
+  </data>
+  <data name="label36.Text" xml:space="preserve">
+    <value>Банк Макс / Bank Max</value>
+  </data>
+  <data name="groupBox10.Text" xml:space="preserve">
+    <value>Настройки высотомера / Altimeter Settings</value>
+  </data>
+  <data name="label37.Text" xml:space="preserve">
+    <value>в ртути / in Hg</value>
+  </data>
+  <data name="label38.Text" xml:space="preserve">
+    <value>Полевая отметка / Field Elev</value>
+  </data>
+  <data name="groupBox11.Text" xml:space="preserve">
+    <value>Взлет/Посадка / Take Off / Landing</value>
+  </data>
+  <data name="label39.Text" xml:space="preserve">
+    <value>Скорость приближения / Approach Speed</value>
+  </data>
+  <data name="label40.Text" xml:space="preserve">
+    <value>Минимальный шаг TO / Min TO Pitch</value>
+  </data>
+  <data name="groupBox12.Text" xml:space="preserve">
+    <value>Скорость полета м/с / Airspeed m/s</value>
+  </data>
+  <data name="label42.Text" xml:space="preserve">
+    <value>Макс. скорость полета / Max Airspeed</value>
+  </data>
+  <data name="label43.Text" xml:space="preserve">
+    <value>Минимальная скорость полета / Min Airspeed</value>
+  </data>
+  <data name="label44.Text" xml:space="preserve">
+    <value>Круиз / Cruise</value>
+  </data>
+  <data name="groupBox13.Text" xml:space="preserve">
+    <value>Ролл до отметки / Roll to Elev</value>
+  </data>
+  <data name="BUT_read_flash.Text" xml:space="preserve">
+    <value>Чтение Flash / Read Flash</value>
+  </data>
+  <data name="BUT_write_flash.Text" xml:space="preserve">
+    <value>Запись Flash / Write Flash</value>
+  </data>
+  <data name="BUT_rerequestparams.Text" xml:space="preserve">
+    <value>Обновить параметры / Refresh Params</value>
+  </data>
+  <data name="BUT_writePIDS.Text" xml:space="preserve">
+    <value>Написать параметры / Write Params</value>
+  </data>
+</root>

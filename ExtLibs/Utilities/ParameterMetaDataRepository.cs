@@ -26,6 +26,16 @@ namespace MissionPlanner.Utilities
         /// <returns></returns>
         public static string GetParameterMetaData(string nodeKey, string metaKey, string vechileType)
         {
+            var english = GetRawParameterMetaData(nodeKey, metaKey, vechileType);
+            if (metaKey == ParameterMetaDataConstants.Description)
+                return BilingualCatalog.Translate(english, true);
+            if (metaKey == ParameterMetaDataConstants.DisplayName)
+                return BilingualCatalog.Translate(english);
+            return english;
+        }
+
+        private static string GetRawParameterMetaData(string nodeKey, string metaKey, string vechileType)
+        {
             lock (_cache)
             {
                 var ans = _cache.Get(nodeKey + metaKey + vechileType) as string;
@@ -87,7 +97,7 @@ namespace MissionPlanner.Utilities
                     {
                         string[] valParts = val.Split(new[] {':'});
                         splitValues.Add(new KeyValuePair<int, string>(int.Parse(valParts[0].Trim()),
-                            (valParts.Length > 1) ? valParts[1].Trim() : valParts[0].Trim()));
+                            BilingualCatalog.Translate((valParts.Length > 1) ? valParts[1].Trim() : valParts[0].Trim())));
                     }
                     catch
                     {
@@ -119,7 +129,7 @@ namespace MissionPlanner.Utilities
                     {
                         string[] valParts = val.Split(new[] {':'});
                         splitValues.Add(new KeyValuePair<int, string>(int.Parse(valParts[0].Trim()),
-                            (valParts.Length > 1) ? valParts[1].Trim() : valParts[0].Trim()));
+                            BilingualCatalog.Translate((valParts.Length > 1) ? valParts[1].Trim() : valParts[0].Trim())));
                     }
                     catch
                     {

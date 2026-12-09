@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label33.Text" xml:space="preserve">
+    <value>Датчик / Sensor</value>
+  </data>
+  <data name="label26.Text" xml:space="preserve">
+    <value>Формат видео / Video Format</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>HUD</value>
+  </data>
+  <data name="CHK_GDIPlus.Text" xml:space="preserve">
+    <value>GDI+ (старый тип/без аппаратного ускорения) / GDI+ (old type/no HW acceleration)</value>
+  </data>
+  <data name="label24.Text" xml:space="preserve">
+    <value>Путевые точки / Waypoints</value>
+  </data>
+  <data name="CHK_loadwponconnect.Text" xml:space="preserve">
+    <value>Загрузить путевые точки при подключении? / Load Waypoints on connect?</value>
+  </data>
+  <data name="label23.Text" xml:space="preserve">
+    <value>Длина трека / Track Length</value>
+  </data>
+  <data name="CHK_speechaltwarning.Text" xml:space="preserve">
+    <value>Альтернативное предупреждение / Alt Warning</value>
+  </data>
+  <data name="label108.Text" xml:space="preserve">
+    <value>Подключить Сброс / Connect Reset</value>
+  </data>
+  <data name="CHK_resetapmonconnect.Text" xml:space="preserve">
+    <value>Сброс при подключении USB (переключение DTR) / Reset on USB Connect (toggle DTR)</value>
+  </data>
+  <data name="CHK_mavdebug.Text" xml:space="preserve">
+    <value>Отладка сообщений Mavlink / Mavlink Message Debug</value>
+  </data>
+  <data name="label107.Text" xml:space="preserve">
+    <value>ЖК / RC</value>
+  </data>
+  <data name="label104.Text" xml:space="preserve">
+    <value>Режим/статус / Mode/Status</value>
+  </data>
+  <data name="label103.Text" xml:space="preserve">
+    <value>Позиция / Position</value>
+  </data>
+  <data name="label102.Text" xml:space="preserve">
+    <value>Отношение / Attitude</value>
+  </data>
+  <data name="label101.Text" xml:space="preserve">
+    <value>Тарифы на телеметрию / Telemetry Rates</value>
+  </data>
+  <data name="label99.Text" xml:space="preserve">
+    <value>ПРИМЕЧАНИЕ. На вкладке «Конфигурация» эти единицы НЕ будут отображаться, поскольку это необработанные значения.
+
+NOTE: The Configuration Tab will NOT display these units, as those are raw values.
+</value>
+  </data>
+  <data name="label98.Text" xml:space="preserve">
+    <value>Единицы скорости / Speed Units</value>
+  </data>
+  <data name="label97.Text" xml:space="preserve">
+    <value>Единицы измерения расстояния / Dist Units</value>
+  </data>
+  <data name="label96.Text" xml:space="preserve">
+    <value>Джойстик / Joystick</value>
+  </data>
+  <data name="label95.Text" xml:space="preserve">
+    <value>Речь / Speech</value>
+  </data>
+  <data name="CHK_speechbattery.Text" xml:space="preserve">
+    <value>Предупреждение о батарее / Battery Warning</value>
+  </data>
+  <data name="CHK_speechcustom.Text" xml:space="preserve">
+    <value>30-секундный интервал / 30s Interval</value>
+  </data>
+  <data name="CHK_speechmode.Text" xml:space="preserve">
+    <value>Режим / Mode </value>
+  </data>
+  <data name="CHK_speechwaypoint.Text" xml:space="preserve">
+    <value>Путевая точка / Waypoint</value>
+  </data>
+  <data name="label94.Text" xml:space="preserve">
+    <value>Цвет экранного меню / OSD Color</value>
+  </data>
+  <data name="label93.Text" xml:space="preserve">
+    <value>Язык пользовательского интерфейса / UI Language</value>
+  </data>
+  <data name="CHK_enablespeech.Text" xml:space="preserve">
+    <value>Включить речь / Enable Speech</value>
+  </data>
+  <data name="CHK_hudshow.Text" xml:space="preserve">
+    <value>Включить наложение HUD / Enable HUD Overlay</value>
+  </data>
+  <data name="label92.Text" xml:space="preserve">
+    <value>Видеоустройство / Video Device</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Карта Следовать / Map Follow</value>
+  </data>
+  <data name="CHK_maprotation.Text" xml:space="preserve">
+    <value>Карта повернута, чтобы следовать за самолетом / Map is rotated to follow the plane</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Расстояние до дома / Dist to Home</value>
+  </data>
+  <data name="CHK_disttohomeflightdata.Text" xml:space="preserve">
+    <value>Отображение в Flightdata / Display in Flightdata</value>
+  </data>
+  <data name="BUT_Joystick.Text" xml:space="preserve">
+    <value>Настройка джойстика / Joystick Setup</value>
+  </data>
+  <data name="BUT_videostop.Text" xml:space="preserve">
+    <value>Стоп / Stop</value>
+  </data>
+  <data name="BUT_videostart.Text" xml:space="preserve">
+    <value>Старт / Start</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Путь журнала / Log Path</value>
+  </data>
+  <data name="BUT_logdirbrowse.Text" xml:space="preserve">
+    <value>Обзор / Browse</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Тема / Theme</value>
+  </data>
+  <data name="BUT_themecustom.Text" xml:space="preserve">
+    <value>Пользовательский / Custom</value>
+  </data>
+  <data name="CHK_speecharmdisarm.Text" xml:space="preserve">
+    <value>Постановка/снятие с охраны / Arm/Disarm</value>
+  </data>
+  <data name="BUT_Vario.Text" xml:space="preserve">
+    <value>Старт/Стоп Варио / Start/Stop Vario</value>
+  </data>
+  <data name="chk_analytics.Text" xml:space="preserve">
+    <value>Анонная статистика отказа / OptOut Anon Stats</value>
+  </data>
+  <data name="CHK_beta.Text" xml:space="preserve">
+    <value>Бета-обновления / Beta Updates</value>
+  </data>
+  <data name="CHK_Password.Text" xml:space="preserve">
+    <value>Конфигурация защиты паролем / Password Protect Config</value>
+  </data>
+  <data name="CHK_speechlowspeed.Text" xml:space="preserve">
+    <value>Низкая скорость / Low Speed</value>
+  </data>
+  <data name="CHK_showairports.Text" xml:space="preserve">
+    <value>Показать аэропорты / Show Airports</value>
+  </data>
+  <data name="chk_ADSB.Text" xml:space="preserve">
+    <value>АДСБ / ADSB</value>
+  </data>
+  <data name="chk_tfr.Text" xml:space="preserve">
+    <value>СКР / TFR's</value>
+  </data>
+  <data name="chk_temp.Text" xml:space="preserve">
+    <value>Экран тестирования / Testing Screen</value>
+  </data>
+  <data name="chk_norcreceiver.Text" xml:space="preserve">
+    <value>Нет RC-приемника / No RC Receiver</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Макет / Layout</value>
+  </data>
+  <data name="CHK_AutoParamCommit.Text" xml:space="preserve">
+    <value>Параметры автоматической фиксации / Auto Commit Params</value>
+  </data>
+  <data name="chk_shownofly.Text" xml:space="preserve">
+    <value>Нет полета / No Fly</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>Альтернативные юниты / Alt Units</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>Идентификатор ГКС / GCS ID</value>
+  </data>
+  <data name="CHK_params_bg.Text" xml:space="preserve">
+    <value>Загрузка параметров в фоновом режиме / Params Download in BackGround</value>
+  </data>
+  <data name="chk_slowMachine.Text" xml:space="preserve">
+    <value>Работа на медленном компьютере / Runing on a slow computer</value>
+  </data>
+  <data name="CHK_speechArmedOnly.Text" xml:space="preserve">
+    <value>Только когда вооружен / Only when Armed</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>ПРИМЕЧАНИЕ. Установите низкий уровень СЕРЬЕЗНОСТИ, чтобы говорить. / NOTE: Set the low level of SEVERITY to speak</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Неактивный самолет / Inactive Aircraft</value>
+  </data>
+  <data name="chk_displaycog.Text" xml:space="preserve">
+    <value>Отображение центра тяжести / Display COG</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>Иконка самолета / Aircraft Icon</value>
+  </data>
+  <data name="chk_displayheading.Text" xml:space="preserve">
+    <value>Отобразить заголовок / Display Heading</value>
+  </data>
+  <data name="chk_displaynavbearing.Text" xml:space="preserve">
+    <value>Отображение навигационного направления / Display Nav Bearing</value>
+  </data>
+  <data name="chk_displayradius.Text" xml:space="preserve">
+    <value>Отображение радиуса поворота / Display Turn Radius</value>
+  </data>
+  <data name="chk_displaytarget.Text" xml:space="preserve">
+    <value>Отобразить цель / Display Target</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>Длина линии / Line Length</value>
+  </data>
+  <data name="chk_displaytooltip.Text" xml:space="preserve">
+    <value>Отображение всплывающей подсказки / Display ToolTip</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>Режим доступа к карте / Map Access Mode</value>
+  </data>
+  <data name="BUT_mapCacheDir.Text" xml:space="preserve">
+    <value>Открыть кэш карт / Open Map Cache</value>
+  </data>
+  <data name="CHK_rtsresetesp32.Text" xml:space="preserve">
+    <value>Отключить сброс RTS на ESP32 SerialUSB / Disable RTS reset on ESP32 SerialUSB</value>
+  </data>
+</root>

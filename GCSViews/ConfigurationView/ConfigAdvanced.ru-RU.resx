@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Следующие страницы предназначены только для расширенной конфигурации. используйте с осторожностью / The following pages are for advanced configutation only. use with caution</value>
+  </data>
+  <data name="but_mavinspector.Text" xml:space="preserve">
+    <value>Инспектор MAVLink / MAVLink Inspector</value>
+  </data>
+  <data name="but_warningmanager.Text" xml:space="preserve">
+    <value>Менеджер предупреждений / Warning Manager</value>
+  </data>
+  <data name="but_proximity.Text" xml:space="preserve">
+    <value>Близость / Proximity</value>
+  </data>
+  <data name="but_signkey.Text" xml:space="preserve">
+    <value>Подписание Мавлинка / Mavlink Signing</value>
+  </data>
+  <data name="BUT_outputMavlink.Text" xml:space="preserve">
+    <value>Зеркало Мавлинк / Mavlink Mirror</value>
+  </data>
+  <data name="BUT_outputnmea.Text" xml:space="preserve">
+    <value>НМЕА / NMEA</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>Поделитесь подключением с инженером службы поддержки / Share connection with support engineer</value>
+  </data>
+  <data name="BUT_supportproxy.Text" xml:space="preserve">
+    <value>Прокси-сервер поддержки / Support Proxy</value>
+  </data>
+  <data name="BUT_spect.Text" xml:space="preserve">
+    <value>Спектрограмма / Spectrogram</value>
+  </data>
+  <data name="but_fft.Text" xml:space="preserve">
+    <value>БПФ / FFT</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>Выведите местоположение MAV в виде строки NMEA. / Output the MAV location as a NMEA string</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>Зеркало Mavlink во внешнее расположение. Для мониторинга или контроля / Mavlink mirror to an external location. For Monitoring or control</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Включите подпись mavlink для защиты связи с MAV. / Enable mavlink signing to secure communication with the MAV</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Просмотр данных с лидара 360° / View the data from a 360 lidar</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Включить специальные предупреждения на основе набора условий / Enable custom warnings based on a set of conditions</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Просмотр отправляемых и получаемых декодированных данных mavlink / View decoded mavlink data being sent and received</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>Зашифровать широту/долготу в bin или tlog / Scramble lat/lng in bin or tlog</value>
+  </data>
+  <data name="BUT_follow_me.Text" xml:space="preserve">
+    <value>Следуй за мной / Follow Me</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Используйте внешний GPS-приемник NMEA и отправляйте путевые точки в управляемом режиме на MAV на основе этого местоположения.
+
+Use an external NMEA gps and send guided mode waypoints to the MAV based on that location</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Восстановить информацию о параметрах, используемую внутри mp. / Regenerage the param info used inside mp</value>
+  </data>
+  <data name="BUT_paramgen.Text" xml:space="preserve">
+    <value>Ген. параметров / Param gen</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>Покажите дополнительный значок на карте вашего текущего местоположения. / Show an extra icon on the map of your current location.</value>
+  </data>
+  <data name="BUT_movingbase.Text" xml:space="preserve">
+    <value>Передвижная база / Moving Base</value>
+  </data>
+  <data name="but_anonlog.Text" xml:space="preserve">
+    <value>Анон Лог / Anon Log</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>Постройте БПФ из журнала / Plot a FFT from a log</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>Постройте БПФ из журнала / Plot a FFT from a log</value>
+  </data>
+</root>

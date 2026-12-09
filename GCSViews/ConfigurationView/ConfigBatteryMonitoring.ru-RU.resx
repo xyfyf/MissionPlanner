@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label47.Text" xml:space="preserve">
+    <value>Датчик / Sensor</value>
+  </data>
+  <data name="CMB_batmonsensortype.Items" xml:space="preserve">
+    <value>0: Другое / 0: Other</value>
+  </data>
+  <data name="CMB_batmonsensortype.Items1" xml:space="preserve">
+    <value>1: АттоПилот 45А / 1: AttoPilot 45A</value>
+  </data>
+  <data name="CMB_batmonsensortype.Items2" xml:space="preserve">
+    <value>2: АттоПилот 90А / 2: AttoPilot 90A</value>
+  </data>
+  <data name="CMB_batmonsensortype.Items3" xml:space="preserve">
+    <value>3: АттоПилот 180А / 3: AttoPilot 180A</value>
+  </data>
+  <data name="CMB_batmonsensortype.Items4" xml:space="preserve">
+    <value>4: Модуль питания 3DR / 4: 3DR Power Module</value>
+  </data>
+  <data name="CMB_batmonsensortype.Items5" xml:space="preserve">
+    <value>5: 3DR 4 в 1 ЭСК / 5: 3DR 4 in 1 ESC</value>
+  </data>
+  <data name="CMB_batmonsensortype.Items6" xml:space="preserve">
+    <value>6: Высоковольтный силовой модуль 3DR APM / 6: 3DR HV Power Module APM</value>
+  </data>
+  <data name="CMB_batmonsensortype.Items7" xml:space="preserve">
+    <value>7: Высоковольтный силовой модуль Cube / 7: Cube HV Power Module</value>
+  </data>
+  <data name="CMB_batmonsensortype.Items8" xml:space="preserve">
+    <value>8: БПЛА HV PM / 8: CUAV HV PM</value>
+  </data>
+  <data name="CMB_batmonsensortype.Items9" xml:space="preserve">
+    <value>9: Силовой модуль Холибро / 9: Holybro Power Module</value>
+  </data>
+  <data name="label29.Text" xml:space="preserve">
+    <value>Емкость аккумулятора / Battery Capacity</value>
+  </data>
+  <data name="label30.Text" xml:space="preserve">
+    <value>Монитор / Monitor</value>
+  </data>
+  <data name="CMB_batmontype.Items" xml:space="preserve">
+    <value>0: отключено / 0: Disabled</value>
+  </data>
+  <data name="CMB_batmontype.Items1" xml:space="preserve">
+    <value>3: Напряжение аккумулятора / 3: Battery Volts</value>
+  </data>
+  <data name="CMB_batmontype.Items2" xml:space="preserve">
+    <value>4: Напряжение и ток / 4: Voltage and Current</value>
+  </data>
+  <data name="CMB_HWVersion.Items" xml:space="preserve">
+    <value>0: БПЛА V5/Pixhawk4 или APM1 / 0: CUAV V5/Pixhawk4 or APM1</value>
+  </data>
+  <data name="CMB_HWVersion.Items1" xml:space="preserve">
+    <value>1: APM2–2,5 без 3DR / 1: APM2 - 2.5 non 3DR</value>
+  </data>
+  <data name="CMB_HWVersion.Items2" xml:space="preserve">
+    <value>2: APM2.5+/ZealotF427 — модуль питания 3DR / 2: APM2.5+/ZealotF427 - 3DR Power Module</value>
+  </data>
+  <data name="CMB_HWVersion.Items3" xml:space="preserve">
+    <value>3: ПХ4 / 3: PX4</value>
+  </data>
+  <data name="CMB_HWVersion.Items4" xml:space="preserve">
+    <value>4: Куб или Пиксхок / 4: The Cube or Pixhawk</value>
+  </data>
+  <data name="CMB_HWVersion.Items5" xml:space="preserve">
+    <value>5: VR-мозг 4,5–5 / 5: VR Brain 4.5 - 5</value>
+  </data>
+  <data name="CMB_HWVersion.Items6" xml:space="preserve">
+    <value>6: Микромозг VR 5 / 6: VR Micro Brain 5</value>
+  </data>
+  <data name="CMB_HWVersion.Items7" xml:space="preserve">
+    <value>7: VR Мозг 4 / 7: VR Brain 4</value>
+  </data>
+  <data name="CMB_HWVersion.Items8" xml:space="preserve">
+    <value>8: Кубик апельсина / 8: Cube Orange</value>
+  </data>
+  <data name="CMB_HWVersion.Items9" xml:space="preserve">
+    <value>9: Дюрандаль/ZealotH743 / 9: Durandal/ZealotH743</value>
+  </data>
+  <data name="CMB_HWVersion.Items10" xml:space="preserve">
+    <value>10: Пиксхок 6C/Pix32 v6 / 10: Pixhawk 6C/Pix32 v6</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>HW версия / HW Ver</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>мАч / mAh</value>
+  </data>
+  <data name="CHK_speechbattery.Text" xml:space="preserve">
+    <value>Оповещение MP о низком заряде батареи / MP Alert on Low Battery</value>
+  </data>
+  <data name="label35.Text" xml:space="preserve">
+    <value>6. Амперы на вольт: / 6. Amperes per volt:</value>
+  </data>
+  <data name="label34.Text" xml:space="preserve">
+    <value>3. Делитель напряжения (рассчитан): / 3. Voltage divider (Calced):</value>
+  </data>
+  <data name="label33.Text" xml:space="preserve">
+    <value>2. Напряжение аккумулятора (рассчитано): / 2. Battery voltage (Calced):</value>
+  </data>
+  <data name="label32.Text" xml:space="preserve">
+    <value>1. Измеренное напряжение батареи: / 1. Measured battery voltage:</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>5. Текущий (расчетный) / 5. Current (Calced)</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>4. Измеренный ток: / 4. Measured current:</value>
+  </data>
+  <data name="groupBox4.Text" xml:space="preserve">
+    <value>Калибровка / Calibration</value>
+  </data>
+</root>

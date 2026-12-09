@@ -219,7 +219,9 @@ namespace MissionPlanner.Controls.BackstageView
             if (!page.Show)
                 return;
 
-            string label = page.LinkText;
+            string label = MissionPlanner.Utilities.BilingualCatalog.Translate(page.LinkText);
+            if (MissionPlanner.Utilities.BilingualCatalog.Enabled)
+                label = label.Replace(" / ", "\n");
             int heightextra = 0;
 
             if (haschild)
@@ -240,7 +242,11 @@ namespace MissionPlanner.Controls.BackstageView
                                     Top = ButtonTopPos,
                                     // Top = _items.TakeWhile(i => i != page).Sum(i => i.Spacing),
                                     Width = this.pnlMenu.Width,
-                                    Height = ButtonHeight + heightextra,
+                                    Height = MissionPlanner.Utilities.BilingualCatalog.Enabled
+                                        ? Math.Max(ButtonHeight, TextRenderer.MeasureText(label, Font,
+                                            new Size(Math.Max(100, pnlMenu.Width - 28), 0),
+                                            TextFormatFlags.WordBreak).Height + 14)
+                                        : ButtonHeight + heightextra,
                                     ContentPageColor = this.BackColor,
                                     PencilBorderColor = _buttonsAreaPencilColor,
                                     SelectedTextColor = _selectedTextColor,
@@ -576,6 +582,11 @@ namespace MissionPlanner.Controls.BackstageView
 
         private void BackstageView_Load(object sender, EventArgs e)
         {
+            if (MissionPlanner.Utilities.BilingualCatalog.Enabled)
+            {
+                WidthMenu = Math.Min(300, Math.Max(220, Width / 4));
+                pnlMenu.AutoScroll = true;
+            }
             UpdateDisplay();
             DrawMenu(_activePage, false);
         }

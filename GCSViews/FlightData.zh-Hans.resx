@@ -1,110 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
-    Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
-    associated with the data types.
-    
-    Example:
-    
-    ... ado.net/XML headers & schema ...
-    <resheader name="resmimetype">text/microsoft-resx</resheader>
-    <resheader name="version">2.0</resheader>
-    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
-    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
-    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
-    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
-    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
-        <value>[base64 mime encoded serialized .NET Framework object]</value>
-    </data>
-    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
-        <comment>This is a comment</comment>
-    </data>
-                
-    There are any number of "resheader" rows that contain simple 
-    name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
-    mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
-    extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
-    read any of the formats listed below.
-    
-    mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
-            : and then encoded with base64 encoding.
-    
-    mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
-            : and then encoded with base64 encoding.
-
-    mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
-            : using a System.ComponentModel.TypeConverter
-            : and then encoded with base64 encoding.
-    -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -117,499 +12,476 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="recordHudToAVIToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>168, 22</value>
-  </data>
   <data name="recordHudToAVIToolStripMenuItem.Text" xml:space="preserve">
-    <value>录制Hud至AVI</value>
-  </data>
-  <data name="stopRecordToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>168, 22</value>
+    <value>录制Hud至AVI / Record Hud to AVI</value>
   </data>
   <data name="stopRecordToolStripMenuItem.Text" xml:space="preserve">
-    <value>停止记录</value>
-  </data>
-  <data name="setMJPEGSourceToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>168, 22</value>
+    <value>停止记录 / Stop Record</value>
   </data>
   <data name="setMJPEGSourceToolStripMenuItem.Text" xml:space="preserve">
-    <value>设置MJPEG源</value>
+    <value>设置MJPEG源 / Set MJPEG source</value>
   </data>
-  <data name="setAspectRatioToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>168, 22</value>
+  <data name="startCameraToolStripMenuItem.Text" xml:space="preserve">
+    <value>启动相机 / Start Camera</value>
+  </data>
+  <data name="setGStreamerSourceToolStripMenuItem.Text" xml:space="preserve">
+    <value>设置 GStreamer 源 / Set GStreamer Source</value>
+  </data>
+  <data name="hereLinkVideoToolStripMenuItem.Text" xml:space="preserve">
+    <value>这里链接视频 / HereLink Video</value>
+  </data>
+  <data name="gStreamerStopToolStripMenuItem.Text" xml:space="preserve">
+    <value>GStreamer 停止 / GStreamer Stop</value>
+  </data>
+  <data name="videoToolStripMenuItem.Text" xml:space="preserve">
+    <value>视频 / Video</value>
   </data>
   <data name="setAspectRatioToolStripMenuItem.Text" xml:space="preserve">
-    <value>设置宽高比</value>
-  </data>
-  <data name="userItemsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>168, 22</value>
+    <value>设置宽高比 / Set Aspect Ratio</value>
   </data>
   <data name="userItemsToolStripMenuItem.Text" xml:space="preserve">
-    <value>使用项目</value>
-  </data>
-  <data name="russianHudToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>168, 22</value>
+    <value>使用项目 / User Items</value>
   </data>
   <data name="russianHudToolStripMenuItem.Text" xml:space="preserve">
-    <value>俄国Hud</value>
+    <value>俄国Hud / Russian Hud</value>
   </data>
-  <data name="swapWithMapToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>168, 22</value>
+  <data name="swapWithMapToolStripMenuItem.Text" xml:space="preserve">
+    <value>与地图交换 / Swap With Map</value>
   </data>
-  <data name="contextMenuStripHud.Size" type="System.Drawing.Size, System.Drawing">
-    <value>169, 158</value>
+  <data name="groundColorToolStripMenuItem.Text" xml:space="preserve">
+    <value>底色 / Ground Color</value>
   </data>
-  <data name="hud1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>358, 265</value>
+  <data name="setBatteryCellCountToolStripMenuItem.Text" xml:space="preserve">
+    <value>电池电压 / Battery Cell Voltage</value>
   </data>
-  <data name="quickView6.Location" type="System.Drawing.Point, System.Drawing">
-    <value>175, 107</value>
+  <data name="showIconsToolStripMenuItem.Text" xml:space="preserve">
+    <value>显示图标 / Show icons</value>
   </data>
-  <data name="quickView6.Size" type="System.Drawing.Size, System.Drawing">
-    <value>166, 47</value>
+  <data name="customizeToolStripMenuItem.Text" xml:space="preserve">
+    <value>定制 / Customize</value>
   </data>
-  <data name="quickView5.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 107</value>
+  <data name="multiLineToolStripMenuItem.Text" xml:space="preserve">
+    <value>多线 / MultiLine</value>
   </data>
-  <data name="quickView5.Size" type="System.Drawing.Size, System.Drawing">
-    <value>166, 47</value>
+  <data name="setViewCountToolStripMenuItem.Text" xml:space="preserve">
+    <value>设置观看次数 / Set View Count</value>
   </data>
-  <data name="quickView4.Location" type="System.Drawing.Point, System.Drawing">
-    <value>175, 55</value>
-  </data>
-  <data name="quickView4.Size" type="System.Drawing.Size, System.Drawing">
-    <value>166, 46</value>
-  </data>
-  <data name="quickView3.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 55</value>
-  </data>
-  <data name="quickView3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>166, 46</value>
-  </data>
-  <data name="quickView2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>166, 46</value>
-  </data>
-  <data name="quickView1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>166, 46</value>
+  <data name="undockToolStripMenuItem.Text" xml:space="preserve">
+    <value>取消对接 / Undock</value>
   </data>
   <data name="quickView1.ToolTip" xml:space="preserve">
-    <value>双击我修改</value>
-  </data>
-  <data name="tableLayoutPanelQuick.Size" type="System.Drawing.Size, System.Drawing">
-    <value>344, 157</value>
-  </data>
-  <data name="tabQuick.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 163</value>
+    <value>双击我修改 / Double Click me to change</value>
   </data>
   <data name="tabQuick.Text" xml:space="preserve">
-    <value>快速</value>
+    <value>快速查看 / Quick</value>
+  </data>
+  <data name="BUT_SendMSG.Text" xml:space="preserve">
+    <value>留言 / Message</value>
+  </data>
+  <data name="BUT_SendMSG.ToolTip" xml:space="preserve">
+    <value>发送消息以保存在车辆日志中 / Send message to be saved in vehicle log</value>
+  </data>
+  <data name="BUT_abortland.Text" xml:space="preserve">
+    <value>中止着陆 / Abort Landing</value>
+  </data>
+  <data name="BUT_abortland.ToolTip" xml:space="preserve">
+    <value>仅限飞机 / Plane only</value>
+  </data>
+  <data name="BUT_clear_track.Text" xml:space="preserve">
+    <value>清除轨迹 / Clear Track</value>
+  </data>
+  <data name="BUT_clear_track.ToolTip" xml:space="preserve">
+    <value>在地图上清除记录路径 / Clear the recorded path on the map</value>
+  </data>
+  <data name="BUTactiondo.Text" xml:space="preserve">
+    <value>执行动作 / Do Action</value>
+  </data>
+  <data name="BUTactiondo.ToolTip" xml:space="preserve">
+    <value>预先在左侧形成动作 / Preform the action ot the left</value>
   </data>
   <data name="BUT_resumemis.Text" xml:space="preserve">
-    <value>恢复任务</value>
+    <value>恢复任务 / Resume Mission</value>
   </data>
-  <data name="BUT_mountmode.Text" xml:space="preserve">
-    <value>设置挂载</value>
-  </data>
-  <data name="BUT_mountmode.ToolTip" xml:space="preserve">
-    <value>改变为左侧的模式</value>
+  <data name="CMB_setwp.Items" xml:space="preserve">
+    <value>0（主页） / 0 (Home)</value>
   </data>
   <data name="BUT_ARM.Text" xml:space="preserve">
-    <value>解锁/锁定</value>
+    <value>解锁/锁定 / Arm/ Disarm</value>
   </data>
   <data name="BUT_ARM.ToolTip" xml:space="preserve">
-    <value>解锁Mav</value>
+    <value>解锁Mav / Arm the Mav</value>
+  </data>
+  <data name="BUT_mountmode.Text" xml:space="preserve">
+    <value>设置挂载 / Set Mount</value>
+  </data>
+  <data name="BUT_mountmode.ToolTip" xml:space="preserve">
+    <value>改变为左侧的模式 / Changes to the Mode on the left</value>
   </data>
   <data name="BUT_joystick.Text" xml:space="preserve">
     <value>游戏
-摇杆</value>
+摇杆 / Joystick</value>
   </data>
   <data name="BUT_joystick.ToolTip" xml:space="preserve">
-    <value>设置与启用你的游戏摇杆</value>
+    <value>设置与启用你的游戏摇杆 / Setup and enable your joystick</value>
   </data>
-  <data name="BUT_quickmanual.Text" xml:space="preserve">
-    <value>手动</value>
+  <data name="BUT_RAWSensor.Text" xml:space="preserve">
+    <value>原始传感器查看 / Raw Sensor View</value>
   </data>
-  <data name="BUT_quickmanual.ToolTip" xml:space="preserve">
-    <value>改变模式为手动/自稳</value>
-  </data>
-  <data name="BUT_quickrtl.Text" xml:space="preserve">
-    <value>返航</value>
-  </data>
-  <data name="BUT_quickrtl.ToolTip" xml:space="preserve">
-    <value>改变模式为返航</value>
-  </data>
-  <data name="BUT_quickauto.Text" xml:space="preserve">
-    <value>自动</value>
-  </data>
-  <data name="BUT_quickauto.ToolTip" xml:space="preserve">
-    <value>更改为自动模式</value>
-  </data>
-  <data name="BUT_setwp.Text" xml:space="preserve">
-    <value>设定航点</value>
-  </data>
-  <data name="BUT_setwp.ToolTip" xml:space="preserve">
-    <value>更改当前目标航点</value>
-  </data>
-  <data name="BUT_setmode.Text" xml:space="preserve">
-    <value>设置模式</value>
-  </data>
-  <data name="BUT_setmode.ToolTip" xml:space="preserve">
-    <value>更改为左侧的模式</value>
-  </data>
-  <data name="BUT_clear_track.Text" xml:space="preserve">
-    <value>清除轨迹</value>
-  </data>
-  <data name="BUT_clear_track.ToolTip" xml:space="preserve">
-    <value>在地图上清除记录路径</value>
+  <data name="BUT_RAWSensor.ToolTip" xml:space="preserve">
+    <value>查看陀螺仪和加速度计原始数据，及数传原始收发 / View raw Gyro and Accel values, and Raw Radio ins/outs</value>
   </data>
   <data name="BUT_Homealt.Text" xml:space="preserve">
     <value>设置
-家的高度</value>
+家的高度 / Set Home Alt</value>
   </data>
   <data name="BUT_Homealt.ToolTip" xml:space="preserve">
-    <value>设置当前显示高度为0，或者家的高度显示为0</value>
-  </data>
-  <data name="BUT_RAWSensor.Text" xml:space="preserve">
-    <value>原始传感器查看</value>
-  </data>
-  <data name="BUT_RAWSensor.ToolTip" xml:space="preserve">
-    <value>查看陀螺仪和加速度计原始数据，及数传原始收发</value>
+    <value>设置当前显示高度为0，或者家的高度显示为0 / Set the current display alt as 0, ie home alt is shown as 0</value>
   </data>
   <data name="BUTrestartmission.Text" xml:space="preserve">
     <value>重新开始
-任务</value>
+任务 / Restart Mission</value>
   </data>
   <data name="BUTrestartmission.ToolTip" xml:space="preserve">
-    <value>重新从头开始任务</value>
+    <value>重新从头开始任务 / Restarts the mission from the beginning</value>
   </data>
-  <data name="BUTactiondo.Text" xml:space="preserve">
-    <value>执行动作</value>
+  <data name="BUT_quickrtl.Text" xml:space="preserve">
+    <value>返航 / RTL</value>
   </data>
-  <data name="BUTactiondo.ToolTip" xml:space="preserve">
-    <value>预先在左侧形成动作</value>
+  <data name="BUT_quickrtl.ToolTip" xml:space="preserve">
+    <value>改变模式为返航 / Change Mode to RTL</value>
   </data>
-  <data name="tabActions.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 163</value>
+  <data name="BUT_quickmanual.Text" xml:space="preserve">
+    <value>悬停 / Loiter</value>
+  </data>
+  <data name="BUT_quickmanual.ToolTip" xml:space="preserve">
+    <value>改变模式为手动/自稳 / Change Mode to Manual/Stabalize</value>
+  </data>
+  <data name="BUT_setwp.Text" xml:space="preserve">
+    <value>设定航点 / Set WP</value>
+  </data>
+  <data name="BUT_setwp.ToolTip" xml:space="preserve">
+    <value>更改当前目标航点 / Changes the current target waypoint</value>
+  </data>
+  <data name="BUT_quickauto.Text" xml:space="preserve">
+    <value>自动 / Auto</value>
+  </data>
+  <data name="BUT_quickauto.ToolTip" xml:space="preserve">
+    <value>更改为自动模式 / Change mode to Auto</value>
+  </data>
+  <data name="BUT_setmode.Text" xml:space="preserve">
+    <value>设置模式 / Set Mode</value>
+  </data>
+  <data name="BUT_setmode.ToolTip" xml:space="preserve">
+    <value>改变为左侧的模式 / Changes to the Mode on the left</value>
   </data>
   <data name="tabActions.Text" xml:space="preserve">
-    <value>动作</value>
+    <value>操作 / Actions</value>
+  </data>
+  <data name="tabPagemessages.Text" xml:space="preserve">
+    <value>消息 / Messages</value>
   </data>
   <data name="myButton1.Text" xml:space="preserve">
-    <value>留待</value>
+    <value>悬停 / Loiter</value>
+  </data>
+  <data name="myButton1.ToolTip" xml:space="preserve">
+    <value>改变模式为手动/自稳 / Change Mode to Manual/Stabalize</value>
   </data>
   <data name="myButton2.Text" xml:space="preserve">
-    <value>返航</value>
+    <value>返航 / RTL</value>
+  </data>
+  <data name="myButton2.ToolTip" xml:space="preserve">
+    <value>改变模式为返航 / Change Mode to RTL</value>
   </data>
   <data name="myButton3.Text" xml:space="preserve">
-    <value>自动</value>
+    <value>自动 / Auto</value>
   </data>
-  <data name="tabActionsSimple.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 163</value>
+  <data name="myButton3.ToolTip" xml:space="preserve">
+    <value>更改为自动模式 / Change mode to Auto</value>
   </data>
   <data name="tabActionsSimple.Text" xml:space="preserve">
-    <value>简单动作</value>
-  </data>
-  <data name="checkListControl1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>344, 157</value>
-  </data>
-  <data name="tabPagePreFlight.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 163</value>
+    <value>操作 / Actions</value>
   </data>
   <data name="tabPagePreFlight.Text" xml:space="preserve">
-    <value>起飞前检查</value>
+    <value>起飞前检查 / PreFlight</value>
   </data>
   <data name="Gspeed.ToolTip" xml:space="preserve">
-    <value>双击我改变最大值</value>
-  </data>
-  <data name="tabGauges.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 163</value>
+    <value>双击我改变最大值 / Double click me to change Max</value>
   </data>
   <data name="tabGauges.Text" xml:space="preserve">
-    <value>仪表</value>
+    <value>仪表 / Gauges</value>
   </data>
-  <data name="tabStatus.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 163</value>
+  <data name="NACp_lbl.Text" xml:space="preserve">
+    <value>NACp</value>
+  </data>
+  <data name="NIC_lbl.Text" xml:space="preserve">
+    <value>网卡 / NIC</value>
+  </data>
+  <data name="fault_clb.Items" xml:space="preserve">
+    <value>维护。要求。 / Maint. Req.</value>
+  </data>
+  <data name="fault_clb.Items1" xml:space="preserve">
+    <value>GPS 不可用。 / GPS Unavail.</value>
+  </data>
+  <data name="fault_clb.Items2" xml:space="preserve">
+    <value>GPS 无法修复 / GPS No Fix</value>
+  </data>
+  <data name="fault_clb.Items3" xml:space="preserve">
+    <value>TX 系统。失败。 / TX Sys. Fail.</value>
+  </data>
+  <data name="fault_clb.Items4" xml:space="preserve">
+    <value>地面上 / On Ground</value>
+  </data>
+  <data name="XPDRConnect_btn.Text" xml:space="preserve">
+    <value>连接到转发器 / Connect to Transponder</value>
+  </data>
+  <data name="Squawk_label.Text" xml:space="preserve">
+    <value>嘎嘎声 / Squawk</value>
+  </data>
+  <data name="FlightID_label.Text" xml:space="preserve">
+    <value>航班号 / FlightID</value>
+  </data>
+  <data name="IDENT_btn.Text" xml:space="preserve">
+    <value>身份识别 / IDENT</value>
+  </data>
+  <data name="ALT_btn.Text" xml:space="preserve">
+    <value>丙氨酸转氨酶 / ALT</value>
+  </data>
+  <data name="STBY_btn.Text" xml:space="preserve">
+    <value>待机 / STBY</value>
+  </data>
+  <data name="ON_btn.Text" xml:space="preserve">
+    <value>开 / ON</value>
+  </data>
+  <data name="Mode_clb.Items" xml:space="preserve">
+    <value>模式A / Mode A</value>
+  </data>
+  <data name="Mode_clb.Items1" xml:space="preserve">
+    <value>模式C / Mode C</value>
+  </data>
+  <data name="Mode_clb.Items2" xml:space="preserve">
+    <value>S模式 / Mode S</value>
+  </data>
+  <data name="Mode_clb.Items3" xml:space="preserve">
+    <value>1090ES ADS-B 输出 / 1090ES ADS-B OUT</value>
+  </data>
+  <data name="tabTransponder.Text" xml:space="preserve">
+    <value>应答器 / Transponder</value>
   </data>
   <data name="tabStatus.Text" xml:space="preserve">
-    <value>状态</value>
-  </data>
-  <data name="flowLayoutPanelServos.Size" type="System.Drawing.Size, System.Drawing">
-    <value>344, 157</value>
-  </data>
-  <data name="tabServo.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 163</value>
+    <value>状态 / Status</value>
   </data>
   <data name="tabServo.Text" xml:space="preserve">
-    <value>舵机</value>
+    <value>舵机 / Servo/Relay</value>
   </data>
-  <data name="BUT_loadtelem.Text" xml:space="preserve">
-    <value>加载日志</value>
+  <data name="tabAuxFunction.Text" xml:space="preserve">
+    <value>辅助功能 / Aux Function</value>
   </data>
-  <data name="lbl_playbackspeed.Location" type="System.Drawing.Point, System.Drawing">
-    <value>384, 63</value>
+  <data name="checkBoxRedirectOutput.Text" xml:space="preserve">
+    <value>重定向程序输出 / Redirect Program Output</value>
   </data>
-  <data name="lbl_logpercent.Location" type="System.Drawing.Point, System.Drawing">
-    <value>384, 33</value>
+  <data name="BUT_edit_selected.Text" xml:space="preserve">
+    <value>编辑所选脚本 / Edit Selected Script</value>
   </data>
-  <data name="tracklog.Size" type="System.Drawing.Size, System.Drawing">
-    <value>289, 24</value>
+  <data name="labelSelectedScript.Text" xml:space="preserve">
+    <value>所选脚本：无 / Selected Script: None</value>
   </data>
-  <data name="LBL_logfn.Size" type="System.Drawing.Size, System.Drawing">
-    <value>330, 24</value>
+  <data name="BUT_run_script.Text" xml:space="preserve">
+    <value>运行脚本 / Run Script</value>
   </data>
-  <data name="BUT_log2kml.Text" xml:space="preserve">
-    <value>Tlog &gt; Kml 或图像</value>
+  <data name="BUT_abort_script.Text" xml:space="preserve">
+    <value>忽略运行中的脚本 / Abort Running Script</value>
   </data>
-  <data name="BUT_playlog.Text" xml:space="preserve">
-    <value>播放/暂停</value>
+  <data name="labelScriptStatus.Text" xml:space="preserve">
+    <value>脚本状态：没有脚本正在运行 / Script Status: No Script Running</value>
   </data>
-  <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>29, 12</value>
+  <data name="BUT_select_script.Text" xml:space="preserve">
+    <value>选择脚本 / Select Script</value>
+  </data>
+  <data name="tabScripts.Text" xml:space="preserve">
+    <value>脚本 / Scripts</value>
+  </data>
+  <data name="BUT_GimbalVideo.Text" xml:space="preserve">
+    <value>视频控制 / Video Control</value>
+  </data>
+  <data name="groupBoxRoll.Text" xml:space="preserve">
+    <value>横滚 / Roll</value>
+  </data>
+  <data name="groupBoxYaw.Text" xml:space="preserve">
+    <value>平摇 / Pan</value>
+  </data>
+  <data name="BUT_resetGimbalPos.Text" xml:space="preserve">
+    <value>复位位置 / Reset Position</value>
+  </data>
+  <data name="groupBoxPitch.Text" xml:space="preserve">
+    <value>俯仰 / Tilt</value>
+  </data>
+  <data name="tabPayload.Text" xml:space="preserve">
+    <value>有效负载控制 / Payload Control</value>
   </data>
   <data name="label2.Text" xml:space="preserve">
-    <value>速度</value>
+    <value>速度 / Speed</value>
   </data>
-  <data name="panel2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>289, 97</value>
+  <data name="BUT_speed10.Text" xml:space="preserve">
+    <value>10倍 / 10x</value>
   </data>
-  <data name="tableLayoutPaneltlogs.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 163</value>
+  <data name="BUT_speed5.Text" xml:space="preserve">
+    <value>5x</value>
   </data>
-  <data name="tabTLogs.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 163</value>
+  <data name="BUT_speed2.Text" xml:space="preserve">
+    <value>2x</value>
+  </data>
+  <data name="BUT_speed1.Text" xml:space="preserve">
+    <value>1x</value>
+  </data>
+  <data name="BUT_loadtelem.Text" xml:space="preserve">
+    <value>加载日志 / Load Log</value>
+  </data>
+  <data name="lbl_playbackspeed.Text" xml:space="preserve">
+    <value>× 1.0 / x 1.0</value>
+  </data>
+  <data name="BUT_log2kml.Text" xml:space="preserve">
+    <value>Tlog &gt; Kml 或图像 / Tlog &gt; Kml or Graph</value>
+  </data>
+  <data name="BUT_playlog.Text" xml:space="preserve">
+    <value>播放/暂停 / Play/Pause</value>
   </data>
   <data name="tabTLogs.Text" xml:space="preserve">
-    <value>遥测日志</value>
-  </data>
-  <data name="BUT_loganalysis.Text" xml:space="preserve">
-    <value>自动分析</value>
+    <value>遥测日志 / Telemetry Logs</value>
   </data>
   <data name="BUT_DFMavlink.Text" xml:space="preserve">
     <value>通过Mavlink
-下载闪存日志</value>
+下载闪存日志 / Download DataFlash Log Via Mavlink</value>
   </data>
-  <data name="but_dflogtokml.Text" xml:space="preserve">
-    <value>创建KML + gpx</value>
-  </data>
-  <data name="but_bintolog.Text" xml:space="preserve">
-    <value>PX4 .Bin 转 .Log</value>
-  </data>
-  <data name="BUT_matlab.Text" xml:space="preserve">
-    <value>创建Matlab文件</value>
+  <data name="BUT_georefimage.Text" xml:space="preserve">
+    <value>地理参考图像 / Geo Reference Images</value>
   </data>
   <data name="BUT_logbrowse.Text" xml:space="preserve">
-    <value>回顾日志</value>
+    <value>回顾日志 / Review a Log</value>
   </data>
-  <data name="tablogbrowse.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 163</value>
+  <data name="BUT_matlab.Text" xml:space="preserve">
+    <value>创建Matlab文件 / Create Matlab File</value>
+  </data>
+  <data name="but_bintolog.Text" xml:space="preserve">
+    <value>PX4 .Bin 转 .Log / Convert .Bin to .Log</value>
+  </data>
+  <data name="but_dflogtokml.Text" xml:space="preserve">
+    <value>创建KML + gpx / Create KML + gpx</value>
+  </data>
+  <data name="BUT_loganalysis.Text" xml:space="preserve">
+    <value>自动分析 / Auto Analysis</value>
   </data>
   <data name="tablogbrowse.Text" xml:space="preserve">
-    <value>数据闪存日志</value>
-  </data>
-  <data name="checkBoxRedirectOutput.Size" type="System.Drawing.Size, System.Drawing">
-    <value>108, 16</value>
-  </data>
-  <data name="checkBoxRedirectOutput.Text" xml:space="preserve">
-    <value>重定向程序输出</value>
-  </data>
-  <data name="BUT_edit_selected.Text" xml:space="preserve">
-    <value>编辑所选脚本</value>
-  </data>
-  <data name="labelSelectedScript.Size" type="System.Drawing.Size, System.Drawing">
-    <value>77, 12</value>
-  </data>
-  <data name="labelSelectedScript.Text" xml:space="preserve">
-    <value>所选脚本：无</value>
-  </data>
-  <data name="BUT_run_script.Text" xml:space="preserve">
-    <value>运行脚本</value>
-  </data>
-  <data name="BUT_abort_script.Text" xml:space="preserve">
-    <value>忽略运行中的脚本</value>
-  </data>
-  <data name="labelScriptStatus.Size" type="System.Drawing.Size, System.Drawing">
-    <value>161, 12</value>
-  </data>
-  <data name="labelScriptStatus.Text" xml:space="preserve">
-    <value>脚本状态：没有脚本正在运行</value>
-  </data>
-  <data name="BUT_select_script.Text" xml:space="preserve">
-    <value>选择脚本</value>
-  </data>
-  <data name="tabScripts.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 163</value>
-  </data>
-  <data name="tabScripts.Text" xml:space="preserve">
-    <value>脚本</value>
-  </data>
-  <data name="txt_messagebox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>344, 157</value>
-  </data>
-  <data name="tabPagemessages.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 163</value>
-  </data>
-  <data name="tabPagemessages.Text" xml:space="preserve">
-    <value>消息</value>
-  </data>
-  <data name="tabControlactions.Size" type="System.Drawing.Size, System.Drawing">
-    <value>358, 189</value>
-  </data>
-  <data name="SubMainLeft.Size" type="System.Drawing.Size, System.Drawing">
-    <value>360, 462</value>
-  </data>
-  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="SubMainLeft.SplitterDistance" type="System.Int32, mscorlib">
-    <value>267</value>
-  </data>
-  <data name="zg1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>634, 210</value>
-  </data>
-  <data name="goHereToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>172, 22</value>
+    <value>数据闪存日志 / DataFlash Logs</value>
   </data>
   <data name="goHereToolStripMenuItem.Text" xml:space="preserve">
-    <value>飞行至此</value>
-  </data>
-  <data name="flyToHereAltToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>172, 22</value>
+    <value>飞行至此 / Fly To Here</value>
   </data>
   <data name="flyToHereAltToolStripMenuItem.Text" xml:space="preserve">
-    <value>飞行至此高度</value>
+    <value>飞行至此高度 / Fly To Here Alt</value>
   </data>
-  <data name="addPoiToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>172, 22</value>
+  <data name="flyToCoordsToolStripMenuItem.Text" xml:space="preserve">
+    <value>飞往坐标 / Fly To Coords</value>
   </data>
-  <data name="pointCameraHereToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>172, 22</value>
+  <data name="deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>删除 / Delete</value>
+  </data>
+  <data name="saveFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>保存航点文件 / Save File</value>
+  </data>
+  <data name="loadFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>加载航点文件 / Load File</value>
+  </data>
+  <data name="poiatcoordsToolStripMenuItem.Text" xml:space="preserve">
+    <value>坐标 / Coords</value>
+  </data>
+  <data name="addPoiToolStripMenuItem.Text" xml:space="preserve">
+    <value>添加兴趣点 / Add Poi</value>
   </data>
   <data name="pointCameraHereToolStripMenuItem.Text" xml:space="preserve">
-    <value>在此放置相机</value>
+    <value>相机指向此处 / Point Camera Here</value>
   </data>
-  <data name="triggerCameraToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>172, 22</value>
+  <data name="PointCameraCoordsToolStripMenuItem1.Text" xml:space="preserve">
+    <value>相机指向指定坐标 / Point Camera Coords</value>
   </data>
   <data name="triggerCameraToolStripMenuItem.Text" xml:space="preserve">
-    <value>现在按下相机快门</value>
-  </data>
-  <data name="flightPlannerToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>172, 22</value>
+    <value>立即触发相机快门 / Trigger Camera NOW</value>
   </data>
   <data name="flightPlannerToolStripMenuItem.Text" xml:space="preserve">
-    <value>飞行规划器</value>
+    <value>航线规划 / Flight Planner</value>
   </data>
-  <data name="setHomeHereToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>172, 22</value>
+  <data name="setEKFHomeHereToolStripMenuItem.Text" xml:space="preserve">
+    <value>在此设置 EKF 原点 / Set EKF Origin Here</value>
+  </data>
+  <data name="setHomeHereToolStripMenuItem1.Text" xml:space="preserve">
+    <value>在此设置返航点 / Set Home Here</value>
   </data>
   <data name="setHomeHereToolStripMenuItem.Text" xml:space="preserve">
-    <value>设置家在此</value>
+    <value>在此设置返航点 / Set Home Here</value>
   </data>
-  <data name="takeOffToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>172, 22</value>
+  <data name="takeOffToolStripMenuItem.Text" xml:space="preserve">
+    <value>起飞 / TakeOff</value>
   </data>
-  <data name="contextMenuStripMap.Size" type="System.Drawing.Size, System.Drawing">
-    <value>173, 180</value>
+  <data name="onOffCameraOverlapToolStripMenuItem.Text" xml:space="preserve">
+    <value>相机重叠 / Camera Overlap</value>
   </data>
-  <data name="label6.Location" type="System.Drawing.Point, System.Drawing">
-    <value>283, 393</value>
+  <data name="jumpToTagToolStripMenuItem.Text" xml:space="preserve">
+    <value>跳转到标签 / Jump To Tag</value>
   </data>
-  <data name="label6.Size" type="System.Drawing.Size, System.Drawing">
-    <value>83, 12</value>
+  <data name="gimbalVideoFullSizedToolStripMenuItem.Text" xml:space="preserve">
+    <value>全尺寸 / Full Sized</value>
   </data>
-  <data name="label6.Text" xml:space="preserve">
-    <value>GPS追踪（黑）</value>
+  <data name="gimbalVideoMiniToolStripMenuItem.Text" xml:space="preserve">
+    <value>迷你型 / Mini</value>
   </data>
-  <data name="label5.Location" type="System.Drawing.Point, System.Drawing">
-    <value>225, 393</value>
+  <data name="gimbalVideoPopOutToolStripMenuItem.Text" xml:space="preserve">
+    <value>弹出 / Pop Out</value>
   </data>
-  <data name="label5.Size" type="System.Drawing.Size, System.Drawing">
-    <value>53, 12</value>
-  </data>
-  <data name="label5.Text" xml:space="preserve">
-    <value>目标指向</value>
-  </data>
-  <data name="label3.Location" type="System.Drawing.Point, System.Drawing">
-    <value>142, 393</value>
-  </data>
-  <data name="label3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>77, 12</value>
-  </data>
-  <data name="label3.Text" xml:space="preserve">
-    <value>直达当前航点</value>
-  </data>
-  <data name="label4.Location" type="System.Drawing.Point, System.Drawing">
-    <value>83, 393</value>
-  </data>
-  <data name="label4.Size" type="System.Drawing.Size, System.Drawing">
-    <value>53, 12</value>
-  </data>
-  <data name="label4.Text" xml:space="preserve">
-    <value>当前指向</value>
-  </data>
-  <data name="lbl_hdop.Location" type="System.Drawing.Point, System.Drawing">
-    <value>-1, 377</value>
-  </data>
-  <data name="lbl_hdop.ToolTip" xml:space="preserve">
-    <value>GPS 水平误差</value>
-  </data>
-  <data name="lbl_sats.Location" type="System.Drawing.Point, System.Drawing">
-    <value>-1, 394</value>
-  </data>
-  <data name="lbl_sats.Size" type="System.Drawing.Size, System.Drawing">
-    <value>77, 11</value>
-  </data>
-  <data name="lbl_sats.ToolTip" xml:space="preserve">
-    <value>卫星数量</value>
-  </data>
-  <data name="gMapControl1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>589, 421</value>
-  </data>
-  <data name="splitContainer1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>634, 421</value>
-  </data>
-  <data name="Zoomlevel.ToolTip" xml:space="preserve">
-    <value>改变放大级别</value>
+  <data name="gimbalVideoToolStripMenuItem.Text" xml:space="preserve">
+    <value>云台视频 / Gimbal Video</value>
   </data>
   <data name="label1.Text" xml:space="preserve">
-    <value>缩放</value>
+    <value>缩放 / Zoom</value>
   </data>
-  <data name="CHK_autopan.Location" type="System.Drawing.Point, System.Drawing">
-    <value>325, 12</value>
+  <data name="but_disablejoystick.Text" xml:space="preserve">
+    <value>禁用操纵杆 / Disable Joystick</value>
+  </data>
+  <data name="Zoomlevel.ToolTip" xml:space="preserve">
+    <value>改变放大级别 / Change Zoom Level</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>GPS追踪（黑） / GPS Track (Black)</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>目标指向 / Target Heading</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>直达当前航点 / Direct to current WP</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>当前指向 / Current Heading</value>
+  </data>
+  <data name="lbl_hdop.Text" xml:space="preserve">
+    <value>高清度：0 / hdop: 0</value>
+  </data>
+  <data name="lbl_hdop.ToolTip" xml:space="preserve">
+    <value>GPS 水平误差 / gps hdop</value>
+  </data>
+  <data name="lbl_sats.Text" xml:space="preserve">
+    <value>周六：0 / Sats: 0</value>
+  </data>
+  <data name="lbl_sats.ToolTip" xml:space="preserve">
+    <value>卫星数量 / Satallite Count</value>
   </data>
   <data name="CHK_autopan.Text" xml:space="preserve">
-    <value>自动平移</value>
+    <value>自动平移 / Auto Pan</value>
   </data>
   <data name="CHK_autopan.ToolTip" xml:space="preserve">
-    <value>根据当前位置自动平移地图</value>
-  </data>
-  <data name="CB_tuning.Location" type="System.Drawing.Point, System.Drawing">
-    <value>260, 11</value>
-  </data>
-  <data name="CB_tuning.Size" type="System.Drawing.Size, System.Drawing">
-    <value>48, 16</value>
+    <value>根据当前位置自动平移地图 / Makes the map autopan based on current location</value>
   </data>
   <data name="CB_tuning.Text" xml:space="preserve">
-    <value>调试</value>
+    <value>调参 / Tuning</value>
   </data>
   <data name="CB_tuning.ToolTip" xml:space="preserve">
-    <value>显示调试图表，咬合目标高度和实际高度</value>
-  </data>
-  <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1, 429</value>
-  </data>
-  <data name="tableMap.Size" type="System.Drawing.Size, System.Drawing">
-    <value>642, 460</value>
-  </data>
-  <data name="MainH.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1008, 462</value>
-  </data>
-  <data name="dataGridViewImageColumn1.HeaderText" xml:space="preserve">
-    <value>上</value>
-  </data>
-  <data name="dataGridViewImageColumn2.HeaderText" xml:space="preserve">
-    <value>下</value>
-  </data>
-  <data name="$this.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1008, 462</value>
+    <value>显示调试图表，咬合目标高度和实际高度 / Show the tunning graph, chowing target attitudes vs actual</value>
   </data>
 </root>

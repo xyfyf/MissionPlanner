@@ -1,0 +1,280 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label44.Text" xml:space="preserve">
+    <value>Минимальная выдержка: / Min Shutter Speed:</value>
+  </data>
+  <data name="label40.Text" xml:space="preserve">
+    <value>Высота земли: / Ground Elevation:</value>
+  </data>
+  <data name="label36.Text" xml:space="preserve">
+    <value>Диаметр поворота (на 45d): / Turn Dia (at 45d):</value>
+  </data>
+  <data name="label35.Text" xml:space="preserve">
+    <value>Фото каждые (оценка): / Photo every (est):</value>
+  </data>
+  <data name="label31.Text" xml:space="preserve">
+    <value>Время полета (расчетное): / Flight Time (est):</value>
+  </data>
+  <data name="label25.Text" xml:space="preserve">
+    <value>Расстояние между строками: / Dist between lines:</value>
+  </data>
+  <data name="label30.Text" xml:space="preserve">
+    <value>След: / Footprint:</value>
+  </data>
+  <data name="label33.Text" xml:space="preserve">
+    <value>Количество полос: / No of Strips:</value>
+  </data>
+  <data name="label34.Text" xml:space="preserve">
+    <value>Фотографии: / Pictures:</value>
+  </data>
+  <data name="label29.Text" xml:space="preserve">
+    <value>Разрешение на местности: / Ground Resolution: </value>
+  </data>
+  <data name="label27.Text" xml:space="preserve">
+    <value>Расстояние между изображениями: / Dist between images: </value>
+  </data>
+  <data name="label23.Text" xml:space="preserve">
+    <value>Расстояние: / Distance: </value>
+  </data>
+  <data name="label22.Text" xml:space="preserve">
+    <value>Площадь: / Area: </value>
+  </data>
+  <data name="groupBox5.Text" xml:space="preserve">
+    <value>Статистика / Stats</value>
+  </data>
+  <data name="label42.Text" xml:space="preserve">
+    <value>Сервопривод / Servo</value>
+  </data>
+  <data name="label41.Text" xml:space="preserve">
+    <value>ШИМ Ч / PWM H</value>
+  </data>
+  <data name="label39.Text" xml:space="preserve">
+    <value>ШИМ Л / PWM L</value>
+  </data>
+  <data name="rad_do_set_servo.Text" xml:space="preserve">
+    <value>НАСТРОЙКА СЕРВОПРИВОДА / DO_SET_SERVO</value>
+  </data>
+  <data name="chk_stopstart.Text" xml:space="preserve">
+    <value>Расставание начинается / Breakup starts</value>
+  </data>
+  <data name="label18.Text" xml:space="preserve">
+    <value>ШИМ / PWM</value>
+  </data>
+  <data name="label17.Text" xml:space="preserve">
+    <value>Время цикла [с] / Cycle Time [s]</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>Сервопривод / Servo</value>
+  </data>
+  <data name="rad_digicam.Text" xml:space="preserve">
+    <value>УПРАВЛЯЙТЕ ЦИФРОВОЙ КАМЕРОЙ / DO_DIGICAM_CONTROL</value>
+  </data>
+  <data name="rad_repeatservo.Text" xml:space="preserve">
+    <value>ПОВТОРИТЕ СЕРВО / DO_REPEAT_SERVO</value>
+  </data>
+  <data name="rad_trigdist.Text" xml:space="preserve">
+    <value>CAM_TRIGG_DIST</value>
+  </data>
+  <data name="groupBox3.Text" xml:space="preserve">
+    <value>Триггерный метод / Trigger Method</value>
+  </data>
+  <data name="BUT_samplephoto.Text" xml:space="preserve">
+    <value>Загрузить образец фотографии / Load Sample Photo</value>
+  </data>
+  <data name="label21.Text" xml:space="preserve">
+    <value>Расчетные значения / Calculated Values</value>
+  </data>
+  <data name="label19.Text" xml:space="preserve">
+    <value>Поле зрения по вертикали [м] / Field of View Vertical [m]</value>
+  </data>
+  <data name="label20.Text" xml:space="preserve">
+    <value>Поле зрения по горизонтали [м] / Field of View Horizontal [m]</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>см/пиксель / cm/pixel</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Высота датчика [мм] / Sensor Height [mm]</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>Ширина датчика [мм] / Sensor Width [mm]</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>Высота изображения [пикселей] / Image Height [Pixels]</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>Ширина изображения [пикселей] / Image Width [Pixels]</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>Фокусное расстояние [мм] / Focal Length [mm]</value>
+  </data>
+  <data name="BUT_save.Text" xml:space="preserve">
+    <value>Сохранить / Save</value>
+  </data>
+  <data name="groupBox2.Text" xml:space="preserve">
+    <value>Параметры камеры / Camera Options</value>
+  </data>
+  <data name="tabCamera.Text" xml:space="preserve">
+    <value>Конфигурация камеры / Camera Config</value>
+  </data>
+  <data name="LBL_laps.Text" xml:space="preserve">
+    <value>Количество кругов / Number of Laps</value>
+  </data>
+  <data name="CHK_match_spiral_perimeter.Text" xml:space="preserve">
+    <value>Сопоставить периметр с многоугольником / Match Perimeter to Polygon</value>
+  </data>
+  <data name="LBL_clockwise_laps.Text" xml:space="preserve">
+    <value>Количество кругов по часовой стрелке / Number of Clockwise Laps</value>
+  </data>
+  <data name="LBL_clockwise_laps1.Text" xml:space="preserve">
+    <value>(-1 за спираль по часовой стрелке) / (-1 for Clockwise Spiral)</value>
+  </data>
+  <data name="groupBoxSpiral.Text" xml:space="preserve">
+    <value>Спиральные варианты / Spiral Options</value>
+  </data>
+  <data name="chk_optimize_for_distance.Text" xml:space="preserve">
+    <value>Оптимизируйте расстояние / Optimise for Distance</value>
+  </data>
+  <data name="LBL_Alternating_lanes.Text" xml:space="preserve">
+    <value>Альтернативные полосы движения / Alternate Lanes</value>
+  </data>
+  <data name="LBL_Lane_Dist.Text" xml:space="preserve">
+    <value>Мин. разделение переулка / Min Lane separation</value>
+  </data>
+  <data name="groupBox7.Text" xml:space="preserve">
+    <value>Варианты самолетов / Plane Options</value>
+  </data>
+  <data name="chk_spline.Text" xml:space="preserve">
+    <value>Сплайн Выход/Вход / Spline Exit/Entrys</value>
+  </data>
+  <data name="CHK_copter_headingholdlock.Text" xml:space="preserve">
+    <value>Разблокировать из сетки / Unlock from grid</value>
+  </data>
+  <data name="CHK_copter_headinghold.Text" xml:space="preserve">
+    <value>Удержание заголовка / Heading Hold</value>
+  </data>
+  <data name="LBL_copter_delay.Text" xml:space="preserve">
+    <value>Задержка на WP (сек) / Delay at WP (sec)</value>
+  </data>
+  <data name="groupBox_copter.Text" xml:space="preserve">
+    <value>Опции коптера / Copter Options</value>
+  </data>
+  <data name="chk_spiral.Text" xml:space="preserve">
+    <value>Спираль / Spiral</value>
+  </data>
+  <data name="chk_Corridor.Text" xml:space="preserve">
+    <value>Коридор / Corridor</value>
+  </data>
+  <data name="label43.Text" xml:space="preserve">
+    <value>Ширина коридора [м] / Corridor Width [m]</value>
+  </data>
+  <data name="chk_crossgrid.Text" xml:space="preserve">
+    <value>Крестовая сетка / Cross Grid</value>
+  </data>
+  <data name="label32.Text" xml:space="preserve">
+    <value>Ввод [м] / LeadIn [m]</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Перекрытие [%] / Overlap [%]</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>НачалоОт / StartFrom</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>Боковое перекрытие [%] / Sidelap [%]</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Перестрелка [м] / OverShoot [m]</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Расстояние между линиями [м] / Distance between lines [m]</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Параметры сетки / Grid Options</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Делайте снимок каждые [м] / Take a picture every [m]</value>
+  </data>
+  <data name="tabGrid.Text" xml:space="preserve">
+    <value>Параметры сетки / Grid Options</value>
+  </data>
+  <data name="label38.Text" xml:space="preserve">
+    <value>Control-S, чтобы сохранить в файл
+Control-O для загрузки файла формы
+
+Control-S to save to file
+Control-O to load form file</value>
+  </data>
+  <data name="label37.Text" xml:space="preserve">
+    <value>Разделить на x сегментов / Split into x segments</value>
+  </data>
+  <data name="CHK_usespeed.Text" xml:space="preserve">
+    <value>Используйте скорость для этой миссии / Use speed for this mission</value>
+  </data>
+  <data name="CHK_toandland_RTL.Text" xml:space="preserve">
+    <value>Используйте RTL / Use RTL</value>
+  </data>
+  <data name="CHK_toandland.Text" xml:space="preserve">
+    <value>Добавьте точки взлета и посадки / Add Takeoff and Land WP's</value>
+  </data>
+  <data name="label24.Text" xml:space="preserve">
+    <value>Скорость полета (расчетная) / Flying Speed (est)</value>
+  </data>
+  <data name="label26.Text" xml:space="preserve">
+    <value>Камера / Camera</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Угол [град] / Angle [deg]</value>
+  </data>
+  <data name="CHK_camdirection.Text" xml:space="preserve">
+    <value>Верхняя часть камеры обращена вперед / Camera top facing forward</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Высота / Altitude</value>
+  </data>
+  <data name="groupBox6.Text" xml:space="preserve">
+    <value>Простые варианты / Simple Options</value>
+  </data>
+  <data name="CHK_advanced.Text" xml:space="preserve">
+    <value>Дополнительные параметры / Advanced Options</value>
+  </data>
+  <data name="CHK_footprints.Text" xml:space="preserve">
+    <value>Следы / Footprints</value>
+  </data>
+  <data name="CHK_internals.Text" xml:space="preserve">
+    <value>Внутренности / Internals</value>
+  </data>
+  <data name="CHK_grid.Text" xml:space="preserve">
+    <value>Сетка / Grid</value>
+  </data>
+  <data name="CHK_markers.Text" xml:space="preserve">
+    <value>Маркеры / Markers</value>
+  </data>
+  <data name="CHK_boundary.Text" xml:space="preserve">
+    <value>Граница / Boundary</value>
+  </data>
+  <data name="groupBox4.Text" xml:space="preserve">
+    <value>Дисплей / Display</value>
+  </data>
+  <data name="BUT_Accept.Text" xml:space="preserve">
+    <value>Принять / Accept</value>
+  </data>
+  <data name="tabSimple.Text" xml:space="preserve">
+    <value>Простой / Simple</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Обзор (сетка) / Survey (Grid)</value>
+  </data>
+</root>

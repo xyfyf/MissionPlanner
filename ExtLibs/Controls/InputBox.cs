@@ -107,7 +107,7 @@ namespace MissionPlanner.Controls
             label.AutoSize = true;
             label.Location = new Point(9, y);
             label.Size = new Size(372, 13);
-            label.Text = promptText;
+            label.Text = BilingualCatalog.Translate(promptText, true);
             label.MaximumSize = new Size(372, 0);
 
             //
@@ -125,15 +125,15 @@ namespace MissionPlanner.Controls
             //
             // buttonOk
             //
-            buttonOk.Size = new Size(75, 23);
-            buttonOk.Text = "OK";
+            buttonOk.Size = new Size(110, 32);
+            buttonOk.Text = BilingualCatalog.Translate("OK");
             buttonOk.DialogResult = DialogResult.OK;
             
             //
             // buttonCancel
             //
-            buttonCancel.Size = new Size(75, 23);
-            buttonCancel.Text = "Cancel";
+            buttonCancel.Size = new Size(140, 32);
+            buttonCancel.Text = BilingualCatalog.Translate("Cancel");
             buttonCancel.DialogResult = DialogResult.Cancel;
             
             //
@@ -141,7 +141,7 @@ namespace MissionPlanner.Controls
             //
             form.TopMost = true;
             form.TopLevel = true;
-            form.Text = title;
+            form.Text = BilingualCatalog.Translate(title);
             form.ClientSize = new Size(396, 107);
             form.Controls.AddRange(new Control[] { label, textBox, buttonOk, buttonCancel });
             form.FormBorderStyle = FormBorderStyle.FixedSingle;
@@ -159,8 +159,8 @@ namespace MissionPlanner.Controls
             y = y + label.Height + yMargin;
             textBox.Location = new Point(12, y);
             y = y + textBox.Height + yMargin;
-            buttonOk.Location = new Point(228, y);
-            buttonCancel.Location = new Point(309, y);
+            buttonOk.Location = new Point(126, y);
+            buttonCancel.Location = new Point(244, y);
             // Increase the size of the form.
             form.ClientSize = new Size(396, y + buttonOk.Height + yMargin);
 

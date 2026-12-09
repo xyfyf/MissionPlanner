@@ -1,5 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
+  <ItemGroup>
+    <EmbeddedResource Include="Localization\*.json">
+      <LogicalName>MissionPlanner.Localization.%(Filename).json</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
   <PropertyGroup>
     <TargetFrameworks>netstandard2.0</TargetFrameworks>
     <ApplicationIcon />

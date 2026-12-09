@@ -248,6 +248,28 @@ namespace MissionPlanner.GCSViews
             log.Info("Ctor Start");
 
             InitializeComponent();
+            // Plugins append to these strips after the view's initial resource pass.
+            BilingualLayout.Apply(contextMenuStripMap);
+
+            if (BilingualCatalog.Enabled)
+            {
+                var legend = new FlowLayoutPanel
+                {
+                    Name = "bilingualMapLegend", Dock = DockStyle.Bottom, AutoSize = true,
+                    AutoSizeMode = AutoSizeMode.GrowAndShrink, WrapContents = true, Padding = new Padding(4)
+                };
+                foreach (var caption in new[] { label4, label3, label5, label6 })
+                {
+                    caption.Anchor = AnchorStyles.None;
+                    caption.AutoSize = true;
+                    caption.MaximumSize = Size.Empty;
+                    caption.Margin = new Padding(4, 3, 10, 3);
+                    legend.Controls.Add(caption);
+                }
+                splitContainer1.Panel1.Controls.Add(legend);
+                legend.BringToFront();
+                tabControlactions.Multiline = true;
+            }
 
             log.Info("Components Done");
 
@@ -6226,53 +6248,46 @@ namespace MissionPlanner.GCSViews
         /// the CurrentState properties in the order the status tab lists them, the tab is redrawn at 10hz
         /// </summary>
         private static PropertyInfo[] statusTabProperties;
+        private string statusTabLanguage;
+        private string[] statusTabLabels;
 
         private void tabStatus_Paint(object sender, PaintEventArgs e)
         {
             if (statusTabProperties == null)
                 statusTabProperties = MainV2.comPort.MAV.cs.GetItemList(true)
                     .Select(name => typeof(CurrentState).GetProperty(name)).ToArray();
-
-            using (var bmp = new Bitmap(tabStatus.DisplayRectangle.Width, tabStatus.DisplayRectangle.Height))
-            using (var g = Graphics.FromImage(bmp))
-            using (var br = new SolidBrush(tabStatus.ForeColor))
+            var language = System.Globalization.CultureInfo.CurrentUICulture.Name;
+            if (statusTabLabels == null || statusTabLanguage != language)
             {
-                g.Clear(Color.Transparent);
-
-                int x = 10;
-                int y = 10;
-
-                var cs = bindingSourceStatusTab.Current as CurrentState;
-
-                foreach (var field in statusTabProperties)
+                statusTabLanguage = language;
+                statusTabLabels = statusTabProperties.Select(field =>
                 {
-                    g.DrawString(field.Name, this.Font, br, new RectangleF(x, y, 120, 15));
-
-                    if (cs != null)
-                        g.DrawString(field.GetValue(cs)?.ToString(), this.Font,
-                            br, new RectangleF(x + 120, y, 50, 15));
-
-                    x += 0;
-                    y += 15;
-
-                    if (y > tabStatus.Height - 30)
-                    {
-                        x += 190;
-                        y = 10;
-                    }
-                }
-
-                if (tabStatus.AutoScrollMinSize.Width < x)
-                {
-                    typeof(Panel).InvokeMember("DoubleBuffered", BindingFlags.SetProperty
-                                                                 | BindingFlags.Instance | BindingFlags.NonPublic, null,
-                        tabStatus, new object[] { true });
-
-                    tabStatus.AutoScrollMinSize = new Size(x + 164, 0);
-                }
-                e.Graphics.TranslateTransform(tabStatus.AutoScrollPosition.X,
-                    tabStatus.AutoScrollPosition.Y);
-                e.Graphics.DrawImageUnscaled(bmp, 0, 0);
+                    var caption = MainV2.comPort.MAV.cs.GetNameandUnit(field.Name);
+                    return BilingualCatalog.Enabled ? caption.Replace(" / ", "\n") : field.Name;
+                }).ToArray();
+            }
+            int labelWidth = BilingualCatalog.Enabled ? 240 : 120;
+            int valueWidth = BilingualCatalog.Enabled ? 110 : 65;
+            int rowHeight = Math.Max(Font.Height + 6, statusTabLabels.Max(label =>
+                TextRenderer.MeasureText(label, Font, new Size(labelWidth, 0), TextFormatFlags.WordBreak).Height + 8));
+            int rows = Math.Max(1, (tabStatus.ClientSize.Height - 26) / rowHeight);
+            int columnWidth = labelWidth + valueWidth + 24;
+            int columns = (statusTabProperties.Length + rows - 1) / rows;
+            var contentSize = new Size(columns * columnWidth + 16, 0);
+            if (tabStatus.AutoScrollMinSize != contentSize) tabStatus.AutoScrollMinSize = contentSize;
+            var cs = bindingSourceStatusTab.Current as CurrentState;
+            for (int i = 0; i < statusTabProperties.Length; i++)
+            {
+                int x = 10 + (i / rows) * columnWidth + tabStatus.AutoScrollPosition.X;
+                int y = 10 + (i % rows) * rowHeight;
+                if (x + columnWidth < 0 || x > tabStatus.ClientSize.Width) continue;
+                TextRenderer.DrawText(e.Graphics, statusTabLabels[i], Font,
+                    new Rectangle(x, y, labelWidth, rowHeight - 6), tabStatus.ForeColor,
+                    TextFormatFlags.WordBreak | TextFormatFlags.NoPrefix);
+                if (cs != null)
+                    TextRenderer.DrawText(e.Graphics, statusTabProperties[i].GetValue(cs)?.ToString() ?? "", Font,
+                        new Rectangle(x + labelWidth + 8, y, valueWidth, rowHeight - 6), tabStatus.ForeColor,
+                        TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis | TextFormatFlags.NoPrefix);
             }
         }
 

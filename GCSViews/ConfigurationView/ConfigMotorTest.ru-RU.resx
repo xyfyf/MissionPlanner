@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Дроссель % / Throttle %</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>ПРИМЕЧАНИЕ. ПОЖАЛУЙСТА, УДЕРЖИВАЙТЕ СВОЙ БПЛА.
+Это позволит проверить работу ваших двигателей.
+Двигатели испытываются при вращении по часовой стрелке. 
+начиная спереди справа.
+
+NOTE: PLEASE HOLD DOWN YOUR UAV
+This will test your motors are working.
+Motors are tested in a clockwise rotation 
+starting at the front right.</value>
+  </data>
+  <data name="linkLabel1.Text" xml:space="preserve">
+    <value>Пожалуйста, нажмите здесь, чтобы увидеть номера ваших двигателей,
+прокрутите страницу вниз
+
+Please click here to see your motor numbers,
+scroll to the bottom of the page</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Продолжительность (с) / Duration (s)</value>
+  </data>
+  <data name="FrameType.Text" xml:space="preserve">
+    <value>Тип: неизвестный / Type: unknown</value>
+  </data>
+  <data name="FrameClass.Text" xml:space="preserve">
+    <value>Класс: неизвестен / Class: unknown</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Установите минимальный %, который будет выводиться во время полета / Set the min % that will be output when flying</value>
+  </data>
+  <data name="but_mot_spin_min.Text" xml:space="preserve">
+    <value>Установить минимальное вращение двигателя / Set Motor Spin Min</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Установите минимальный процент, который будет выводиться, когда он поставлен на охрану, но все еще находится на земле. / Set the min % that will be output when armed, but still on the ground</value>
+  </data>
+  <data name="but_mot_spin_arm.Text" xml:space="preserve">
+    <value>Установить рычаг вращения двигателя / Set Motor Spin Arm</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Тест двигателя / Motor Test</value>
+  </data>
+</root>

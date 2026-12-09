@@ -1,110 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
-    Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
-    associated with the data types.
-    
-    Example:
-    
-    ... ado.net/XML headers & schema ...
-    <resheader name="resmimetype">text/microsoft-resx</resheader>
-    <resheader name="version">2.0</resheader>
-    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
-    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
-    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
-    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
-    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
-        <value>[base64 mime encoded serialized .NET Framework object]</value>
-    </data>
-    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
-        <comment>This is a comment</comment>
-    </data>
-                
-    There are any number of "resheader" rows that contain simple 
-    name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
-    mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
-    extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
-    read any of the formats listed below.
-    
-    mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
-            : and then encoded with base64 encoding.
-    
-    mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
-            : and then encoded with base64 encoding.
-
-    mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
-            : using a System.ComponentModel.TypeConverter
-            : and then encoded with base64 encoding.
-    -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -117,284 +12,470 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="lblMAX_DATA.Text" xml:space="preserve">
-    <value>Максимум даних</value>
-  </data>
-  <data name="linkLabel1.ToolTip" xml:space="preserve">
-    <value>3DR Radios має 2 світлодіоди, один червоний та один зелений.
-зелений LED Миготує - пошук іншого радіо 
-зеленого цілого світлодіода - посилання встановлено на інше радіо- 
-червоним LED миготуванням - передачу даних 
-червоний світлодіод - в режимі оновлення прошивки</value>
-  </data>
-  <data name="RTXPOWER.ToolTip" xml:space="preserve">
-    <value>TXPOWER це потужність передачі в dBm. 20 dBm 100mW. Встановити це на нижчі рівні для короткого тестування діапазону.
+  <data name="RSSI.ToolTip" xml:space="preserve">
+    <value>дивіться специфікацію для графіка RSSI до дБм. Цифри в кінці: 
+txe: кількість помилок передавання (наприклад, час очікування передавання) 
+rxe: кількість помилок отримання (помилка crc, помилка кадрування тощо) 
+stx: кількість переповнень послідовної передачі 
+rrx: кількість послідовних переповнень прийому 
+ecc: кількість 12-бітових слів, успішно виправлених кодом Golay
+які призводять до дійсного CRC пакета
+
+see the spec for a RSSI to dBm graph. The numbers at the end are: 
+txe: number of transmit errors (eg. transmit timeouts) 
+rxe: number of receive errors (crc error, framing error etc) 
+stx: number of serial transmit overflows 
+rrx: number of serial receive overflows 
+ecc: number of 12 bit words successfully corrected by the golay code
+which result in a valid packet CRC 
 </value>
-  </data>
-  <data name="RNETID.ToolTip" xml:space="preserve">
-    <value>NETID це 16 біт 'мережевий ID'. Це використовується для відправлення послідовності частоти стрибків і визначення пакетів, що надходять з правильного радіо. Переконайтеся, що ви використовуєте іншу мережу NETID від усіх, хто використовує такі ж радіоприймачі в цьому районі. </value>
-  </data>
-  <data name="AIR_SPEED.ToolTip" xml:space="preserve">
-    <value>AIR_SPEED це частота міжрадіо-даних у заокруглених Кбіт/с, тобто 128 означає 128Кб/с. Макс. дорівнює 192, хв дорівнює 2. Я не рекомендую значення нижче 16 як періодична стрибок і час синхронізації tdm дуже довгий. </value>
-  </data>
-  <data name="label13.Text" xml:space="preserve">
-    <value>Мінімальна частота</value>
-  </data>
-  <data name="label16.Text" xml:space="preserve">
-    <value>Митний цикл</value>
-  </data>
-  <data name="label11.Text" xml:space="preserve">
-    <value>Версія</value>
-  </data>
-  <data name="RAIR_SPEED.ToolTip" xml:space="preserve">
-    <value>AIR_SPEED це частота міжрадіо-даних у заокруглених Кбіт/с, тобто 128 означає 128Кб/с. Макс. дорівнює 192, хв дорівнює 2. Я не рекомендую значення нижче 16 як періодична стрибок і час синхронізації tdm дуже довгий. </value>
-  </data>
-  <data name="lblNODEID.Text" xml:space="preserve">
-    <value>ID вузла</value>
-  </data>
-  <data name="BUT_Syncoptions.Text" xml:space="preserve">
-    <value>Копіювати необхідне для віддаленого</value>
-  </data>
-  <data name="label14.Text" xml:space="preserve">
-    <value>Макс Фрек</value>
-  </data>
-  <data name="lblRANT_MODE.Text" xml:space="preserve">
-    <value>Режим антени</value>
-  </data>
-  <data name="NUM_CHANNELS.ToolTip" xml:space="preserve">
-    <value>кількість частотних перестрибуючих каналів </value>
-  </data>
-  <data name="label15.Text" xml:space="preserve">
-    <value># каналів</value>
-  </data>
-  <data name="LBT_RSSI.ToolTip" xml:space="preserve">
-    <value>Слухайте перед порогом Talk</value>
-  </data>
-  <data name="label18.Text" xml:space="preserve">
-    <value>Максимальне вікно (мс)</value>
-  </data>
-  <data name="BUT_savesettings.Text" xml:space="preserve">
-    <value>Зберегти Налаштування</value>
-  </data>
-  <data name="lblDESTID.Text" xml:space="preserve">
-    <value>Найкращий ID</value>
-  </data>
-  <data name="RMAVLINK.ToolTip" xml:space="preserve">
-    <value>AIR_SPEED це частота міжрадіо-даних у заокруглених Кбіт/с, тобто 128 означає 128Кб/с. Макс. дорівнює 192, хв дорівнює 2. Я не рекомендую значення нижче 16 як періодична стрибок і час синхронізації tdm дуже довгий. </value>
-  </data>
-  <data name="label21.Text" xml:space="preserve">
-    <value>Митний цикл</value>
-  </data>
-  <data name="NETID.ToolTip" xml:space="preserve">
-    <value>NETID це 16 біт 'мережевий ID'. Це використовується для відправлення послідовності частоти стрибків і визначення пакетів, що надходять з правильного радіо. Переконайтеся, що ви використовуєте іншу мережу NETID від усіх, хто використовує такі ж радіоприймачі в цьому районі. </value>
-  </data>
-  <data name="label22.Text" xml:space="preserve">
-    <value># каналів</value>
-  </data>
-  <data name="label23.Text" xml:space="preserve">
-    <value>Макс Фрек</value>
-  </data>
-  <data name="label24.Text" xml:space="preserve">
-    <value>Мінімальна частота</value>
-  </data>
-  <data name="OPPRESEND.ToolTip" xml:space="preserve">
-    <value>OPPRESEND enables/вимикає "перенавчання опортунізму". Якщо включено, радіо буде відправляти пакет двічі, якщо буфер серійного вводу має менше 256 байт. Друге повідомлення помічено у вигляді повторного відправлення і відкинуто радіо, якщо в ньому є перший пакет ОК. Це має велике значення для якості посилання, особливо для команд з uplink 
-.</value>
-  </data>
-  <data name="label2.Text" xml:space="preserve">
-    <value>Форматувати</value>
-  </data>
-  <data name="linkLabel_mavlink.Text" xml:space="preserve">
-    <value>Налаштування для Standard Mavlink</value>
-  </data>
-  <data name="label3.Text" xml:space="preserve">
-    <value>Швидкість у Повітрі</value>
-  </data>
-  <data name="SERIAL_SPEED.ToolTip" xml:space="preserve">
-    <value>Швидкість послідовної бокси округлених Кб/с. Отже, 57 означає 57600. 
-</value>
-  </data>
-  <data name="label28.Text" xml:space="preserve">
-    <value>Потужність Tx</value>
-  </data>
-  <data name="ROPPRESEND.ToolTip" xml:space="preserve">
-    <value>OPPRESEND enables/вимикає "перенавчання опортунізму". Якщо включено, радіо буде відправляти пакет двічі, якщо буфер серійного вводу має менше 256 байт. Друге повідомлення помічено у вигляді повторного відправлення і відкинуто радіо, якщо в ньому є перший пакет ОК. Це має велике значення для якості посилання, особливо для команд з uplink 
-.</value>
-  </data>
-  <data name="label5.Text" xml:space="preserve">
-    <value>Потужність Tx</value>
-  </data>
-  <data name="btnRandom.Text" xml:space="preserve">
-    <value>Випадковий</value>
-  </data>
-  <data name="BUT_resettodefault.Text" xml:space="preserve">
-    <value>Відновити параметри за замовчуванням</value>
-  </data>
-  <data name="label9.Text" xml:space="preserve">
-    <value>Версія</value>
-  </data>
-  <data name="lblRSER_BRK_DETMS.Text" xml:space="preserve">
-    <value>Перерва виявлення</value>
-  </data>
-  <data name="MIN_FREQ.ToolTip" xml:space="preserve">
-    <value>мінімальна частота в кГц </value>
-  </data>
-  <data name="RSERIAL_SPEED.ToolTip" xml:space="preserve">
-    <value>Швидкість послідовної бокси округлених Кб/с. Отже, 57 означає 57600. 
-</value>
-  </data>
-  <data name="lbl_status.Text" xml:space="preserve">
-    <value>ПРИМІТКА: Завжди натисніть кнопку "Копіювати необхідне до видалення" під час зміни
-це гарантує втрату радіо-посилання</value>
-  </data>
-  <data name="RGPI1_1R_CIN.ToolTip" xml:space="preserve">
-    <value>OPPRESEND enables/вимикає "перенавчання опортунізму". Якщо включено, радіо буде відправляти пакет двічі, якщо буфер серійного вводу має менше 256 байт. Друге повідомлення помічено у вигляді повторного відправлення і відкинуто радіо, якщо в ньому є перший пакет ОК. Це має велике значення для якості посилання, особливо для команд з uplink 
-.</value>
   </data>
   <data name="linkLabel1.Text" xml:space="preserve">
-    <value>Статус Leds</value>
+    <value>Світлодіоди стану / Status Leds</value>
   </data>
-  <data name="MAX_WINDOW.ToolTip" xml:space="preserve">
-    <value>Ідентифікатор вузла. Базовий вузол 0. Один вузол повинен діяти в якості основи для мережевого середовища для роботи. </value>
-  </data>
-  <data name="RNUM_CHANNELS.ToolTip" xml:space="preserve">
-    <value>кількість частотних перестрибуючих каналів </value>
-  </data>
-  <data name="groupBoxRemote.Text" xml:space="preserve">
-    <value>Пульт</value>
-  </data>
-  <data name="lblGLOBAL_RETRIES.Text" xml:space="preserve">
-    <value>Глобальні спроби</value>
-  </data>
-  <data name="lblRDESTID.Text" xml:space="preserve">
-    <value>Найкращий ID</value>
-  </data>
-  <data name="lblSER_BRK_DETMS.Text" xml:space="preserve">
-    <value>Перерва виявлення</value>
-  </data>
-  <data name="groupBoxLocal.Text" xml:space="preserve">
-    <value>Місцевий</value>
-  </data>
-  <data name="label30.Text" xml:space="preserve">
-    <value>Швидкість у Повітрі</value>
-  </data>
-  <data name="linkLabel_lowlatency.Text" xml:space="preserve">
-    <value>Налаштування для низької затримки</value>
-  </data>
-  <data name="ECC.ToolTip" xml:space="preserve">
-    <value>ЕКС має вкл/вимк модуля корекції помилок голью. За умовчанням, це вимкнено. Якщо ви активуєте його, пакети можуть зайняти вдвічі більше байтів, так що ви втрачаєте половину ширини вашого повітря, але він може виправити до 3 бітових помилок на 12 бітів даних. Це використовується для великого діапазону, як правило, у поєднанні з нижчою частотою повітря. golay декод займає 20 мікросекунд за передавання байту (40 мікросекунд на дані користувача), що також означає, що ви будете бітом ЦП, обмеженим за найвищими показниками повітряних даних. Так що ви зазвичай використовуєте голью на 128Кбіт/с або менше 
-</value>
-  </data>
-  <data name="label31.Text" xml:space="preserve">
-    <value>Форматувати</value>
-  </data>
-  <data name="label34.Text" xml:space="preserve">
-    <value>Максимальне вікно (мс)</value>
-  </data>
-  <data name="label36.Text" xml:space="preserve">
-    <value>AES шифрування</value>
-  </data>
-  <data name="label35.Text" xml:space="preserve">
-    <value>Ключ AES</value>
-  </data>
-  <data name="lblRGLOBAL_RETRIES.Text" xml:space="preserve">
-    <value>Глобальні спроби</value>
-  </data>
-  <data name="label38.Text" xml:space="preserve">
-    <value>Ключ AES</value>
-  </data>
-  <data name="label37.Text" xml:space="preserve">
-    <value>AES шифрування</value>
-  </data>
-  <data name="lblRMAX_DATA.Text" xml:space="preserve">
-    <value>Максимум даних</value>
-  </data>
-  <data name="DUTY_CYCLE.ToolTip" xml:space="preserve">
-    <value>відсоток часу, що дозволить передачі</value>
-  </data>
-  <data name="RMIN_FREQ.ToolTip" xml:space="preserve">
-    <value>мінімальна частота в кГц </value>
-  </data>
-  <data name="GPI1_1R_CIN.ToolTip" xml:space="preserve">
-    <value>OPPRESEND enables/вимикає "перенавчання опортунізму". Якщо включено, радіо буде відправляти пакет двічі, якщо буфер серійного вводу має менше 256 байт. Друге повідомлення помічено у вигляді повторного відправлення і відкинуто радіо, якщо в ньому є перший пакет ОК. Це має велике значення для якості посилання, особливо для команд з uplink 
-.</value>
-  </data>
-  <data name="BUT_loadcustom.Text" xml:space="preserve">
-    <value>Завантажити прошивку</value>
-  </data>
-  <data name="BUT_upload.Text" xml:space="preserve">
-    <value>Завантажити прошивку (локально)</value>
-  </data>
-  <data name="lblRNODEID.Text" xml:space="preserve">
-    <value>ID вузла</value>
-  </data>
-  <data name="lblRMAX_RETRIES.Text" xml:space="preserve">
-    <value>Кількість спроб</value>
-  </data>
-  <data name="RDUTY_CYCLE.ToolTip" xml:space="preserve">
-    <value>відсоток часу, що дозволить передачі</value>
-  </data>
-  <data name="RMAX_WINDOW.ToolTip" xml:space="preserve">
-    <value>Ідентифікатор вузла. Базовий вузол 0. Один вузол повинен діяти в якості основи для мережевого середовища для роботи. </value>
-  </data>
-  <data name="lblMAX_RETRIES.Text" xml:space="preserve">
-    <value>Кількість спроб</value>
-  </data>
-  <data name="RMAX_FREQ.ToolTip" xml:space="preserve">
-    <value>максимальна частота в кГц </value>
-  </data>
-  <data name="BUT_getcurrent.Text" xml:space="preserve">
-    <value>Параметри завантаження</value>
-  </data>
-  <data name="BUT_SetPPMFailSafe.Text" xml:space="preserve">
-    <value>Установити PPM безпечне блокування</value>
-  </data>
-  <data name="lblANT_MODE.Text" xml:space="preserve">
-    <value>Режим антени</value>
-  </data>
-  <data name="RGPO1_1R_COUT.ToolTip" xml:space="preserve">
-    <value>OPPRESEND enables/вимикає "перенавчання опортунізму". Якщо включено, радіо буде відправляти пакет двічі, якщо буфер серійного вводу має менше 256 байт. Друге повідомлення помічено у вигляді повторного відправлення і відкинуто радіо, якщо в ньому є перший пакет ОК. Це має велике значення для якості посилання, особливо для команд з uplink 
-.</value>
-  </data>
-  <data name="RECC.ToolTip" xml:space="preserve">
-    <value>ЕКС має вкл/вимк модуля корекції помилок голью. За умовчанням, це вимкнено. Якщо ви активуєте його, пакети можуть зайняти вдвічі більше байтів, так що ви втрачаєте половину ширини вашого повітря, але він може виправити до 3 бітових помилок на 12 бітів даних. Це використовується для великого діапазону, як правило, у поєднанні з нижчою частотою повітря. golay декод займає 20 мікросекунд за передавання байту (40 мікросекунд на дані користувача), що також означає, що ви будете бітом ЦП, обмеженим за найвищими показниками повітряних даних. Так що ви зазвичай використовуєте голью на 128Кбіт/с або менше 
-</value>
-  </data>
-  <data name="BUT_SetPPMFailSafe.ToolTip" xml:space="preserve">
-    <value>Запис потоку PPM за замовчуванням для виводу PPM (на стороні автомобіля)</value>
-  </data>
-  <data name="RLBT_RSSI.ToolTip" xml:space="preserve">
-    <value>Слухайте перед порогом Talk</value>
-  </data>
-  <data name="MAX_FREQ.ToolTip" xml:space="preserve">
-    <value>максимальна частота в кГц </value>
-  </data>
-  <data name="RSSI.ToolTip" xml:space="preserve">
-    <value>перевірте специфікацію для RSSI на dBm графік. Числа в кінці: 
-txe: кількість помилок передачі (наприклад. transmit тайм-аути) 
-rx: кількість помилок (crc error, помилка формування тощо) 
-stx: кількість послідовного передачі 
-rx: кількість послідовного отримання розширень 
-екск 
- слів: кількість з 12 бітових слів успішно виправлена золотим кодом
-що призводить до правильного пакета CRC 
-</value>
-  </data>
-  <data name="GPO1_1R_COUT.ToolTip" xml:space="preserve">
-    <value>OPPRESEND enables/вимикає "перенавчання опортунізму". Якщо включено, радіо буде відправляти пакет двічі, якщо буфер серійного вводу має менше 256 байт. Друге повідомлення помічено у вигляді повторного відправлення і відкинуто радіо, якщо в ньому є перший пакет ОК. Це має велике значення для якості посилання, особливо для команд з uplink 
-.</value>
+  <data name="linkLabel1.ToolTip" xml:space="preserve">
+    <value>3DR-радіо має 2 світлодіоди стану, один червоний і один зелений.
+зелений світлодіод блимає - пошук іншої радіостанції 
+зелений світлодіод горить - встановлено зв'язок з іншою радіостанцією 
+червоний світлодіод блимає - передача даних 
+червоний світлодіод горить - у режимі оновлення прошивки
+
+The 3DR Radios have 2 status LEDs, one red and one green.
+green LED blinking - searching for another radio 
+green LED solid - link is established with another radio 
+red LED flashing - transmitting data 
+red LED solid - in firmware update mode</value>
   </data>
   <data name="RRTSCTS.ToolTip" xml:space="preserve">
-    <value>Увімкнення або вимкнення керування апаратним потоком</value>
+    <value>Увімкніть або вимкніть апаратний контроль потоку / Enable or disable Hardware flow control</value>
   </data>
-  <data name="MAVLINK.ToolTip" xml:space="preserve">
-    <value>AIR_SPEED це частота міжрадіо-даних у заокруглених Кбіт/с, тобто 128 означає 128Кб/с. Макс. дорівнює 192, хв дорівнює 2. Я не рекомендую значення нижче 16 як періодична стрибок і час синхронізації tdm дуже довгий. </value>
+  <data name="RMAX_FREQ.ToolTip" xml:space="preserve">
+    <value>максимальна частота в кГц / maximum frequency in kHz </value>
   </data>
-  <data name="TXPOWER.ToolTip" xml:space="preserve">
-    <value>TXPOWER це потужність передачі в dBm. 20 dBm 100mW. Встановити це на нижчі рівні для короткого тестування діапазону.
+  <data name="RNUM_CHANNELS.ToolTip" xml:space="preserve">
+    <value>кількість каналів зі стрибками частоти / number of frequency hopping channels </value>
+  </data>
+  <data name="RDUTY_CYCLE.ToolTip" xml:space="preserve">
+    <value>відсоток часу для передачі / the percentage of time to allow transmit</value>
+  </data>
+  <data name="RLBT_RSSI.ToolTip" xml:space="preserve">
+    <value>Поріг «слухати перед розмовою». / Listen Before Talk threshold</value>
+  </data>
+  <data name="RMIN_FREQ.ToolTip" xml:space="preserve">
+    <value>мінімальна частота в кГц / minimum frequency in kHz </value>
+  </data>
+  <data name="RGPO1_1R_COUT.ToolTip" xml:space="preserve">
+    <value>GPI1_1R/COUT Встановлює GPIO 1.1 як вихід R/C(PPM). / GPI1_1R/COUT Sets GPIO 1.1 as R/C(PPM) output</value>
+  </data>
+  <data name="RGPI1_1R_CIN.ToolTip" xml:space="preserve">
+    <value>GPI1_1R/CIN Встановлює GPIO 1.1 як вхід R/C(PPM) / GPI1_1R/CIN Sets GPIO 1.1 as R/C(PPM) input</value>
+  </data>
+  <data name="RSERIAL_SPEED.ToolTip" xml:space="preserve">
+    <value>Послідовна швидкість передачі в округлених кбіт/с. Отже, 57 означає 57600.
+
+Serial baud rate in rounded kbps. So 57 means 57600. 
+</value>
+  </data>
+  <data name="RAIR_SPEED.ToolTip" xml:space="preserve">
+    <value>AIR_SPEED – швидкість передачі даних між радіостанціями в округлених кбіт/с. Отже, 128 означає 128 Кбіт/с. Максимальне значення — 192, мінімальне — 2. Я б не рекомендував значення нижче 16, оскільки стрибкоподібні зміни частоти та час синхронізації tdm стають занадто довгими.
+
+AIR_SPEED is the inter-radio data rate in rounded kbps. So 128 means 128kbps. Max is 192, min is 2. I would not recommend values below 16 as the frequency hopping and tdm sync times get too long. </value>
+  </data>
+  <data name="RNETID.ToolTip" xml:space="preserve">
+    <value>NETID — це 16-бітний «ідентифікатор мережі». Це використовується для заповнення послідовності стрибків частоти та ідентифікації пакетів як тих, що надходять від правої радіостанції. Переконайтеся, що ви використовуєте інший NETID, ніж будь-який інший, хто використовує таке ж радіо в цьому регіоні.
+
+NETID is a 16 bit 'network ID'. This is used to seed the frequency hopping sequence and to identify packets as coming from the right radio. Make sure you use a different NETID from anyone else running the same sort of radio in the area. </value>
+  </data>
+  <data name="RTXPOWER.ToolTip" xml:space="preserve">
+    <value>TXPOWER — потужність передачі в дБм. 20 дБм - це 100 мВт. Для тестування на короткій відстані корисно встановити нижчі рівні.
+
+TXPOWER is the transmit power in dBm. 20dBm is 100mW. It is useful to set this to lower levels for short range testing.
+</value>
+  </data>
+  <data name="RECC.ToolTip" xml:space="preserve">
+    <value>ECC – увімкнути/вимкнути код виправлення помилок Golay. За замовчуванням вимкнено. Якщо ви ввімкнете його, пакети займуть вдвічі більше байтів для надсилання, тож ви втрачаєте половину своєї смуги пропускання, але він може виправити до 3 бітових помилок на 12 біт даних. Використовуйте це для великої відстані, зазвичай у поєднанні з нижчою швидкістю передачі даних. Декодування Golay займає 20 мікросекунд на переданий байт (40 мікросекунд на байт даних користувача), що означає, що ви також будете трохи обмежені процесором при найвищих швидкостях передачі даних. Отже, зазвичай ви використовуєте Golay зі швидкістю 128 Кбіт/с або менше.
+
+ECC is to enable/disable the golay error correcting code. It defaults to off. If you enable it then you packets take twice as many bytes to send, so you lose half your air bandwidth, but it can correct up to 3 bit errors per 12 bits of data. Use this for long range, usually in combination with a lower air data rate. The golay decode takes 20 microsecond per transmitted byte (40 microseconds per user data byte) which means you will also be a bit CPU constrained at the highest air data rates. So you usually use golay at 128kbps or less. 
+</value>
+  </data>
+  <data name="ROPPRESEND.ToolTip" xml:space="preserve">
+    <value>OPPRESEND вмикає/вимикає "оппортуністичне повторне надсилання". Якщо ввімкнено, радіоприймач надсилатиме пакет двічі, якщо буфер послідовного введення містить менше 256 байтів. Друге надсилання позначається як повторне надсилання та відхиляється одержувачем, якщо він отримав перший пакет у порядку. Це значно впливає на якість зв’язку, особливо для команд висхідного зв’язку.
+
+OPPRESEND enables/disables "opportunistic resend". When enabled the radio will send a packet twice if the serial input buffer has less than 256 bytes in it. The 2nd send is marked as a resend and discarded by the receiving radio if it got the first packet OK. This makes a big difference to the link quality, especially for uplink commands. 
 </value>
   </data>
   <data name="RTSCTS.ToolTip" xml:space="preserve">
-    <value>Увімкнення або вимкнення керування апаратним потоком</value>
+    <value>Увімкніть або вимкніть апаратний контроль потоку / Enable or disable Hardware flow control</value>
+  </data>
+  <data name="MAX_FREQ.ToolTip" xml:space="preserve">
+    <value>максимальна частота в кГц / maximum frequency in kHz </value>
+  </data>
+  <data name="NUM_CHANNELS.ToolTip" xml:space="preserve">
+    <value>кількість каналів зі стрибками частоти / number of frequency hopping channels </value>
+  </data>
+  <data name="LBT_RSSI.ToolTip" xml:space="preserve">
+    <value>Поріг «слухати перед розмовою». / Listen Before Talk threshold</value>
+  </data>
+  <data name="MIN_FREQ.ToolTip" xml:space="preserve">
+    <value>мінімальна частота в кГц / minimum frequency in kHz </value>
+  </data>
+  <data name="DUTY_CYCLE.ToolTip" xml:space="preserve">
+    <value>відсоток часу для передачі / the percentage of time to allow transmit</value>
+  </data>
+  <data name="GPO1_1R_COUT.ToolTip" xml:space="preserve">
+    <value>GPI1_1R/COUT Встановлює GPIO 1.1 як вихід R/C(PPM). / GPI1_1R/COUT Sets GPIO 1.1 as R/C(PPM) output</value>
+  </data>
+  <data name="GPI1_1R_CIN.ToolTip" xml:space="preserve">
+    <value>GPI1_1R/CIN Встановлює GPIO 1.1 як вхід R/C(PPM) / GPI1_1R/CIN Sets GPIO 1.1 as R/C(PPM) input</value>
+  </data>
+  <data name="MAVLINK.ToolTip" xml:space="preserve">
+    <value>Мавлінк / Mavlink</value>
+  </data>
+  <data name="SERIAL_SPEED.ToolTip" xml:space="preserve">
+    <value>Послідовна швидкість передачі в округлених кбіт/с. Отже, 57 означає 57600.
+
+Serial baud rate in rounded kbps. So 57 means 57600. 
+</value>
+  </data>
+  <data name="AIR_SPEED.ToolTip" xml:space="preserve">
+    <value>AIR_SPEED – швидкість передачі даних між радіостанціями в округлених кбіт/с. Отже, 128 означає 128 Кбіт/с. Максимальне значення — 192, мінімальне — 2. Я б не рекомендував значення нижче 16, оскільки стрибкоподібні зміни частоти та час синхронізації tdm стають занадто довгими.
+
+AIR_SPEED is the inter-radio data rate in rounded kbps. So 128 means 128kbps. Max is 192, min is 2. I would not recommend values below 16 as the frequency hopping and tdm sync times get too long. </value>
+  </data>
+  <data name="NETID.ToolTip" xml:space="preserve">
+    <value>NETID — це 16-бітний «ідентифікатор мережі». Це використовується для заповнення послідовності стрибків частоти та ідентифікації пакетів як тих, що надходять від правої радіостанції. Переконайтеся, що ви використовуєте інший NETID, ніж будь-який інший, хто використовує таке ж радіо в цьому регіоні.
+
+NETID is a 16 bit 'network ID'. This is used to seed the frequency hopping sequence and to identify packets as coming from the right radio. Make sure you use a different NETID from anyone else running the same sort of radio in the area. </value>
+  </data>
+  <data name="TXPOWER.ToolTip" xml:space="preserve">
+    <value>TXPOWER — потужність передачі в дБм. 20 дБм - це 100 мВт. Для тестування на короткій відстані корисно встановити нижчі рівні.
+
+TXPOWER is the transmit power in dBm. 20dBm is 100mW. It is useful to set this to lower levels for short range testing.
+</value>
+  </data>
+  <data name="ECC.ToolTip" xml:space="preserve">
+    <value>ECC – увімкнути/вимкнути код виправлення помилок Golay. За замовчуванням вимкнено. Якщо ви ввімкнете його, пакети займуть вдвічі більше байтів для надсилання, тож ви втрачаєте половину своєї смуги пропускання, але він може виправити до 3 бітових помилок на 12 біт даних. Використовуйте це для великої відстані, зазвичай у поєднанні з нижчою швидкістю передачі даних. Декодування Golay займає 20 мікросекунд на переданий байт (40 мікросекунд на байт даних користувача), що означає, що ви також будете трохи обмежені процесором при найвищих швидкостях передачі даних. Отже, зазвичай ви використовуєте Golay зі швидкістю 128 Кбіт/с або менше.
+
+ECC is to enable/disable the golay error correcting code. It defaults to off. If you enable it then you packets take twice as many bytes to send, so you lose half your air bandwidth, but it can correct up to 3 bit errors per 12 bits of data. Use this for long range, usually in combination with a lower air data rate. The golay decode takes 20 microsecond per transmitted byte (40 microseconds per user data byte) which means you will also be a bit CPU constrained at the highest air data rates. So you usually use golay at 128kbps or less. 
+</value>
+  </data>
+  <data name="OPPRESEND.ToolTip" xml:space="preserve">
+    <value>OPPRESEND вмикає/вимикає "оппортуністичне повторне надсилання". Якщо ввімкнено, радіоприймач надсилатиме пакет двічі, якщо буфер послідовного введення містить менше 256 байтів. Друге надсилання позначається як повторне надсилання та відхиляється одержувачем, якщо він отримав перший пакет у порядку. Це значно впливає на якість зв’язку, особливо для команд висхідного зв’язку.
+
+OPPRESEND enables/disables "opportunistic resend". When enabled the radio will send a packet twice if the serial input buffer has less than 256 bytes in it. The 2nd send is marked as a resend and discarded by the receiving radio if it got the first packet OK. This makes a big difference to the link quality, especially for uplink commands. 
+</value>
+  </data>
+  <data name="ENCRYPTION_LEVEL.ToolTip" xml:space="preserve">
+    <value>Рівень шифрування AES / AES Encryption Level</value>
+  </data>
+  <data name="RENCRYPTION_LEVEL.ToolTip" xml:space="preserve">
+    <value>Рівень шифрування AES / AES Encryption Level</value>
+  </data>
+  <data name="FSFRAMELOSS.ToolTip" xml:space="preserve">
+    <value>Кількість вихідних кадрів для SBUS або PPM, які відсутні перед входом у безвідмовний режим. / The number of output frames for SBUS or PPM missing before enters failsafe.</value>
+  </data>
+  <data name="RFSFRAMELOSS.ToolTip" xml:space="preserve">
+    <value>Кількість вихідних кадрів для SBUS або PPM, які відсутні перед входом у безвідмовний режим. / The number of output frames for SBUS or PPM missing before enters failsafe.</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>Версія / Version</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>RSSI</value>
+  </data>
+  <data name="lbl_status.Text" xml:space="preserve">
+    <value>ПРИМІТКА. Під час редагування завжди натискайте «Копіювати потрібно на дистанційне керування».
+це гарантує, що ви не втратите радіозв'язок
+
+NOTE: Always click "Copy required to remote" when modifying
+this ensures you wont lose radio link</value>
+  </data>
+  <data name="groupBoxLocal.Text" xml:space="preserve">
+    <value>Місцевий / Local</value>
+  </data>
+  <data name="label54.Text" xml:space="preserve">
+    <value>Безвідмовна втрата кадрів / Failsafe Frame Loss</value>
+  </data>
+  <data name="lblGPO1_3AUXOUT.Text" xml:space="preserve">
+    <value>GPO1_3AUXOUT</value>
+  </data>
+  <data name="lblGPI1_2AUXIN.Text" xml:space="preserve">
+    <value>GPI1_2AUXIN</value>
+  </data>
+  <data name="lblGPIO1_1FUNC.Text" xml:space="preserve">
+    <value>GPIO1_1FUNC</value>
+  </data>
+  <data name="lblGPO1_0TXEN485.Text" xml:space="preserve">
+    <value>GPO1_0TXEN485</value>
+  </data>
+  <data name="lblGPO1_3STATLED.Text" xml:space="preserve">
+    <value>GPO1_3STATLED</value>
+  </data>
+  <data name="label49.Text" xml:space="preserve">
+    <value>країна: / Country:</value>
+  </data>
+  <data name="label45.Text" xml:space="preserve">
+    <value>Швидкість/діапазон частот / Rate/FreqBand</value>
+  </data>
+  <data name="lblSBUSOUT.Text" xml:space="preserve">
+    <value>GPO1_3SBUSOUT:</value>
+  </data>
+  <data name="lblSBUSIN.Text" xml:space="preserve">
+    <value>GPO1_3SBUSIN</value>
+  </data>
+  <data name="btnRandom.Text" xml:space="preserve">
+    <value>Випадковий / Random</value>
+  </data>
+  <data name="lblRX_ENCAP_METHOD.Text" xml:space="preserve">
+    <value>RXENCAP</value>
+  </data>
+  <data name="lblTX_ENCAP_METHOD.Text" xml:space="preserve">
+    <value>TXENCAP</value>
+  </data>
+  <data name="lblDESTID.Text" xml:space="preserve">
+    <value>ID призначення / Dest ID</value>
+  </data>
+  <data name="lblNODEID.Text" xml:space="preserve">
+    <value>Ідентифікатор вузла / Node ID</value>
+  </data>
+  <data name="lblGPO1_1R_COUT.Text" xml:space="preserve">
+    <value>GPO1_1R/COUT</value>
+  </data>
+  <data name="lblGPI1_1R_CIN.Text" xml:space="preserve">
+    <value>GPI1_1R/CIN</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Формат / Format</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>бод / Baud</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Швидкість повітря / Air Speed</value>
+  </data>
+  <data name="lblNETID.Text" xml:space="preserve">
+    <value>Ідентифікатор мережі / Net ID</value>
+  </data>
+  <data name="lblTXPOWER.Text" xml:space="preserve">
+    <value>Потужність передачі / Tx Power</value>
+  </data>
+  <data name="lblECC.Text" xml:space="preserve">
+    <value>ECC</value>
+  </data>
+  <data name="lblOPPRESEND.Text" xml:space="preserve">
+    <value>Op Надіслати повторно / Op Resend</value>
+  </data>
+  <data name="lblMAVLINK.Text" xml:space="preserve">
+    <value>Мавлінк / Mavlink</value>
+  </data>
+  <data name="lblANT_MODE.Text" xml:space="preserve">
+    <value>Режим антени / Antenna Mode</value>
+  </data>
+  <data name="lblSER_BRK_DETMS.Text" xml:space="preserve">
+    <value>Виявлення зламу / Break Detection</value>
+  </data>
+  <data name="lblGLOBAL_RETRIES.Text" xml:space="preserve">
+    <value>Глобальні повторні спроби / Global Retries</value>
+  </data>
+  <data name="lblMAX_RETRIES.Text" xml:space="preserve">
+    <value>Макс. повторних спроб / Max Retries</value>
+  </data>
+  <data name="lblMAX_DATA.Text" xml:space="preserve">
+    <value>Макс. дані / Max Data</value>
+  </data>
+  <data name="lblENCRYPTION_LEVEL.Text" xml:space="preserve">
+    <value>Шифрування AES / AES Encryption</value>
+  </data>
+  <data name="label35.Text" xml:space="preserve">
+    <value>Ключ AES / AES Key</value>
+  </data>
+  <data name="lblRTSCTS.Text" xml:space="preserve">
+    <value>RTS CTS</value>
+  </data>
+  <data name="linkLabel_mavlink.Text" xml:space="preserve">
+    <value>Налаштування стандартного Mavlink / Settings for Standard Mavlink</value>
+  </data>
+  <data name="linkLabel_lowlatency.Text" xml:space="preserve">
+    <value>Налаштування для низької затримки / Settings for Low Latency</value>
+  </data>
+  <data name="lblMAX_WINDOW.Text" xml:space="preserve">
+    <value>Максимальне вікно (мс) / Max Window (ms)</value>
+  </data>
+  <data name="lblMIN_FREQ.Text" xml:space="preserve">
+    <value>Мінімальна частота / Min Freq</value>
+  </data>
+  <data name="lblLBT_RSSI.Text" xml:space="preserve">
+    <value>LBT Rssi</value>
+  </data>
+  <data name="lblDUTY_CYCLE.Text" xml:space="preserve">
+    <value>Робочий цикл / Duty Cycle</value>
+  </data>
+  <data name="lblNUM_CHANNELS.Text" xml:space="preserve">
+    <value>Кількість каналів / # of Channels</value>
+  </data>
+  <data name="lblMAX_FREQ.Text" xml:space="preserve">
+    <value>Макс. частота / Max Freq</value>
+  </data>
+  <data name="btnRemoteLoadFromFile.Text" xml:space="preserve">
+    <value>Завантажити з файлу... / Load from File...</value>
+  </data>
+  <data name="btnRemoteSaveToFile.Text" xml:space="preserve">
+    <value>Зберегти у файл... / Save to File...</value>
+  </data>
+  <data name="lblRFSFRAMELOSS.Text" xml:space="preserve">
+    <value>Безвідмовна втрата кадрів / Failsafe Frame Loss</value>
+  </data>
+  <data name="lblRGPO1_3AUXOUT.Text" xml:space="preserve">
+    <value>GPO1_3AUXOUT</value>
+  </data>
+  <data name="lblRGPI1_2AUXIN.Text" xml:space="preserve">
+    <value>GPI1_2AUXIN</value>
+  </data>
+  <data name="lblRGPIO1_1FUNC.Text" xml:space="preserve">
+    <value>GPIO1_1FUNC</value>
+  </data>
+  <data name="lblRGPO1_0TXEN485.Text" xml:space="preserve">
+    <value>GPO1_0TXEN485</value>
+  </data>
+  <data name="lblRGPO1_3STATLED.Text" xml:space="preserve">
+    <value>GPO1_3STATLED</value>
+  </data>
+  <data name="BUT_SetPPMFailSafeRemote.Text" xml:space="preserve">
+    <value>Встановити PPM Fail Safe / Set PPM Fail Safe</value>
+  </data>
+  <data name="BUT_SetPPMFailSafeRemote.ToolTip" xml:space="preserve">
+    <value>Запис потоку PPM за замовчуванням для виведення PPM (з боку автомобіля) / Record default PPM stream for PPM output (vehicle side)</value>
+  </data>
+  <data name="label50.Text" xml:space="preserve">
+    <value>країна: / Country:</value>
+  </data>
+  <data name="lblRSBUSOUT.Text" xml:space="preserve">
+    <value>GPO1_3SBUSOUT:</value>
+  </data>
+  <data name="lblRSBUSIN.Text" xml:space="preserve">
+    <value>GPO1_3SBUSIN</value>
+  </data>
+  <data name="label46.Text" xml:space="preserve">
+    <value>Швидкість/діапазон частот / Rate/FreqBand</value>
+  </data>
+  <data name="lblRRX_ENCAP_METHOD.Text" xml:space="preserve">
+    <value>RXENCAP</value>
+  </data>
+  <data name="lblRTX_ENCAP_METHOD.Text" xml:space="preserve">
+    <value>TXENCAP</value>
+  </data>
+  <data name="lblRDESTID.Text" xml:space="preserve">
+    <value>ID призначення / Dest ID</value>
+  </data>
+  <data name="lblRNODEID.Text" xml:space="preserve">
+    <value>Ідентифікатор вузла / Node ID</value>
+  </data>
+  <data name="lblRGPO1_1R_COUT.Text" xml:space="preserve">
+    <value>GPO1_1R/COUT</value>
+  </data>
+  <data name="lblRGPI1_1R_CIN.Text" xml:space="preserve">
+    <value>GPI1_1R/CIN</value>
+  </data>
+  <data name="lblROPPRESEND.Text" xml:space="preserve">
+    <value>Op Надіслати повторно / Op Resend</value>
+  </data>
+  <data name="lblRMAVLINK.Text" xml:space="preserve">
+    <value>Мавлінк / Mavlink</value>
+  </data>
+  <data name="lblRECC.Text" xml:space="preserve">
+    <value>ECC</value>
+  </data>
+  <data name="lblRTXPOWER.Text" xml:space="preserve">
+    <value>Потужність передачі / Tx Power</value>
+  </data>
+  <data name="lblRNETID.Text" xml:space="preserve">
+    <value>Ідентифікатор мережі / Net ID</value>
+  </data>
+  <data name="label32.Text" xml:space="preserve">
+    <value>бод / Baud</value>
+  </data>
+  <data name="label30.Text" xml:space="preserve">
+    <value>Швидкість повітря / Air Speed</value>
+  </data>
+  <data name="label31.Text" xml:space="preserve">
+    <value>Формат / Format</value>
+  </data>
+  <data name="lblRANT_MODE.Text" xml:space="preserve">
+    <value>Режим антени / Antenna Mode</value>
+  </data>
+  <data name="lblRSER_BRK_DETMS.Text" xml:space="preserve">
+    <value>Виявлення зламу / Break Detection</value>
+  </data>
+  <data name="lblRGLOBAL_RETRIES.Text" xml:space="preserve">
+    <value>Глобальні повторні спроби / Global Retries</value>
+  </data>
+  <data name="lblRMAX_RETRIES.Text" xml:space="preserve">
+    <value>Макс. повторних спроб / Max Retries</value>
+  </data>
+  <data name="lblRMAX_DATA.Text" xml:space="preserve">
+    <value>Макс. дані / Max Data</value>
+  </data>
+  <data name="label38.Text" xml:space="preserve">
+    <value>Ключ AES / AES Key</value>
+  </data>
+  <data name="lblRENCRYPTION_LEVEL.Text" xml:space="preserve">
+    <value>Шифрування AES / AES Encryption</value>
+  </data>
+  <data name="lblRRTSCTS.Text" xml:space="preserve">
+    <value>RTS CTS</value>
+  </data>
+  <data name="lblRMAX_WINDOW.Text" xml:space="preserve">
+    <value>Максимальне вікно (мс) / Max Window (ms)</value>
+  </data>
+  <data name="lblRMIN_FREQ.Text" xml:space="preserve">
+    <value>Мінімальна частота / Min Freq</value>
+  </data>
+  <data name="lblRMAX_FREQ.Text" xml:space="preserve">
+    <value>Макс. частота / Max Freq</value>
+  </data>
+  <data name="lblRNUM_CHANNELS.Text" xml:space="preserve">
+    <value>Кількість каналів / # of Channels</value>
+  </data>
+  <data name="lblRDUTY_CYCLE.Text" xml:space="preserve">
+    <value>Робочий цикл / Duty Cycle</value>
+  </data>
+  <data name="lblRLBT_RSSI.Text" xml:space="preserve">
+    <value>LBT Rssi</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Версія / Version</value>
+  </data>
+  <data name="groupBoxRemote.Text" xml:space="preserve">
+    <value>Дистанційний / Remote</value>
+  </data>
+  <data name="BUT_loadcustom.Text" xml:space="preserve">
+    <value>Завантажити мікропрограму (спеціальна) / Upload Firmware (custom)</value>
+  </data>
+  <data name="BUT_resettodefault.Text" xml:space="preserve">
+    <value>Скинути до значень за замовчуванням / Reset to Defaults</value>
+  </data>
+  <data name="BUT_SetPPMFailSafe.Text" xml:space="preserve">
+    <value>Встановити PPM Fail Safe / Set PPM Fail Safe</value>
+  </data>
+  <data name="BUT_SetPPMFailSafe.ToolTip" xml:space="preserve">
+    <value>Запис потоку PPM за замовчуванням для виведення PPM (з боку автомобіля) / Record default PPM stream for PPM output (vehicle side)</value>
+  </data>
+  <data name="BUT_savesettings.Text" xml:space="preserve">
+    <value>Зберегти налаштування / Save Settings</value>
+  </data>
+  <data name="BUT_getcurrent.Text" xml:space="preserve">
+    <value>Завантажити налаштування / Load Settings</value>
+  </data>
+  <data name="BUT_upload.Text" xml:space="preserve">
+    <value>Завантажити прошивку (стандарт) / Upload Firmware (standard)</value>
+  </data>
+  <data name="BUT_Syncoptions.Text" xml:space="preserve">
+    <value>Необхідно скопіювати на дистанційний доступ / Copy required to remote</value>
+  </data>
+  <data name="btnSaveToFile.Text" xml:space="preserve">
+    <value>Зберегти у файл... / Save to File...</value>
+  </data>
+  <data name="btnLoadFromFile.Text" xml:space="preserve">
+    <value>Завантажити з файлу... / Load from File...</value>
   </data>
 </root>

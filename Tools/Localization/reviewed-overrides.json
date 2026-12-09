@@ -1,0 +1,52 @@
+{
+  "zh-Hans": {
+    "This is used to calibrate the throttle range of the VTOL motors. Please read https://ardupilot.org/plane/docs/quadplane-esc-calibration.html before using. This parameter is automatically set back to 0 on every boot. This parameter only takes effect in QSTABILIZE mode. When set to 1 the output of all motors will come directly from the throttle stick when armed, and will be zero when disarmed. When set to 2 the output of all motors will be maximum when armed and zero when disarmed. Make sure you remove all properllers before using.": "用于校准垂直起降（VTOL）电机的油门范围。使用前请阅读 https://ardupilot.org/plane/docs/quadplane-esc-calibration.html 。每次启动时，此参数会自动恢复为 0；仅在 QSTABILIZE 模式下生效。设为 1 时，解锁后的所有电机输出直接跟随油门杆，锁定后输出为零。设为 2 时，解锁后的所有电机输出达到最大值，锁定后输出为零。使用前务必拆除所有螺旋桨。",
+    "motor thrust expo, matching MOT_THST_EXPO": "电机推力指数，与 MOT_THST_EXPO 一致",
+    "Share to API": "共享至 API",
+    "CAN Log Extract": "提取 CAN 日志",
+    "tracemp": "性能跟踪",
+    "Forward between links": "链路间转发",
+    "Setup other positions": "设置其他位置",
+    "Change icon Description": "修改图标说明",
+    "Anonymize Bin Log...": "匿名化 BIN 日志…",
+    "Mass": "批量控制",
+    "LED": "灯光控制",
+    "Draw Fence Dist": "绘制围栏距离",
+    "Arm(Force)": "强制解锁",
+    "GUIDED": "引导模式",
+    "AUTO": "自动模式",
+    "Fly To": "飞往目标",
+    "IMAGE_START_CAPTURE": "开始拍照",
+    "IMAGE_STOP_CAPTURE": "停止拍照",
+    "SET_CAMERA_ZOOM": "设置相机变焦",
+    "SET_CAMERA_FOCUS": "设置相机对焦",
+    "SET_CAMERA_SOURCE": "设置相机来源",
+    "VIDEO_START_CAPTURE": "开始录像",
+    "VIDEO_STOP_CAPTURE": "停止录像",
+    "VTOL_TAKEOFF": "垂直起飞",
+    "VTOL_LAND": "垂直降落",
+    "DO_VTOL_TRANSITION": "切换垂直起降模式",
+    "PAYLOAD_PLACE": "放置载荷",
+    "SCRIPT_TIME": "按时运行脚本",
+    "DO_SEND_SCRIPT_MESSAGE": "发送脚本消息",
+    "DO_AUX_FUNCTION": "执行辅助功能",
+    "ALTITUDE_WAIT": "等待达到指定高度",
+    "CONTINUE_AND_CHANGE_ALT": "继续飞行并改变高度",
+    "CONDITION_DELAY": "等待指定时长",
+    "CONDITION_DISTANCE": "等待达到指定距离",
+    "CONDITION_YAW": "调整偏航角",
+    "DO_GRIPPER": "控制夹爪",
+    "DO_LAND_START": "开始降落航线",
+    "DELAY": "延时",
+    "Set Home Here": "在此设置返航点",
+    "Point Camera Here": "相机指向此处",
+    "Point Camera Coords": "相机指向指定坐标",
+    "Trigger Camera NOW": "立即触发相机快门"
+  },
+  "ru-RU": {
+    "This is used to calibrate the throttle range of the VTOL motors. Please read https://ardupilot.org/plane/docs/quadplane-esc-calibration.html before using. This parameter is automatically set back to 0 on every boot. This parameter only takes effect in QSTABILIZE mode. When set to 1 the output of all motors will come directly from the throttle stick when armed, and will be zero when disarmed. When set to 2 the output of all motors will be maximum when armed and zero when disarmed. Make sure you remove all properllers before using.": "Калибровка диапазона газа двигателей VTOL. Перед использованием прочитайте https://ardupilot.org/plane/docs/quadplane-esc-calibration.html . При каждом включении параметр автоматически сбрасывается в 0. Он действует только в режиме QSTABILIZE. При значении 1 после включения моторов их выход напрямую следует за ручкой газа, а после выключения моторов равен нулю. При значении 2 после включения моторов выход всех двигателей максимален, а после выключения равен нулю. Перед использованием обязательно снимите все пропеллеры."
+  },
+  "uk": {
+    "This is used to calibrate the throttle range of the VTOL motors. Please read https://ardupilot.org/plane/docs/quadplane-esc-calibration.html before using. This parameter is automatically set back to 0 on every boot. This parameter only takes effect in QSTABILIZE mode. When set to 1 the output of all motors will come directly from the throttle stick when armed, and will be zero when disarmed. When set to 2 the output of all motors will be maximum when armed and zero when disarmed. Make sure you remove all properllers before using.": "Калібрування діапазону газу двигунів VTOL. Перед використанням прочитайте https://ardupilot.org/plane/docs/quadplane-esc-calibration.html . Після кожного ввімкнення живлення параметр автоматично скидається до 0. Він діє лише в режимі QSTABILIZE. За значення 1 після розблокування двигунів їхній вихід безпосередньо залежить від ручки газу, а після блокування дорівнює нулю. За значення 2 після розблокування вихід усіх двигунів максимальний, а після блокування дорівнює нулю. Перед використанням обов’язково зніміть усі пропелери."
+  }
+}

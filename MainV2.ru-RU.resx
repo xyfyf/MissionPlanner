@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="autoHideToolStripMenuItem.Text" xml:space="preserve">
+    <value>Автоскрытие / AutoHide</value>
+  </data>
+  <data name="fullScreenToolStripMenuItem.Text" xml:space="preserve">
+    <value>Полный экран / Full Screen</value>
+  </data>
+  <data name="readonlyToolStripMenuItem.Text" xml:space="preserve">
+    <value>Только чтение / Readonly</value>
+  </data>
+  <data name="connectionOptionsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Варианты подключения / Connection Options</value>
+  </data>
+  <data name="connectionListToolStripMenuItem.Text" xml:space="preserve">
+    <value>Список подключений / Connection List</value>
+  </data>
+  <data name="MenuFlightData.Text" xml:space="preserve">
+    <value>ДАННЫЕ / DATA</value>
+  </data>
+  <data name="MenuFlightData.ToolTipText" xml:space="preserve">
+    <value>Данные о полете / Flight Data</value>
+  </data>
+  <data name="MenuFlightPlanner.Text" xml:space="preserve">
+    <value>ПЛАН / PLAN</value>
+  </data>
+  <data name="MenuFlightPlanner.ToolTipText" xml:space="preserve">
+    <value>Планировщик полетов / Flight Planner</value>
+  </data>
+  <data name="MenuInitConfig.Text" xml:space="preserve">
+    <value>НАСТРОЙКА / SETUP</value>
+  </data>
+  <data name="MenuInitConfig.ToolTipText" xml:space="preserve">
+    <value>Конфигурация оборудования / Hardware Config</value>
+  </data>
+  <data name="MenuConfigTune.Text" xml:space="preserve">
+    <value>КОНФИГ / CONFIG</value>
+  </data>
+  <data name="MenuConfigTune.ToolTipText" xml:space="preserve">
+    <value>Конфигурация программного обеспечения / Software Config</value>
+  </data>
+  <data name="MenuSimulation.Text" xml:space="preserve">
+    <value>МОДЕЛИРОВАНИЕ / SIMULATION</value>
+  </data>
+  <data name="MenuSimulation.ToolTipText" xml:space="preserve">
+    <value>Моделирование / Simulation</value>
+  </data>
+  <data name="MenuHelp.Text" xml:space="preserve">
+    <value>ПОМОЩЬ / HELP</value>
+  </data>
+  <data name="MenuHelp.ToolTipText" xml:space="preserve">
+    <value>Помощь / Help</value>
+  </data>
+  <data name="MenuConnect.Text" xml:space="preserve">
+    <value>ПОДКЛЮЧИТЬ / CONNECT</value>
+  </data>
+  <data name="MainMenu.Text" xml:space="preserve">
+    <value>менюStrip1 / menuStrip1</value>
+  </data>
+  <data name="menu.Text" xml:space="preserve">
+    <value>Меню / Menu</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Планировщик миссий - Майкл Оборн / Mission Planner - By Michael Oborne</value>
+  </data>
+</root>

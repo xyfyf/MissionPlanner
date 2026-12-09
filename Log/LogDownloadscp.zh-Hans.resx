@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Log files:</value>
+  </data>
+  <data name="LabelStatus.Text" xml:space="preserve">
+    <value>注意：发布支持查询时，请发送 .bin 文件 / NOTE: When posting support querys, please send the .bin file</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>输出： / Output:</value>
+  </data>
+  <data name="labelBytes.Text" xml:space="preserve">
+    <value>标签3 / label3</value>
+  </data>
+  <data name="BUT_DLall.Text" xml:space="preserve">
+    <value>下载全部日志 / Download All Logs</value>
+  </data>
+  <data name="BUT_clearlogs.Text" xml:space="preserve">
+    <value>清除日志 / Clear Logs</value>
+  </data>
+  <data name="BUT_clearlogs.ToolTip" xml:space="preserve">
+    <value>删除连接的无人机上的所有日志。 / Delete all logs on your connected drone.</value>
+  </data>
+  <data name="BUT_firstperson.Text" xml:space="preserve">
+    <value>第一人称KML / First Person KML</value>
+  </data>
+  <data name="BUT_firstperson.ToolTip" xml:space="preserve">
+    <value>将日志文件转换为 KML 第一人称格式。 / Convert a log file to KML first-person format.</value>
+  </data>
+  <data name="BUT_DLthese.Text" xml:space="preserve">
+    <value>下载这些日志 / Download Selected Logs</value>
+  </data>
+  <data name="BUT_DLthese.ToolTip" xml:space="preserve">
+    <value>下载您在上面列表中检查过的日志。 / Download the logs you have checked in the above list.</value>
+  </data>
+  <data name="BUT_bintolog.Text" xml:space="preserve">
+    <value>.bin 至 .log / .bin to .log</value>
+  </data>
+  <data name="BUT_bintolog.ToolTip" xml:space="preserve">
+    <value>将二进制日志文件 (.bin) 转换为文本格式 (.log)。 / Convert a binary log file (.bin) to text format (.log).</value>
+  </data>
+  <data name="BUT_redokml.Text" xml:space="preserve">
+    <value>重新创建KML / Recreate KML</value>
+  </data>
+  <data name="BUT_redokml.ToolTip" xml:space="preserve">
+    <value>将日志文件转换为 KML 格式。 / Convert a log file to KML format.</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>日志 / Log Downloader</value>
+  </data>
+</root>

@@ -1,0 +1,279 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label25.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox5.Text" xml:space="preserve">
+    <value>Скорость газа (VSpd для ускорения) / Throttle Rate (VSpd to accel)</value>
+  </data>
+  <data name="CHK_lockrollpitch.Text" xml:space="preserve">
+    <value>Блокировка значений шага и крена / Lock Pitch and Roll Values</value>
+  </data>
+  <data name="label27.Text" xml:space="preserve">
+    <value>Ускорение / Speed Up</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Скорость безделья / Loiter Speed</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>Скорость Дн / Speed Dn</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>Радиус / Radius</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>Скорость / Speed </value>
+  </data>
+  <data name="groupBox4.Text" xml:space="preserve">
+    <value>WPNav (см) / WPNav (cm's)</value>
+  </data>
+  <data name="label22.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox7.Text" xml:space="preserve">
+    <value>Удержание высоты (Alt для скорости набора высоты) / Altitude Hold (Alt to climbrate)</value>
+  </data>
+  <data name="label23.Text" xml:space="preserve">
+    <value>ВХОД ТК / INPUT TC</value>
+  </data>
+  <data name="label31.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox19.Text" xml:space="preserve">
+    <value>Позиция XY (расстояние до скорости) / Position XY (Dist to Speed)</value>
+  </data>
+  <data name="label21.Text" xml:space="preserve">
+    <value>УСКОРЕНИЕ МАКС. / ACCEL MAX</value>
+  </data>
+  <data name="label35.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox20.Text" xml:space="preserve">
+    <value>Стабилизация рыскания (ошибка в скорости) / Stabilize Yaw (Error to Rate)</value>
+  </data>
+  <data name="label20.Text" xml:space="preserve">
+    <value>УСКОРЕНИЕ МАКС. / ACCEL MAX</value>
+  </data>
+  <data name="label42.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox21.Text" xml:space="preserve">
+    <value>Стабилизация высоты тона (ошибка в скорости) / Stabilize Pitch (Error to Rate)</value>
+  </data>
+  <data name="label19.Text" xml:space="preserve">
+    <value>УСКОРЕНИЕ МАКС. / ACCEL MAX</value>
+  </data>
+  <data name="label46.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox22.Text" xml:space="preserve">
+    <value>Стабилизировать бросок (ошибка оценки) / Stabilize Roll (Error to Rate)</value>
+  </data>
+  <data name="label33.Text" xml:space="preserve">
+    <value>ФЛТТ / FLTT</value>
+  </data>
+  <data name="label32.Text" xml:space="preserve">
+    <value>ФЛТД / FLTD</value>
+  </data>
+  <data name="label18.Text" xml:space="preserve">
+    <value>ФЛТЕ / FLTE</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>Д / D</value>
+  </data>
+  <data name="label47.Text" xml:space="preserve">
+    <value>IMAX</value>
+  </data>
+  <data name="label77.Text" xml:space="preserve">
+    <value>я / I</value>
+  </data>
+  <data name="label82.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox23.Text" xml:space="preserve">
+    <value>Оценить отклонение от курса / Rate Yaw</value>
+  </data>
+  <data name="label30.Text" xml:space="preserve">
+    <value>ФЛТТ / FLTT</value>
+  </data>
+  <data name="label29.Text" xml:space="preserve">
+    <value>ФЛТД / FLTD</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>ФЛТЕ / FLTE</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>Д / D</value>
+  </data>
+  <data name="label84.Text" xml:space="preserve">
+    <value>IMAX</value>
+  </data>
+  <data name="label86.Text" xml:space="preserve">
+    <value>я / I</value>
+  </data>
+  <data name="label87.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox24.Text" xml:space="preserve">
+    <value>Оценить шаг / Rate Pitch</value>
+  </data>
+  <data name="label28.Text" xml:space="preserve">
+    <value>ФЛТТ / FLTT</value>
+  </data>
+  <data name="P_FLTD.Text" xml:space="preserve">
+    <value>ФЛТД / FLTD</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>ФЛТЕ / FLTE</value>
+  </data>
+  <data name="label17.Text" xml:space="preserve">
+    <value>Д / D</value>
+  </data>
+  <data name="label88.Text" xml:space="preserve">
+    <value>IMAX</value>
+  </data>
+  <data name="label90.Text" xml:space="preserve">
+    <value>я / I</value>
+  </data>
+  <data name="label91.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox25.Text" xml:space="preserve">
+    <value>Рейтинг ставок / Rate Roll</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Д / D</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>IMAX</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>я / I</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Скорость XY (от скорости до ускорения) / Velocity XY (Vel to Accel)</value>
+  </data>
+  <data name="BUT_rerequestparams.Text" xml:space="preserve">
+    <value>Обновить параметры / Refresh Params</value>
+  </data>
+  <data name="BUT_writePIDS.Text" xml:space="preserve">
+    <value>Написать параметры / Write Params</value>
+  </data>
+  <data name="myLabel3.Text" xml:space="preserve">
+    <value>Мин / Min</value>
+  </data>
+  <data name="myLabel2.Text" xml:space="preserve">
+    <value>Настроить / Tune</value>
+  </data>
+  <data name="myLabel1.Text" xml:space="preserve">
+    <value>Опция RC7 / RC7 Opt</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Д / D</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>IMAX</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>я / I</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox2.Text" xml:space="preserve">
+    <value>Ускорение дроссельной заслонки (ускорение двигателя) / Throttle Accel (Accel to motor)</value>
+  </data>
+  <data name="BUT_refreshpart.Text" xml:space="preserve">
+    <value>Обновить экран / Refresh Screen</value>
+  </data>
+  <data name="myLabel4.Text" xml:space="preserve">
+    <value>Опция RC8 / RC8 Opt</value>
+  </data>
+  <data name="myLabel5.Text" xml:space="preserve">
+    <value>Опция RC9 / RC9 Opt</value>
+  </data>
+  <data name="myLabel6.Text" xml:space="preserve">
+    <value>RC10 Опция / RC10 Opt</value>
+  </data>
+  <data name="label26.Text" xml:space="preserve">
+    <value>Ускорение / Accel</value>
+  </data>
+  <data name="label24.Text" xml:space="preserve">
+    <value>Гироскоп / Gyro</value>
+  </data>
+  <data name="groupBox3.Text" xml:space="preserve">
+    <value>Базовые фильтры / Basic Filters</value>
+  </data>
+  <data name="label51.Text" xml:space="preserve">
+    <value>Гармоники / Harmonics</value>
+  </data>
+  <data name="label50.Text" xml:space="preserve">
+    <value>Опции / Options</value>
+  </data>
+  <data name="label49.Text" xml:space="preserve">
+    <value>Пропускная способность / Bandwidth</value>
+  </data>
+  <data name="label48.Text" xml:space="preserve">
+    <value>Затухание / Attenuation</value>
+  </data>
+  <data name="label41.Text" xml:space="preserve">
+    <value>Частота / Frequency</value>
+  </data>
+  <data name="label43.Text" xml:space="preserve">
+    <value>Ссылка / Reference</value>
+  </data>
+  <data name="label44.Text" xml:space="preserve">
+    <value>Режим / Mode</value>
+  </data>
+  <data name="label45.Text" xml:space="preserve">
+    <value>Включено / Enabled</value>
+  </data>
+  <data name="groupBox9.Text" xml:space="preserve">
+    <value>Режекторный фильтр гармоник / Harmonic Notch Filter</value>
+  </data>
+  <data name="label40.Text" xml:space="preserve">
+    <value>Затухание / Attenuation</value>
+  </data>
+  <data name="label39.Text" xml:space="preserve">
+    <value>Ширина полосы / BandWidth</value>
+  </data>
+  <data name="label38.Text" xml:space="preserve">
+    <value>Частота / Frequency</value>
+  </data>
+  <data name="label37.Text" xml:space="preserve">
+    <value>Включено / Enabled</value>
+  </data>
+  <data name="groupBox8.Text" xml:space="preserve">
+    <value>Статический режекторный фильтр / Static Notch Filter</value>
+  </data>
+  <data name="label36.Text" xml:space="preserve">
+    <value>Опции / Options</value>
+  </data>
+  <data name="label34.Text" xml:space="preserve">
+    <value>Маска / Mask</value>
+  </data>
+  <data name="groupBox6.Text" xml:space="preserve">
+    <value>Фильтровать журналы / Filter Logs</value>
+  </data>
+  <data name="label52.Text" xml:space="preserve">
+    <value>RC6 Опция / RC6 Opt</value>
+  </data>
+  <data name="lblUnitWarning.Text" xml:space="preserve">
+    <value>Предупреждение о критических изменениях / Breaking change warning</value>
+  </data>
+</root>

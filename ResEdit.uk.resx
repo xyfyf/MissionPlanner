@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="colFile.HeaderText" xml:space="preserve">
+    <value>Файл / File</value>
+  </data>
+  <data name="colInternal.HeaderText" xml:space="preserve">
+    <value>внутрішній / Internal</value>
+  </data>
+  <data name="colEnglish.HeaderText" xml:space="preserve">
+    <value>англійська / English</value>
+  </data>
+  <data name="colOtherLang.HeaderText" xml:space="preserve">
+    <value>Інша мова / Other Lang</value>
+  </data>
+  <data name="button2.Text" xml:space="preserve">
+    <value>зберегти / Save</value>
+  </data>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Як використовувати:
+Перший раз, якщо це перше завантаження, просто виберіть свою мову внизу та відредагуйте. натисніть зберегти.
+
+Більше використання. Виберіть свою мову, і вона автоматично завантажиться, існуюча для цієї мови
+
+якщо ви досягнете половини шляху, натисніть кнопку завантажити транс
+
+ПРИМІТКА, автозавантаження працює лише після того, як Майкл додав його до планувальника. інакше вам доведеться використовувати load trans
+
+How to use:
+First time, if this is the first load, just pick your language down the bottom and edit. click save.
+
+More uses, Pick your language, and it will autoload, existing for that language
+
+if you get halfway though, click the load trans button
+
+NOTE, the autoload only works after Michael has added it to the planner. otherwise you will need to use load trans
+</value>
+  </data>
+  <data name="button3.Text" xml:space="preserve">
+    <value>Навантаження транс / Load trans</value>
+  </data>
+  <data name="BUT_clipboard.Text" xml:space="preserve">
+    <value>Копіювати буфер обміну / Copy Clipboard</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Редактор мови / Language Editor</value>
+  </data>
+</root>

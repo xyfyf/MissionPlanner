@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label6.Text" xml:space="preserve">
+    <value>ЭСП8266 / ESP8266</value>
+  </data>
+  <data name="BUT_espsettings.Text" xml:space="preserve">
+    <value>Сохранить настройки / Save Settings</value>
+  </data>
+  <data name="txt_ssid.Text" xml:space="preserve">
+    <value>Ардупилот / Ardupilot</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>SSID</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Бод / Baud</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Пароль / Password</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Канал / Channel</value>
+  </data>
+  <data name="but_resetdefault.Text" xml:space="preserve">
+    <value>Сброс к настройкам по умолчанию / Reset to Defaults</value>
+  </data>
+  <data name="chk_mode.Text" xml:space="preserve">
+    <value>Клиентский режим / Client Mode</value>
+  </data>
+  <data name="groupBoxsta.Text" xml:space="preserve">
+    <value>Режим СТА / STA Mode</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>ИП / IP</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Подсеть / Subnet</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>шлюз / Gateway</value>
+  </data>
+</root>

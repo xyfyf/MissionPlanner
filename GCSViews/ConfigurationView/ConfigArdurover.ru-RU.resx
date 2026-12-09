@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label22.Text" xml:space="preserve">
+    <value>Тип двигателя / Motor Type</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>Макс. дроссельная заслонка (%) / Throttle Max (%)</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>Мин. дроссельной заслонки (%) / Throttle Min (%)</value>
+  </data>
+  <data name="groupBox3.Text" xml:space="preserve">
+    <value>Дроссель и двигатели / Throttle and Motors</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>Крейсерская скорость / Cruise Speed</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Круизный дроссель / Cruise Throttle</value>
+  </data>
+  <data name="label23.Text" xml:space="preserve">
+    <value>Тормоз / Brake</value>
+  </data>
+  <data name="label20.Text" xml:space="preserve">
+    <value>Макс. ускорение (м/с/с) / Accel Max (m/s/s)</value>
+  </data>
+  <data name="label73.Text" xml:space="preserve">
+    <value>IMAX</value>
+  </data>
+  <data name="label74.Text" xml:space="preserve">
+    <value>Д / D</value>
+  </data>
+  <data name="label75.Text" xml:space="preserve">
+    <value>я / I</value>
+  </data>
+  <data name="label76.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox14.Text" xml:space="preserve">
+    <value>Скорость/Дроссель / Speed/Throttle</value>
+  </data>
+  <data name="BUT_writePIDS.Text" xml:space="preserve">
+    <value>Написать параметры / Write Params</value>
+  </data>
+  <data name="BUT_rerequestparams.Text" xml:space="preserve">
+    <value>Обновить параметры / Refresh Params</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Скорость WP / WP Speed</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>Lat Acc Cntl Damp</value>
+  </data>
+  <data name="label18.Text" xml:space="preserve">
+    <value>Период лат. Acc Cntl / Lat Acc Cntl Period</value>
+  </data>
+  <data name="label19.Text" xml:space="preserve">
+    <value>Перерегулирование WP / WP Overshoot</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Радиус WP / WP Radius</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>Поверните G Макс / Turn G Max</value>
+  </data>
+  <data name="groupBox4.Text" xml:space="preserve">
+    <value>Навигация / Navigation</value>
+  </data>
+  <data name="label24.Text" xml:space="preserve">
+    <value>ФФ / FF</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>IMAX</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>Д / D</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>я / I</value>
+  </data>
+  <data name="label17.Text" xml:space="preserve">
+    <value>П / P</value>
+  </data>
+  <data name="groupBox5.Text" xml:space="preserve">
+    <value>Скорость рулевого управления / Steering Rate</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Сонар / Sonar Debounce</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Время поворота / Turn Time</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Угол поворота / Turn Angle</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Расстояние до триггера (см) / Trigger Dist (cm)</value>
+  </data>
+  <data name="groupBox1.Text" xml:space="preserve">
+    <value>Избегание / Avoidance</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>Радиус поворота / Turn Radius</value>
+  </data>
+  <data name="groupBox2.Text" xml:space="preserve">
+    <value>Режим рулевого управления / Steering Mode</value>
+  </data>
+  <data name="BUT_refreshpart.Text" xml:space="preserve">
+    <value>Обновить экран / Refresh Screen</value>
+  </data>
+  <data name="label21.Text" xml:space="preserve">
+    <value>Опция RC7 / RC7 Opt</value>
+  </data>
+  <data name="label25.Text" xml:space="preserve">
+    <value>Опция RC8 / RC8 Opt</value>
+  </data>
+  <data name="label26.Text" xml:space="preserve">
+    <value>Опция RC9 / RC9 Opt</value>
+  </data>
+  <data name="label27.Text" xml:space="preserve">
+    <value>RC10 Опция / RC10 Opt</value>
+  </data>
+</root>

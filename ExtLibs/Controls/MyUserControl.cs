@@ -20,6 +20,12 @@ namespace System.Windows.Forms
 
         public event FormClosedEventHandler FormClosed;
 
+        protected override void OnLoad(EventArgs e)
+        {
+            base.OnLoad(e);
+            MissionPlanner.Controls.BilingualLayout.Apply(this);
+        }
+
         public void Close(object sender, FormClosingEventArgs e)
         {
             if (FormClosing != null)

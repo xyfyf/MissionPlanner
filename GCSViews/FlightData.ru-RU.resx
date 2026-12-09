@@ -1,110 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
-    Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
-    associated with the data types.
-    
-    Example:
-    
-    ... ado.net/XML headers & schema ...
-    <resheader name="resmimetype">text/microsoft-resx</resheader>
-    <resheader name="version">2.0</resheader>
-    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
-    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
-    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
-    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
-    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
-        <value>[base64 mime encoded serialized .NET Framework object]</value>
-    </data>
-    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
-        <comment>This is a comment</comment>
-    </data>
-                
-    There are any number of "resheader" rows that contain simple 
-    name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
-    mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
-    extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
-    read any of the formats listed below.
-    
-    mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
-            : and then encoded with base64 encoding.
-    
-    mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
-            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
-            : and then encoded with base64 encoding.
-
-    mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
-            : using a System.ComponentModel.TypeConverter
-            : and then encoded with base64 encoding.
-    -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -112,159 +7,477 @@
     <value>2.0</value>
   </resheader>
   <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="goHereToolStripMenuItem.Text" xml:space="preserve">
-    <value>Лететь сюда</value>
-  </data>
   <data name="recordHudToAVIToolStripMenuItem.Text" xml:space="preserve">
-    <value>Записывать HUD</value>
+    <value>Запись Hud в AVI / Record Hud to AVI</value>
   </data>
   <data name="stopRecordToolStripMenuItem.Text" xml:space="preserve">
-    <value>Остановить запись</value>
+    <value>Остановить запись / Stop Record</value>
   </data>
-  <data name="BUT_joystick.Text" xml:space="preserve">
-    <value>Джойстик</value>
+  <data name="setMJPEGSourceToolStripMenuItem.Text" xml:space="preserve">
+    <value>Установить источник MJPEG / Set MJPEG source</value>
   </data>
-  <data name="BUT_joystick.ToolTip" xml:space="preserve">
-    <value>Выбор и настройка джойстика</value>
+  <data name="startCameraToolStripMenuItem.Text" xml:space="preserve">
+    <value>Запустить камеру / Start Camera</value>
   </data>
-  <data name="BUT_quickmanual.Text" xml:space="preserve">
-    <value>РУЧНОЙ</value>
+  <data name="setGStreamerSourceToolStripMenuItem.Text" xml:space="preserve">
+    <value>Установить источник GStreamer / Set GStreamer Source</value>
   </data>
-  <data name="BUT_quickmanual.ToolTip" xml:space="preserve">
-    <value>Сменить режим в РУЧНОЙ/СТАБИЛИЗАЦИЯ</value>
+  <data name="hereLinkVideoToolStripMenuItem.Text" xml:space="preserve">
+    <value>Здесь ссылка на видео / HereLink Video</value>
   </data>
-  <data name="BUT_quickrtl.Text" xml:space="preserve">
-    <value>БАЗА</value>
+  <data name="gStreamerStopToolStripMenuItem.Text" xml:space="preserve">
+    <value>GStreamer Остановить / GStreamer Stop</value>
   </data>
-  <data name="BUT_quickrtl.ToolTip" xml:space="preserve">
-    <value>Сменить режим в БАЗА</value>
+  <data name="videoToolStripMenuItem.Text" xml:space="preserve">
+    <value>Видео / Video</value>
   </data>
-  <data name="BUT_quickauto.Text" xml:space="preserve">
-    <value>АВТО</value>
+  <data name="setAspectRatioToolStripMenuItem.Text" xml:space="preserve">
+    <value>Установить соотношение сторон / Set Aspect Ratio</value>
   </data>
-  <data name="BUT_quickauto.ToolTip" xml:space="preserve">
-    <value>Сменить режим на АВТО</value>
+  <data name="userItemsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Пользовательские элементы / User Items</value>
   </data>
-  <data name="BUT_setwp.Text" xml:space="preserve">
-    <value>Уст. WP</value>
+  <data name="russianHudToolStripMenuItem.Text" xml:space="preserve">
+    <value>Русский Хад / Russian Hud</value>
   </data>
-  <data name="BUT_setwp.ToolTip" xml:space="preserve">
-    <value>Сменить текущую ТОЧКУ (WP)</value>
+  <data name="swapWithMapToolStripMenuItem.Text" xml:space="preserve">
+    <value>Обмен с картой / Swap With Map</value>
   </data>
-  <data name="BUT_setmode.Text" xml:space="preserve">
-    <value>Уст. Режим</value>
+  <data name="groundColorToolStripMenuItem.Text" xml:space="preserve">
+    <value>Основной цвет / Ground Color</value>
   </data>
-  <data name="BUT_setmode.ToolTip" xml:space="preserve">
-    <value>Установить другой полетный режим</value>
+  <data name="setBatteryCellCountToolStripMenuItem.Text" xml:space="preserve">
+    <value>Напряжение аккумуляторной батареи / Battery Cell Voltage</value>
+  </data>
+  <data name="showIconsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Показать значки / Show icons</value>
+  </data>
+  <data name="customizeToolStripMenuItem.Text" xml:space="preserve">
+    <value>Настроить / Customize</value>
+  </data>
+  <data name="multiLineToolStripMenuItem.Text" xml:space="preserve">
+    <value>МультиЛайн / MultiLine</value>
+  </data>
+  <data name="setViewCountToolStripMenuItem.Text" xml:space="preserve">
+    <value>Установить количество просмотров / Set View Count</value>
+  </data>
+  <data name="undockToolStripMenuItem.Text" xml:space="preserve">
+    <value>Отстыковать / Undock</value>
+  </data>
+  <data name="quickView1.ToolTip" xml:space="preserve">
+    <value>Дважды щелкните меня, чтобы изменить / Double Click me to change</value>
+  </data>
+  <data name="tabQuick.Text" xml:space="preserve">
+    <value>Быстрый / Quick</value>
+  </data>
+  <data name="BUT_SendMSG.Text" xml:space="preserve">
+    <value>Сообщение / Message</value>
+  </data>
+  <data name="BUT_SendMSG.ToolTip" xml:space="preserve">
+    <value>Отправьте сообщение для сохранения в журнале автомобиля / Send message to be saved in vehicle log</value>
+  </data>
+  <data name="BUT_abortland.Text" xml:space="preserve">
+    <value>Прервать посадку / Abort Landing</value>
+  </data>
+  <data name="BUT_abortland.ToolTip" xml:space="preserve">
+    <value>Только самолет / Plane only</value>
   </data>
   <data name="BUT_clear_track.Text" xml:space="preserve">
-    <value>Стереть трек</value>
+    <value>Очистить трек / Clear Track</value>
   </data>
   <data name="BUT_clear_track.ToolTip" xml:space="preserve">
-    <value>Стирает проложенный путь с карты</value>
-  </data>
-  <data name="BUT_Homealt.Text" xml:space="preserve">
-    <value>Уст. высоту</value>
-  </data>
-  <data name="BUT_Homealt.ToolTip" xml:space="preserve">
-    <value>Установить текущую высоту как 0.</value>
-  </data>
-  <data name="BUT_RAWSensor.Text" xml:space="preserve">
-    <value>Просмотр сенсоров</value>
-  </data>
-  <data name="BUT_RAWSensor.ToolTip" xml:space="preserve">
-    <value>Смотреть сырые данные с сенсоров</value>
-  </data>
-  <data name="BUTrestartmission.Text" xml:space="preserve">
-    <value>Перезап. Миссии</value>
-  </data>
-  <data name="BUTrestartmission.ToolTip" xml:space="preserve">
-    <value>Перезапускает миссию с самого начала</value>
+    <value>Очистите записанный путь на карте. / Clear the recorded path on the map</value>
   </data>
   <data name="BUTactiondo.Text" xml:space="preserve">
-    <value>Выполнить</value>
+    <value>Совершить действие / Do Action</value>
   </data>
   <data name="BUTactiondo.ToolTip" xml:space="preserve">
-    <value>Выполняет действие из списка</value>
+    <value>Преформируйте действие слева / Preform the action ot the left</value>
+  </data>
+  <data name="BUT_resumemis.Text" xml:space="preserve">
+    <value>Возобновить миссию / Resume Mission</value>
+  </data>
+  <data name="CMB_setwp.Items" xml:space="preserve">
+    <value>0 (Дом) / 0 (Home)</value>
+  </data>
+  <data name="BUT_ARM.Text" xml:space="preserve">
+    <value>Постановка/снятие с охраны / Arm/ Disarm</value>
+  </data>
+  <data name="BUT_ARM.ToolTip" xml:space="preserve">
+    <value>Вооружить Мав / Arm the Mav</value>
+  </data>
+  <data name="BUT_mountmode.Text" xml:space="preserve">
+    <value>Установить крепление / Set Mount</value>
+  </data>
+  <data name="BUT_mountmode.ToolTip" xml:space="preserve">
+    <value>Изменения в режиме слева / Changes to the Mode on the left</value>
+  </data>
+  <data name="BUT_joystick.Text" xml:space="preserve">
+    <value>Джойстик / Joystick</value>
+  </data>
+  <data name="BUT_joystick.ToolTip" xml:space="preserve">
+    <value>Настройте и включите джойстик / Setup and enable your joystick</value>
+  </data>
+  <data name="BUT_RAWSensor.Text" xml:space="preserve">
+    <value>Необработанный вид датчика / Raw Sensor View</value>
+  </data>
+  <data name="BUT_RAWSensor.ToolTip" xml:space="preserve">
+    <value>Просмотр необработанных значений гироскопа и ускорения, а также входов/выходов Raw Radio. / View raw Gyro and Accel values, and Raw Radio ins/outs</value>
+  </data>
+  <data name="BUT_Homealt.Text" xml:space="preserve">
+    <value>Установить домашний Alt / Set Home Alt</value>
+  </data>
+  <data name="BUT_Homealt.ToolTip" xml:space="preserve">
+    <value>Установите текущий альтернативный вариант отображения как 0, т.е. домашний альтернативный вариант отображается как 0. / Set the current display alt as 0, ie home alt is shown as 0</value>
+  </data>
+  <data name="BUTrestartmission.Text" xml:space="preserve">
+    <value>Перезапустить миссию / Restart Mission</value>
+  </data>
+  <data name="BUTrestartmission.ToolTip" xml:space="preserve">
+    <value>Перезапускает миссию с начала / Restarts the mission from the beginning</value>
+  </data>
+  <data name="BUT_quickrtl.Text" xml:space="preserve">
+    <value>РТЛ / RTL</value>
+  </data>
+  <data name="BUT_quickrtl.ToolTip" xml:space="preserve">
+    <value>Изменить режим на RTL / Change Mode to RTL</value>
+  </data>
+  <data name="BUT_quickmanual.Text" xml:space="preserve">
+    <value>слоняться без дела / Loiter</value>
+  </data>
+  <data name="BUT_quickmanual.ToolTip" xml:space="preserve">
+    <value>Изменить режим на ручной/стабилизировать / Change Mode to Manual/Stabalize</value>
+  </data>
+  <data name="BUT_setwp.Text" xml:space="preserve">
+    <value>Установить WP / Set WP</value>
+  </data>
+  <data name="BUT_setwp.ToolTip" xml:space="preserve">
+    <value>Изменяет текущую целевую точку маршрута / Changes the current target waypoint</value>
+  </data>
+  <data name="BUT_quickauto.Text" xml:space="preserve">
+    <value>Авто / Auto</value>
+  </data>
+  <data name="BUT_quickauto.ToolTip" xml:space="preserve">
+    <value>Изменить режим на Авто / Change mode to Auto</value>
+  </data>
+  <data name="BUT_setmode.Text" xml:space="preserve">
+    <value>Установить режим / Set Mode</value>
+  </data>
+  <data name="BUT_setmode.ToolTip" xml:space="preserve">
+    <value>Изменения в режиме слева / Changes to the Mode on the left</value>
   </data>
   <data name="tabActions.Text" xml:space="preserve">
-    <value>Действия</value>
+    <value>Действия / Actions</value>
+  </data>
+  <data name="tabPagemessages.Text" xml:space="preserve">
+    <value>Сообщения / Messages</value>
+  </data>
+  <data name="myButton1.Text" xml:space="preserve">
+    <value>слоняться без дела / Loiter</value>
+  </data>
+  <data name="myButton1.ToolTip" xml:space="preserve">
+    <value>Изменить режим на ручной/стабилизировать / Change Mode to Manual/Stabalize</value>
+  </data>
+  <data name="myButton2.Text" xml:space="preserve">
+    <value>РТЛ / RTL</value>
+  </data>
+  <data name="myButton2.ToolTip" xml:space="preserve">
+    <value>Изменить режим на RTL / Change Mode to RTL</value>
+  </data>
+  <data name="myButton3.Text" xml:space="preserve">
+    <value>Авто / Auto</value>
+  </data>
+  <data name="myButton3.ToolTip" xml:space="preserve">
+    <value>Изменить режим на Авто / Change mode to Auto</value>
+  </data>
+  <data name="tabActionsSimple.Text" xml:space="preserve">
+    <value>Действия / Actions</value>
+  </data>
+  <data name="tabPagePreFlight.Text" xml:space="preserve">
+    <value>Предполетная подготовка / PreFlight</value>
   </data>
   <data name="Gspeed.ToolTip" xml:space="preserve">
-    <value>Двойное нажатие меняет максимальное значение</value>
+    <value>Дважды щелкните меня, чтобы изменить Макса / Double click me to change Max</value>
   </data>
   <data name="tabGauges.Text" xml:space="preserve">
-    <value>Индикаторы</value>
+    <value>Датчики / Gauges</value>
+  </data>
+  <data name="NACp_lbl.Text" xml:space="preserve">
+    <value>НАКп / NACp</value>
+  </data>
+  <data name="NIC_lbl.Text" xml:space="preserve">
+    <value>сетевая карта / NIC</value>
+  </data>
+  <data name="fault_clb.Items" xml:space="preserve">
+    <value>Техническое обслуживание. Треб. / Maint. Req.</value>
+  </data>
+  <data name="fault_clb.Items1" xml:space="preserve">
+    <value>GPS недоступен. / GPS Unavail.</value>
+  </data>
+  <data name="fault_clb.Items2" xml:space="preserve">
+    <value>GPS без фиксации / GPS No Fix</value>
+  </data>
+  <data name="fault_clb.Items3" xml:space="preserve">
+    <value>ТХ Сис. Неудача. / TX Sys. Fail.</value>
+  </data>
+  <data name="fault_clb.Items4" xml:space="preserve">
+    <value>На земле / On Ground</value>
+  </data>
+  <data name="XPDRConnect_btn.Text" xml:space="preserve">
+    <value>Подключиться к транспондеру / Connect to Transponder</value>
+  </data>
+  <data name="Squawk_label.Text" xml:space="preserve">
+    <value>Крик / Squawk</value>
+  </data>
+  <data name="FlightID_label.Text" xml:space="preserve">
+    <value>ID рейса / FlightID</value>
+  </data>
+  <data name="IDENT_btn.Text" xml:space="preserve">
+    <value>ИДЕНТ. / IDENT</value>
+  </data>
+  <data name="ALT_btn.Text" xml:space="preserve">
+    <value>АЛЬТ / ALT</value>
+  </data>
+  <data name="STBY_btn.Text" xml:space="preserve">
+    <value>ОЖИДАНО / STBY</value>
+  </data>
+  <data name="ON_btn.Text" xml:space="preserve">
+    <value>ВКЛ. / ON</value>
+  </data>
+  <data name="Mode_clb.Items" xml:space="preserve">
+    <value>Режим А / Mode A</value>
+  </data>
+  <data name="Mode_clb.Items1" xml:space="preserve">
+    <value>Режим С / Mode C</value>
+  </data>
+  <data name="Mode_clb.Items2" xml:space="preserve">
+    <value>Режим S / Mode S</value>
+  </data>
+  <data name="Mode_clb.Items3" xml:space="preserve">
+    <value>ВЫХОД 1090ES ADS-B / 1090ES ADS-B OUT</value>
+  </data>
+  <data name="tabTransponder.Text" xml:space="preserve">
+    <value>Транспондер / Transponder</value>
   </data>
   <data name="tabStatus.Text" xml:space="preserve">
-    <value>Статус</value>
+    <value>Статус / Status</value>
   </data>
-  <data name="lbl_logpercent.Text" xml:space="preserve">
-    <value>0.00 %</value>
+  <data name="tabServo.Text" xml:space="preserve">
+    <value>Серво/реле / Servo/Relay</value>
   </data>
-  <data name="NUM_playbackspeed.ToolTip" xml:space="preserve">
-    <value>Скорость воспроизведения</value>
+  <data name="tabAuxFunction.Text" xml:space="preserve">
+    <value>Дополнительная функция / Aux Function</value>
   </data>
-  <data name="BUT_log2kml.Text" xml:space="preserve">
-    <value>Лог &gt; KML</value>
+  <data name="checkBoxRedirectOutput.Text" xml:space="preserve">
+    <value>Перенаправление вывода программы / Redirect Program Output</value>
   </data>
-  <data name="BUT_playlog.Text" xml:space="preserve">
-    <value>Старт/Стоп</value>
+  <data name="BUT_edit_selected.Text" xml:space="preserve">
+    <value>Редактировать выбранный сценарий / Edit Selected Script</value>
+  </data>
+  <data name="labelSelectedScript.Text" xml:space="preserve">
+    <value>Выбранный сценарий: Нет / Selected Script: None</value>
+  </data>
+  <data name="BUT_run_script.Text" xml:space="preserve">
+    <value>Запустить сценарий / Run Script</value>
+  </data>
+  <data name="BUT_abort_script.Text" xml:space="preserve">
+    <value>Прервать выполнение сценария / Abort Running Script</value>
+  </data>
+  <data name="labelScriptStatus.Text" xml:space="preserve">
+    <value>Статус сценария: сценарий не выполняется / Script Status: No Script Running</value>
+  </data>
+  <data name="BUT_select_script.Text" xml:space="preserve">
+    <value>Выберите сценарий / Select Script</value>
+  </data>
+  <data name="tabScripts.Text" xml:space="preserve">
+    <value>Скрипты / Scripts</value>
+  </data>
+  <data name="BUT_GimbalVideo.Text" xml:space="preserve">
+    <value>Видео контроль / Video Control</value>
+  </data>
+  <data name="groupBoxRoll.Text" xml:space="preserve">
+    <value>Ролл / Roll</value>
+  </data>
+  <data name="groupBoxYaw.Text" xml:space="preserve">
+    <value>Пан / Pan</value>
+  </data>
+  <data name="BUT_resetGimbalPos.Text" xml:space="preserve">
+    <value>Сбросить позицию / Reset Position</value>
+  </data>
+  <data name="groupBoxPitch.Text" xml:space="preserve">
+    <value>Наклон / Tilt</value>
+  </data>
+  <data name="tabPayload.Text" xml:space="preserve">
+    <value>Управление полезной нагрузкой / Payload Control</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Скорость / Speed</value>
+  </data>
+  <data name="BUT_speed10.Text" xml:space="preserve">
+    <value>10x</value>
+  </data>
+  <data name="BUT_speed5.Text" xml:space="preserve">
+    <value>5x</value>
+  </data>
+  <data name="BUT_speed2.Text" xml:space="preserve">
+    <value>2x</value>
+  </data>
+  <data name="BUT_speed1.Text" xml:space="preserve">
+    <value>1x</value>
   </data>
   <data name="BUT_loadtelem.Text" xml:space="preserve">
-    <value>Загрузить</value>
+    <value>Загрузить журнал / Load Log</value>
+  </data>
+  <data name="lbl_playbackspeed.Text" xml:space="preserve">
+    <value>х 1,0 / x 1.0</value>
+  </data>
+  <data name="BUT_log2kml.Text" xml:space="preserve">
+    <value>Тлог &gt; Kml или график / Tlog &gt; Kml or Graph</value>
+  </data>
+  <data name="BUT_playlog.Text" xml:space="preserve">
+    <value>Воспроизведение/Пауза / Play/Pause</value>
   </data>
   <data name="tabTLogs.Text" xml:space="preserve">
-    <value>Логи телеметрии</value>
+    <value>Журналы телеметрии / Telemetry Logs</value>
   </data>
-  <data name="TXT_lat.Text" xml:space="preserve">
-    <value>0</value>
+  <data name="BUT_DFMavlink.Text" xml:space="preserve">
+    <value>Загрузите журнал DataFlash через Mavlink / Download DataFlash Log Via Mavlink</value>
   </data>
-  <data name="Zoomlevel.ToolTip" xml:space="preserve">
-    <value>Изменить уровень увеличения</value>
+  <data name="BUT_georefimage.Text" xml:space="preserve">
+    <value>Географические справочные изображения / Geo Reference Images</value>
+  </data>
+  <data name="BUT_logbrowse.Text" xml:space="preserve">
+    <value>Просмотр журнала / Review a Log</value>
+  </data>
+  <data name="BUT_matlab.Text" xml:space="preserve">
+    <value>Создать файл Matlab / Create Matlab File</value>
+  </data>
+  <data name="but_bintolog.Text" xml:space="preserve">
+    <value>Преобразование .Bin в .Log / Convert .Bin to .Log</value>
+  </data>
+  <data name="but_dflogtokml.Text" xml:space="preserve">
+    <value>Создать KML + gpx / Create KML + gpx</value>
+  </data>
+  <data name="BUT_loganalysis.Text" xml:space="preserve">
+    <value>Автоматический анализ / Auto Analysis</value>
+  </data>
+  <data name="tablogbrowse.Text" xml:space="preserve">
+    <value>Журналы DataFlash / DataFlash Logs</value>
+  </data>
+  <data name="goHereToolStripMenuItem.Text" xml:space="preserve">
+    <value>Лети сюда / Fly To Here</value>
+  </data>
+  <data name="flyToHereAltToolStripMenuItem.Text" xml:space="preserve">
+    <value>Лети сюда Alt / Fly To Here Alt</value>
+  </data>
+  <data name="flyToCoordsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Лететь к координатам / Fly To Coords</value>
+  </data>
+  <data name="deleteToolStripMenuItem.Text" xml:space="preserve">
+    <value>Удалить / Delete</value>
+  </data>
+  <data name="saveFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>Сохранить файл / Save File</value>
+  </data>
+  <data name="loadFileToolStripMenuItem.Text" xml:space="preserve">
+    <value>Загрузить файл / Load File</value>
+  </data>
+  <data name="poiatcoordsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Координаты / Coords</value>
+  </data>
+  <data name="addPoiToolStripMenuItem.Text" xml:space="preserve">
+    <value>Добавить пои / Add Poi</value>
+  </data>
+  <data name="pointCameraHereToolStripMenuItem.Text" xml:space="preserve">
+    <value>Наведите камеру сюда / Point Camera Here</value>
+  </data>
+  <data name="PointCameraCoordsToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Координаты точечной камеры / Point Camera Coords</value>
+  </data>
+  <data name="triggerCameraToolStripMenuItem.Text" xml:space="preserve">
+    <value>Включите камеру СЕЙЧАС / Trigger Camera NOW</value>
+  </data>
+  <data name="flightPlannerToolStripMenuItem.Text" xml:space="preserve">
+    <value>Планировщик полетов / Flight Planner</value>
+  </data>
+  <data name="setEKFHomeHereToolStripMenuItem.Text" xml:space="preserve">
+    <value>Установите здесь происхождение EKF / Set EKF Origin Here</value>
+  </data>
+  <data name="setHomeHereToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Установить дом здесь / Set Home Here</value>
+  </data>
+  <data name="setHomeHereToolStripMenuItem.Text" xml:space="preserve">
+    <value>Установить дом здесь / Set Home Here</value>
+  </data>
+  <data name="takeOffToolStripMenuItem.Text" xml:space="preserve">
+    <value>Взлет / TakeOff</value>
+  </data>
+  <data name="onOffCameraOverlapToolStripMenuItem.Text" xml:space="preserve">
+    <value>Перекрытие камеры / Camera Overlap</value>
+  </data>
+  <data name="jumpToTagToolStripMenuItem.Text" xml:space="preserve">
+    <value>Перейти к тегу / Jump To Tag</value>
+  </data>
+  <data name="gimbalVideoFullSizedToolStripMenuItem.Text" xml:space="preserve">
+    <value>Полноразмерный / Full Sized</value>
+  </data>
+  <data name="gimbalVideoMiniToolStripMenuItem.Text" xml:space="preserve">
+    <value>Мини / Mini</value>
+  </data>
+  <data name="gimbalVideoPopOutToolStripMenuItem.Text" xml:space="preserve">
+    <value>Всплывающее окно / Pop Out</value>
+  </data>
+  <data name="gimbalVideoToolStripMenuItem.Text" xml:space="preserve">
+    <value>Видео подвеса / Gimbal Video</value>
   </data>
   <data name="label1.Text" xml:space="preserve">
-    <value>Увел.</value>
+    <value>Увеличить / Zoom</value>
   </data>
-  <data name="TXT_long.Text" xml:space="preserve">
-    <value>0</value>
+  <data name="but_disablejoystick.Text" xml:space="preserve">
+    <value>Отключить джойстик / Disable Joystick</value>
   </data>
-  <data name="TXT_alt.Text" xml:space="preserve">
-    <value>0</value>
+  <data name="Zoomlevel.ToolTip" xml:space="preserve">
+    <value>Изменить уровень масштабирования / Change Zoom Level</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>GPS-трек (черный) / GPS Track (Black)</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Целевой заголовок / Target Heading</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Прямо к текущему WP / Direct to current WP</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Текущий заголовок / Current Heading</value>
+  </data>
+  <data name="lbl_hdop.Text" xml:space="preserve">
+    <value>хдоп: 0 / hdop: 0</value>
+  </data>
+  <data name="lbl_hdop.ToolTip" xml:space="preserve">
+    <value>GPS HDOP / gps hdop</value>
+  </data>
+  <data name="lbl_sats.Text" xml:space="preserve">
+    <value>Суббота: 0 / Sats: 0</value>
+  </data>
+  <data name="lbl_sats.ToolTip" xml:space="preserve">
+    <value>Количество спутников / Satallite Count</value>
   </data>
   <data name="CHK_autopan.Text" xml:space="preserve">
-    <value>Центровка</value>
+    <value>Авто панорамирование / Auto Pan</value>
   </data>
   <data name="CHK_autopan.ToolTip" xml:space="preserve">
-    <value>Центрирует карту по текущему положению</value>
+    <value>Делает автопанорамирование карты в зависимости от текущего местоположения. / Makes the map autopan based on current location</value>
   </data>
   <data name="CB_tuning.Text" xml:space="preserve">
-    <value>Тюнинг</value>
+    <value>Тюнинг / Tuning</value>
   </data>
   <data name="CB_tuning.ToolTip" xml:space="preserve">
-    <value>Показывает график для тонкой настройки</value>
-  </data>
-  <data name="lbl_windvel.Text" xml:space="preserve">
-    <value>Скор: 0</value>
-  </data>
-  <data name="lbl_windvel.ToolTip" xml:space="preserve">
-    <value>Скорость ветра</value>
-  </data>
-  <data name="lbl_winddir.Text" xml:space="preserve">
-    <value>Напр: 0</value>
-  </data>
-  <data name="lbl_winddir.ToolTip" xml:space="preserve">
-    <value>Направление ветра</value>
-  </data>
-  <data name="dataGridViewImageColumn1.HeaderText" xml:space="preserve">
-    <value>Вверх</value>
-  </data>
-  <data name="dataGridViewImageColumn2.HeaderText" xml:space="preserve">
-    <value>Вниз</value>
+    <value>Покажите график настройки, сравнивая целевые отношения с фактическими. / Show the tunning graph, chowing target attitudes vs actual</value>
   </data>
 </root>

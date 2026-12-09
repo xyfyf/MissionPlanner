@@ -1,0 +1,38 @@
+name: Bilingual Windows Release
+on:
+  workflow_dispatch:
+  push:
+    tags: ['bilingual-v*']
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate offline localization
+        run: python Tools/Localization/validate_catalogs.py
+      - name: Build Windows application
+        run: dotnet build MissionPlanner.csproj -c Release -v:minimal
+      - name: Test language isolation and identifiers
+        run: dotnet test MissionPlannerTests/MissionPlannerTests.csproj -c Release --filter "FullyQualifiedName~BilingualCatalogTests|FullyQualifiedName~LocalizationRenderingTests" -v:minimal
+      - name: Package three languages
+        run: python Tools/Localization/package_release.py --bin bin/Release/net461 --output dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MissionPlanner-bilingual-Windows
+          path: dist/*
+      - name: Publish prerelease downloads
+        if: startsWith(github.ref, 'refs/tags/bilingual-v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: gh release create $env:GITHUB_REF_NAME dist/* --verify-tag --prerelease --title "Mission Planner Bilingual Community Preview" --notes-file RELEASE.bilingual.md

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label47.Text" xml:space="preserve">
+    <value>Вольт Пин / Volt Pin</value>
+  </data>
+  <data name="label29.Text" xml:space="preserve">
+    <value>Емкость аккумулятора / Battery Capacity</value>
+  </data>
+  <data name="label30.Text" xml:space="preserve">
+    <value>Монитор / Monitor</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Текущий пин / Current Pin</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>мАч / mAh</value>
+  </data>
+  <data name="CHK_speechbattery.Text" xml:space="preserve">
+    <value>Оповещение MP о низком заряде батареи / MP Alert on Low Battery</value>
+  </data>
+  <data name="label35.Text" xml:space="preserve">
+    <value>6. Амперы на вольт: / 6. Amperes per volt:</value>
+  </data>
+  <data name="label34.Text" xml:space="preserve">
+    <value>3. Делитель напряжения (рассчитан): / 3. Voltage divider (Calced):</value>
+  </data>
+  <data name="label33.Text" xml:space="preserve">
+    <value>2. Напряжение аккумулятора (рассчитано): / 2. Battery voltage (Calced):</value>
+  </data>
+  <data name="label32.Text" xml:space="preserve">
+    <value>1. Измеренное напряжение батареи: / 1. Measured battery voltage:</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>5. Текущий (расчетный) / 5. Current (Calced)</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>4. Измеренный ток: / 4. Measured current:</value>
+  </data>
+  <data name="groupBox4.Text" xml:space="preserve">
+    <value>Калибровка / Calibration</value>
+  </data>
+</root>

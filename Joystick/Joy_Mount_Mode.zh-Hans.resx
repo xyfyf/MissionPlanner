@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label1.Text" xml:space="preserve">
+    <value>缩回：将安装座拉起至预设位置
+Neutral：加载默认位置，即前锋
+Mavlink_targeting：指向接收到的横滚、俯仰、偏航
+rc_targeting：使用rc通道来控制轴
+gps_point：用于跟踪单个地面点
+
+Retract: pull up mount to preset positions
+Neutral: load default position, ie forwards
+Mavlink_targeting: point to a recevied roll, pitch, yaw
+rc_targeting: use rc channels to control axis's
+gps_point: used to track a single ground point</value>
+  </data>
+</root>

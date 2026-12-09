@@ -654,6 +654,21 @@ namespace MissionPlanner
             // load config
             LoadConfig();
 
+            var requestedLanguage = Program.args.FirstOrDefault(a => a.StartsWith("--language="));
+            var packageLanguage = Path.Combine(Settings.GetRunningDirectory(), "localization-language.txt");
+            if (requestedLanguage != null)
+                Settings.Instance["language"] = requestedLanguage.Substring("--language=".Length);
+            else if (string.IsNullOrEmpty(Settings.Instance["language"]))
+                Settings.Instance["language"] = File.Exists(packageLanguage)
+                    ? File.ReadAllText(packageLanguage).Trim() : "zh-Hans";
+            var startupCulture = CultureInfoEx.GetCultureInfo(Settings.Instance["language"]);
+            if (startupCulture != null)
+            {
+                Thread.CurrentThread.CurrentUICulture = startupCulture;
+                CultureInfo.DefaultThreadCurrentUICulture = startupCulture;
+                Strings.Culture = startupCulture;
+            }
+
             speech_armed_only = Settings.Instance.GetBoolean("speech_armed_only", false);
 
             // force language to be loaded
@@ -814,6 +829,11 @@ namespace MissionPlanner
             {
                 this.Text = splash?.Text;
                 titlebar = splash?.Text;
+                if (BilingualCatalog.Enabled)
+                {
+                    titlebar += " | Bilingual Community Preview";
+                    this.Text = titlebar;
+                }
             }
 
             if (!MONO) // windows only
@@ -4235,6 +4255,9 @@ namespace MissionPlanner
             if (ci != null && !Thread.CurrentThread.CurrentUICulture.Equals(ci))
             {
                 Thread.CurrentThread.CurrentUICulture = ci;
+                CultureInfo.DefaultThreadCurrentUICulture = ci;
+                Strings.Culture = ci;
+                L10N.ConfigLang = ci;
                 Settings.Instance["language"] = ci.Name;
                 //System.Threading.Thread.CurrentThread.CurrentCulture = ci;
 

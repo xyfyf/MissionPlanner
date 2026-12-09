@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Як використовувати:
+перший раз
+якщо це перше завантаження, просто клацніть завантаження (переконайтеся, що поле поруч із ним порожнє)
+перш ніж зберегти, переконайтеся, що ви вибрали свою мову та натисніть кнопку зберегти.
+Більше використання
+Виберіть мову та натисніть «Завантажити».
+перш ніж зберегти, переконайтеся, що ви вибрали свою мову та натисніть кнопку зберегти.
+
+How to use:
+First time
+if this is the first load, simple click load (ensure box next to it is blank)
+before you save ensure you pick your language and click save.
+More uses
+Pick your language and click load.
+before you save ensure you pick your language and click save.
+</value>
+  </data>
+</root>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label1.Text" xml:space="preserve">
+    <value>以下页面仅用于高级配置。谨慎使用 / The following pages are for advanced configutation only. use with caution</value>
+  </data>
+  <data name="but_mavinspector.Text" xml:space="preserve">
+    <value>MAVLink 检查器 / MAVLink Inspector</value>
+  </data>
+  <data name="but_warningmanager.Text" xml:space="preserve">
+    <value>警告经理 / Warning Manager</value>
+  </data>
+  <data name="but_proximity.Text" xml:space="preserve">
+    <value>邻近性 / Proximity</value>
+  </data>
+  <data name="but_signkey.Text" xml:space="preserve">
+    <value>Mavlink签名 / Mavlink Signing</value>
+  </data>
+  <data name="BUT_outputMavlink.Text" xml:space="preserve">
+    <value>马夫林克镜子 / Mavlink Mirror</value>
+  </data>
+  <data name="BUT_outputnmea.Text" xml:space="preserve">
+    <value>国家海洋环境局 / NMEA</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>与支持工程师共享连接 / Share connection with support engineer</value>
+  </data>
+  <data name="BUT_supportproxy.Text" xml:space="preserve">
+    <value>支持代理 / Support Proxy</value>
+  </data>
+  <data name="BUT_spect.Text" xml:space="preserve">
+    <value>频谱图 / Spectrogram</value>
+  </data>
+  <data name="but_fft.Text" xml:space="preserve">
+    <value>快速傅里叶变换 / FFT</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>将 MAV 位置输出为 NMEA 字符串 / Output the MAV location as a NMEA string</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>Mavlink 镜像到外部位置。用于监视或控制 / Mavlink mirror to an external location. For Monitoring or control</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>启用 mavlink 签名以确保与 MAV 的通信安全 / Enable mavlink signing to secure communication with the MAV</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>查看 360 度激光雷达的数据 / View the data from a 360 lidar</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>根据一组条件启用自定义警告 / Enable custom warnings based on a set of conditions</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>查看正在发送和接收的解码后的 mavlink 数据 / View decoded mavlink data being sent and received</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>打乱 bin 或 tlog 中的 lat/lng / Scramble lat/lng in bin or tlog</value>
+  </data>
+  <data name="BUT_follow_me.Text" xml:space="preserve">
+    <value>跟我来 / Follow Me</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>使用外部 NMEA GPS 并根据该位置将引导模式航路点发送到 MAV
+
+Use an external NMEA gps and send guided mode waypoints to the MAV based on that location</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>重新生成 mp 内使用的参数信息 / Regenerage the param info used inside mp</value>
+  </data>
+  <data name="BUT_paramgen.Text" xml:space="preserve">
+    <value>参数生成 / Param gen</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>在您当前位置的地图上显示额外的图标。 / Show an extra icon on the map of your current location.</value>
+  </data>
+  <data name="BUT_movingbase.Text" xml:space="preserve">
+    <value>移动基地 / Moving Base</value>
+  </data>
+  <data name="but_anonlog.Text" xml:space="preserve">
+    <value>匿名日志 / Anon Log</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>根据日志绘制 FFT / Plot a FFT from a log</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>根据日志绘制 FFT / Plot a FFT from a log</value>
+  </data>
+</root>

@@ -48,3 +48,6 @@ obj3/
 
 /.claude/settings.local.json
 /CLAUDE.md
+/Tools/Localization/__pycache__/
+/MissionPlannerTests/TestResults/
+/dist/

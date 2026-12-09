@@ -2,6 +2,8 @@
 
 ![Dot Net](https://github.com/ardupilot/missionplanner/actions/workflows/main.yml/badge.svg) ![Android](https://github.com/ardupilot/missionplanner/actions/workflows/android.yml/badge.svg) ![OSX/IOS](https://github.com/ardupilot/missionplanner/actions/workflows/mac.yml/badge.svg)
 
+**社区双语版 / Bilingual community preview:** [中文说明、语言支持与验证范围](README.bilingual.md) · [Windows 下载 / Downloads](https://github.com/xyfyf/MissionPlanner/releases)
+
 Website : http://ardupilot.org/planner/
 
 Forum : http://discuss.ardupilot.org/c/ground-control-software/mission-planner

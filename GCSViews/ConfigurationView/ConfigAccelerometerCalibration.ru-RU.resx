@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Выровняйте свой автопилот, чтобы установить смещения акселерометра по умолчанию (1 ось/триммеры AHRS).
+Для этого вам необходимо разместить автопилот ровно и ровно.
+
+Level your Autopilot to set default accelerometer offsets (1 axis/AHRS trims).
+This requires you to place your autopilot flat and level.</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Выровняйте свой автопилот, чтобы установить мин./макс. акселерометра по умолчанию (3 оси).
+Вам будет предложено разместить автопилот на каждом краю.
+
+Level your Autopilot to set default accelerometer Min/Max (3 axis).
+This will ask you to place your autopilot on each edge.</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Выровняйте свой автопилот, чтобы установить масштабные коэффициенты акселерометра по умолчанию для горизонтального полета (1 ось).
+Для этого вам необходимо разместить автопилот ровно и ровно.
+
+Level your Autopilot to set default accelerometer scale factors for level flight (1 axis).
+This requires you to place your autopilot flat and level.</value>
+  </data>
+  <data name="BUT_calib_accell.Text" xml:space="preserve">
+    <value>Калибровка ускорения / Calibrate Accel</value>
+  </data>
+  <data name="BUT_simpleAccelCal.Text" xml:space="preserve">
+    <value>Простая калибровка ускорения / Simple Accel Cal</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Калибровка акселерометра / Accelerometer Calibration</value>
+  </data>
+  <data name="BUT_level.Text" xml:space="preserve">
+    <value>Калибровка уровня / Calibrate Level</value>
+  </data>
+</root>

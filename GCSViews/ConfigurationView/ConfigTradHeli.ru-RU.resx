@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="groupBox5.Text" xml:space="preserve">
+    <value>Тип перекоса / Swash Type</value>
+  </data>
+  <data name="fbl_modeFBL.Text" xml:space="preserve">
+    <value>Бесфлайбарный / Flybarless</value>
+  </data>
+  <data name="H_SWASH_TYPE.Text" xml:space="preserve">
+    <value>H1</value>
+  </data>
+  <data name="CCPM.Text" xml:space="preserve">
+    <value>CCPM</value>
+  </data>
+  <data name="label41.Text" xml:space="preserve">
+    <value>Внизу / Bottom</value>
+  </data>
+  <data name="groupBox3.Text" xml:space="preserve">
+    <value>Тип хвоста / Tail Type</value>
+  </data>
+  <data name="label6.Text" xml:space="preserve">
+    <value>Скорость хвоста / Tail Speed</value>
+  </data>
+  <data name="label46.Text" xml:space="preserve">
+    <value>Выигрыш / Gain</value>
+  </data>
+  <data name="label21.Text" xml:space="preserve">
+    <value>Топ / Top</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Ноль / Zero</value>
+  </data>
+  <data name="label24.Text" xml:space="preserve">
+    <value>Макс / Max</value>
+  </data>
+  <data name="label40.Text" xml:space="preserve">
+    <value>Мин / Min</value>
+  </data>
+  <data name="label43.Text" xml:space="preserve">
+    <value>Преподобный / Rev</value>
+  </data>
+  <data name="label44.Text" xml:space="preserve">
+    <value>Обрезать / Trim</value>
+  </data>
+  <data name="groupBox2.Text" xml:space="preserve">
+    <value>Сервопривод / Servo</value>
+  </data>
+  <data name="label39.Text" xml:space="preserve">
+    <value>Обрезать / Trim</value>
+  </data>
+  <data name="label38.Text" xml:space="preserve">
+    <value>Преподобный / Rev</value>
+  </data>
+  <data name="label37.Text" xml:space="preserve">
+    <value>Позиция / Position</value>
+  </data>
+  <data name="label36.Text" xml:space="preserve">
+    <value>Сервопривод / Servo</value>
+  </data>
+  <data name="label23.Text" xml:space="preserve">
+    <value>Руль путешествия / Rudder Travel</value>
+  </data>
+  <data name="label22.Text" xml:space="preserve">
+    <value>Коллективные путешествия / Collective Travel</value>
+  </data>
+  <data name="label17.Text" xml:space="preserve">
+    <value>Положение сервопривода перекоса / Swash-Servo position</value>
+  </data>
+  <data name="groupBox4.Text" xml:space="preserve">
+    <value>Коллективный предварительный конкурс / Collective Pre-Comp</value>
+  </data>
+  <data name="groupBox7.Text" xml:space="preserve">
+    <value>Скорость изменения RSC / RSC Ramp Rate</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>Критический / Critical</value>
+  </data>
+  <data name="label7.Text" xml:space="preserve">
+    <value>Запуск (сек) / Runup(Sec)</value>
+  </data>
+  <data name="label5.Text" xml:space="preserve">
+    <value>Скорость (сек) / Rate(Sec)</value>
+  </data>
+  <data name="groupBox8.Text" xml:space="preserve">
+    <value>Уставка режима 1 / Mode 1 Setpoint</value>
+  </data>
+  <data name="groupBox9.Text" xml:space="preserve">
+    <value>Управление скоростью ротора / Rotor Speed Control</value>
+  </data>
+  <data name="label11.Text" xml:space="preserve">
+    <value>Тест сервопривода при загрузке / Bootup Servo Test</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>Наведение ролла / Hover Roll</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Пиро Комп / Piro Comp</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Циклическое путешествие / Cyclic Travel</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Десант Коллектив / Landing Collective</value>
+  </data>
+  <data name="myButtonH_SV_MANtest.Text" xml:space="preserve">
+    <value>Тест / Test</value>
+  </data>
+  <data name="myButtonH_SV_MANmin.Text" xml:space="preserve">
+    <value>Мин / Min</value>
+  </data>
+  <data name="myButtonH_SV_MANzero.Text" xml:space="preserve">
+    <value>Ноль / Zero</value>
+  </data>
+  <data name="myButtonH_SV_MANmax.Text" xml:space="preserve">
+    <value>Макс / Max</value>
+  </data>
+  <data name="myButtonH_SV_MANmanual.Text" xml:space="preserve">
+    <value>Руководство / Manual</value>
+  </data>
+  <data name="myButtonH_SV_MAN.Text" xml:space="preserve">
+    <value>Активный / Active</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Режим сервопривода / Servo Mode</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Фазовый угол / Phase Angle</value>
+  </data>
+  <data name="groupBox11.Text" xml:space="preserve">
+    <value>Выход дроссельной заслонки / Throttle Output</value>
+  </data>
+  <data name="label13.Text" xml:space="preserve">
+    <value>Преподобный / Rev</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>Макс / Max</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>Мин / Min</value>
+  </data>
+  <data name="groupBox12.Text" xml:space="preserve">
+    <value>V-образная кривая / V-Curve</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>Высокая мощность / High Pwr</value>
+  </data>
+  <data name="label25.Text" xml:space="preserve">
+    <value>Низкая мощность / Low Pwr</value>
+  </data>
+  <data name="label26.Text" xml:space="preserve">
+    <value>Простой / Idle</value>
+  </data>
+  <data name="groupBox13.Text" xml:space="preserve">
+    <value>Кривая / Curve</value>
+  </data>
+  <data name="label31.Text" xml:space="preserve">
+    <value>Акро Экспо / Acro Expo</value>
+  </data>
+  <data name="label30.Text" xml:space="preserve">
+    <value>Удар 4 / Stab 4</value>
+  </data>
+  <data name="label27.Text" xml:space="preserve">
+    <value>Удар 3 / Stab 3</value>
+  </data>
+  <data name="label28.Text" xml:space="preserve">
+    <value>Удар 2 / Stab 2</value>
+  </data>
+  <data name="label29.Text" xml:space="preserve">
+    <value>Удар 1 / Stab 1</value>
+  </data>
+</root>

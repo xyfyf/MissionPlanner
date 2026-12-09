@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BUT_compare.Text" xml:space="preserve">
+    <value>Сравнить параметры / Compare Params</value>
+  </data>
+  <data name="BUT_rerequestparams.Text" xml:space="preserve">
+    <value>Обновить параметры / Refresh Params</value>
+  </data>
+  <data name="BUT_writePIDS.Text" xml:space="preserve">
+    <value>Написать параметры / Write Params</value>
+  </data>
+  <data name="BUT_save.Text" xml:space="preserve">
+    <value>Сохранить в файл / Save to file</value>
+  </data>
+  <data name="BUT_load.Text" xml:space="preserve">
+    <value>Загрузить из файла / Load from file</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Все единицы в сыром виде 
+формат без масштабирования
+
+All Units are in raw 
+format with no scaling</value>
+  </data>
+  <data name="BUT_paramfileload.Text" xml:space="preserve">
+    <value>Загрузить сохраненное / Load Presaved</value>
+  </data>
+  <data name="BUT_reset_params.Text" xml:space="preserve">
+    <value>Сбросить настройки по умолчанию / Reset to Default</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Поиск / Search</value>
+  </data>
+  <data name="BUT_commitToFlash.Text" xml:space="preserve">
+    <value>Параметры фиксации / Commit Params</value>
+  </data>
+  <data name="chk_modified.Text" xml:space="preserve">
+    <value>Модифицированный / Modified</value>
+  </data>
+  <data name="BUT_refreshTable.Text" xml:space="preserve">
+    <value>Обновить таблицу / Refresh Table</value>
+  </data>
+  <data name="chk_none_default.Text" xml:space="preserve">
+    <value>Нет По умолчанию / None Default</value>
+  </data>
+  <data name="Command.HeaderText" xml:space="preserve">
+    <value>Имя / Name</value>
+  </data>
+  <data name="Value.HeaderText" xml:space="preserve">
+    <value>Значение / Value</value>
+  </data>
+  <data name="Default_value.HeaderText" xml:space="preserve">
+    <value>По умолчанию / Default</value>
+  </data>
+  <data name="Units.HeaderText" xml:space="preserve">
+    <value>Единицы / Units</value>
+  </data>
+  <data name="Options.HeaderText" xml:space="preserve">
+    <value>Опции / Options</value>
+  </data>
+  <data name="Desc.HeaderText" xml:space="preserve">
+    <value>Описание / Desc</value>
+  </data>
+  <data name="Fav.HeaderText" xml:space="preserve">
+    <value>Избранное / Fav</value>
+  </data>
+</root>

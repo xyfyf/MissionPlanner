@@ -114,6 +114,11 @@ namespace MissionPlanner.Utilities
 
         public static void CheckForUpdate(bool NotifyNoUpdate = false)
         {
+            if (File.Exists(Path.Combine(Settings.GetRunningDirectory(), "localization-language.txt")))
+            {
+                if (NotifyNoUpdate) CustomMessageBox.Show("双语版更新 / Bilingual releases:\nhttps://github.com/xyfyf/MissionPlanner/releases");
+                return;
+            }
             var baseurl = ConfigurationManager.AppSettings["UpdateLocationVersion"];
 
             if (dobeta)
@@ -212,6 +217,11 @@ namespace MissionPlanner.Utilities
 
         public static void DoUpdate()
         {
+            if (File.Exists(Path.Combine(Settings.GetRunningDirectory(), "localization-language.txt")))
+            {
+                CustomMessageBox.Show("双语版更新 / Bilingual releases:\nhttps://github.com/xyfyf/MissionPlanner/releases");
+                return;
+            }
             if (Program.WindowsStoreApp)
             {
                 CustomMessageBox.Show(Strings.Not_available_when_used_as_a_windows_store_app);

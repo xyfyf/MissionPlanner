@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CancelDownload" xml:space="preserve">
+    <value>Ви завантажуєте файл журналу, скасувати? / You are downloading a log file, do you want to cancel?</value>
+  </data>
+  <data name="Confirmation" xml:space="preserve">
+    <value>Ви впевнені? / Are you sure?</value>
+  </data>
+  <data name="CreatingKmlPrompt" xml:space="preserve">
+    <value>Створення KML для {0} / Creating KML for {0}</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>Готово / Done</value>
+  </data>
+  <data name="DownloadStarting" xml:space="preserve">
+    <value>Завантаження файлів журналу до: {0} / Downloading log files to: {0}</value>
+  </data>
+  <data name="EraseComplete" xml:space="preserve">
+    <value>!!Зачекайте 30-90 секунд для стирання / !!Allow 30-90 seconds for erase</value>
+  </data>
+  <data name="ErrorProcessingLogfile" xml:space="preserve">
+    <value>Помилка обробки файлу. Переконайтеся, що файл не використовується / Error processing file. Make sure the file is not in use</value>
+  </data>
+  <data name="FetchingLog" xml:space="preserve">
+    <value>Отримання файлу журналу {0}... / Fetching log file {0} ...</value>
+  </data>
+  <data name="FetchingLogfileList" xml:space="preserve">
+    <value>Отримання списку файлів журналу... / Getting list of log files...</value>
+  </data>
+  <data name="LogDirectoryError" xml:space="preserve">
+    <value>Не вдалося створити каталог файлу журналу: {0} / Could not create log file directory: {0}</value>
+  </data>
+  <data name="NoLogsFound" xml:space="preserve">
+    <value>Немає журналів для завантаження / No logs to download</value>
+  </data>
+  <data name="NotConnected" xml:space="preserve">
+    <value>Підключіть дрон / Please connect your drone</value>
+  </data>
+  <data name="NothingSelected" xml:space="preserve">
+    <value>Виберіть кілька журналів, установивши прапорці у списку / Please select some logs by checking the check boxes in the list</value>
+  </data>
+  <data name="ProcessingLog" xml:space="preserve">
+    <value>Обробка {0} / Processing {0}</value>
+  </data>
+  <data name="SomeLogsFound" xml:space="preserve">
+    <value>Знайдено {0} файлів журналу, зверніть увагу: розміри елементів є лише приблизними. / Found {0} log files, note: item sizes are just an estimate.</value>
+  </data>
+  <data name="UnhandledException" xml:space="preserve">
+    <value>Помилка: / Error:</value>
+  </data>
+</root>

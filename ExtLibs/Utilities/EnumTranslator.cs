@@ -26,7 +26,7 @@ namespace MissionPlanner.Utilities
       {
           var ans = Translate<T>(string.Empty, true, false);
 
-          return ans.ToList();
+          return ans.Select(item => new KeyValuePair<int, string>(item.Key, BilingualCatalog.Translate(item.Value))).ToList();
       }   
 
       /// <summary>

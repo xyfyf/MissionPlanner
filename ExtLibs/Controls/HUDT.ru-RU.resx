@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ARMED" xml:space="preserve">
+    <value>ВООРУЖЕН / ARMED</value>
+  </data>
+  <data name="AS" xml:space="preserve">
+    <value>КАК / AS </value>
+  </data>
+  <data name="Bat" xml:space="preserve">
+    <value>летучая мышь / Bat</value>
+  </data>
+  <data name="Cell" xml:space="preserve">
+    <value>Ячейка / Cell</value>
+  </data>
+  <data name="DISARMED" xml:space="preserve">
+    <value>РАЗОРУЖЕН / DISARMED</value>
+  </data>
+  <data name="FAILSAFE" xml:space="preserve">
+    <value>БЕЗОПАСНОСТЬ / FAILSAFE</value>
+  </data>
+  <data name="GPS0" xml:space="preserve">
+    <value>GPS: Нет GPS / GPS: No GPS</value>
+  </data>
+  <data name="GPS1" xml:space="preserve">
+    <value>GPS: нет исправлений / GPS: No Fix</value>
+  </data>
+  <data name="GPS2" xml:space="preserve">
+    <value>GPS: 2D-фиксация / GPS: 2D Fix</value>
+  </data>
+  <data name="GPS3" xml:space="preserve">
+    <value>GPS: 3D-фиксация / GPS: 3D Fix</value>
+  </data>
+  <data name="GPS4" xml:space="preserve">
+    <value>GPS: 3D GPS / GPS: 3D dgps</value>
+  </data>
+  <data name="GPS5" xml:space="preserve">
+    <value>GPS: rtk поплавок / GPS: rtk Float</value>
+  </data>
+  <data name="GPS6" xml:space="preserve">
+    <value>GPS: rtk фиксированный / GPS: rtk Fixed</value>
+  </data>
+  <data name="GS" xml:space="preserve">
+    <value>GS / GS </value>
+  </data>
+  <data name="NotReadyToArm" xml:space="preserve">
+    <value>Не готов поставить на охрану / Not Ready to Arm</value>
+  </data>
+  <data name="ReadyToArm" xml:space="preserve">
+    <value>Готов поставить на охрану / Ready to Arm</value>
+  </data>
+  <data name="SAFE" xml:space="preserve">
+    <value>БЕЗОПАСНО / SAFE</value>
+  </data>
+</root>

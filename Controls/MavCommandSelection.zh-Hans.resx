@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label1.Text" xml:space="preserve">
+    <value>您可以将 MAVLink 命令添加到 Planner View 任务网格的命令选择中。 
+要添加命令，您必须知道 ID。名称将自动填写，如果
+ID 已在 MAVLink 库中定义。您还可以添加尚未定义的 ID。
+在这种情况下，您还必须提供名称。此处添加命令并不意味着
+自动驾驶仪将接受或执行它。所以你必须知道你在做什么。
+
+You can add MAVLink commands to the command selection of Planner View's Mission Grid. 
+To add a command, you have to know the ID. The name will automatically be filled out if the
+ID is already defined in the MAVLink libraries. You can also add an ID that is not yet defined.
+In this case, you have to give the name as well. Adding a command here does not mean that the
+autopilot will accept or execute it. So you have to know what you are doing.</value>
+  </data>
+</root>

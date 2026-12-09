@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Файлы журналов: / Log files:</value>
+  </data>
+  <data name="LabelStatus.Text" xml:space="preserve">
+    <value>ПРИМЕЧАНИЕ. При отправке запросов в службу поддержки отправьте файл .bin. / NOTE: When posting support querys, please send the .bin file</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Выход: / Output:</value>
+  </data>
+  <data name="labelBytes.Text" xml:space="preserve">
+    <value>метка3 / label3</value>
+  </data>
+  <data name="BUT_DLall.Text" xml:space="preserve">
+    <value>Скачать все журналы / Download All Logs</value>
+  </data>
+  <data name="BUT_clearlogs.Text" xml:space="preserve">
+    <value>Очистить журналы / Clear Logs</value>
+  </data>
+  <data name="BUT_clearlogs.ToolTip" xml:space="preserve">
+    <value>Удалите все журналы на подключенном дроне. / Delete all logs on your connected drone.</value>
+  </data>
+  <data name="BUT_firstperson.Text" xml:space="preserve">
+    <value>KML от первого лица / First Person KML</value>
+  </data>
+  <data name="BUT_firstperson.ToolTip" xml:space="preserve">
+    <value>Преобразование файла журнала в формат KML от первого лица. / Convert a log file to KML first-person format.</value>
+  </data>
+  <data name="BUT_DLthese.Text" xml:space="preserve">
+    <value>Загрузить выбранные журналы / Download Selected Logs</value>
+  </data>
+  <data name="BUT_DLthese.ToolTip" xml:space="preserve">
+    <value>Загрузите журналы, которые вы проверили в приведенном выше списке. / Download the logs you have checked in the above list.</value>
+  </data>
+  <data name="BUT_bintolog.Text" xml:space="preserve">
+    <value>.bin в .log / .bin to .log</value>
+  </data>
+  <data name="BUT_bintolog.ToolTip" xml:space="preserve">
+    <value>Преобразование двоичного файла журнала (.bin) в текстовый формат (.log). / Convert a binary log file (.bin) to text format (.log).</value>
+  </data>
+  <data name="BUT_redokml.Text" xml:space="preserve">
+    <value>Воссоздать KML / Recreate KML</value>
+  </data>
+  <data name="BUT_redokml.ToolTip" xml:space="preserve">
+    <value>Преобразование файла журнала в формат KML. / Convert a log file to KML format.</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Загрузчик журналов / Log Downloader</value>
+  </data>
+</root>
