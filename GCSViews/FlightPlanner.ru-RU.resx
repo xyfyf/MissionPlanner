@@ -248,7 +248,7 @@ Recalculate the Alt of the ticked rows from terrain data, the way Verify Height 
     <value>Взлет / Takeoff</value>
   </data>
   <data name="setROIToolStripMenuItem.Text" xml:space="preserve">
-    <value>УСТАНОВИТЕ рентабельность инвестиций / DO_SET_ROI</value>
+    <value>Установка области интереса / DO_SET_ROI</value>
   </data>
   <data name="fenceHomeCircleToolStripMenuItem.Text" xml:space="preserve">
     <value>Забор вокруг дома / Fence Circle Around Home</value>

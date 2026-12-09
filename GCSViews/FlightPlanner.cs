@@ -2763,9 +2763,11 @@ namespace MissionPlanner.GCSViews
                 ((ComboBox) e.Control).ForeColor = Color.White;
                 ((ComboBox) e.Control).BackColor = Color.FromArgb(0x43, 0x44, 0x45);
                 temp.DrawMode = DrawMode.Normal;
+                BilingualLayout.ConfigureMissionCommandEditor(temp);
                 int widest = temp.Items.Cast<object>().Select(item => TextRenderer.MeasureText(
                     temp.GetItemText(item), temp.Font).Width).DefaultIfEmpty(temp.Width).Max();
-                temp.DropDownWidth = Math.Max(temp.Width, Math.Min(680, widest + SystemInformation.VerticalScrollBarWidth + 24));
+                int availableWidth = BilingualCatalog.Enabled ? Screen.FromControl(temp).WorkingArea.Width - 32 : 680;
+                temp.DropDownWidth = Math.Max(temp.Width, Math.Min(availableWidth, widest + SystemInformation.VerticalScrollBarWidth + 24));
                 Debug.WriteLine("Setting event handle");
             }
         }

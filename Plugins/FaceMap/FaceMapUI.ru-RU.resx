@@ -70,7 +70,7 @@
     <value>ШИМ Л / PWM L</value>
   </data>
   <data name="rad_do_set_servo.Text" xml:space="preserve">
-    <value>НАСТРОЙКА СЕРВОПРИВОДА / DO_SET_SERVO</value>
+    <value>Установка выхода сервопривода / DO_SET_SERVO</value>
   </data>
   <data name="chk_stopstart.Text" xml:space="preserve">
     <value>Расставание начинается / Breakup starts</value>
@@ -85,10 +85,10 @@
     <value>Сервопривод / Servo</value>
   </data>
   <data name="rad_digicam.Text" xml:space="preserve">
-    <value>УПРАВЛЯЙТЕ ЦИФРОВОЙ КАМЕРОЙ / DO_DIGICAM_CONTROL</value>
+    <value>Управление цифровой камерой / DO_DIGICAM_CONTROL</value>
   </data>
   <data name="rad_repeatservo.Text" xml:space="preserve">
-    <value>ПОВТОРИТЕ СЕРВО / DO_REPEAT_SERVO</value>
+    <value>Повторное переключение сервопривода / DO_REPEAT_SERVO</value>
   </data>
   <data name="rad_trigdist.Text" xml:space="preserve">
     <value>CAM_TRIGG_DIST</value>

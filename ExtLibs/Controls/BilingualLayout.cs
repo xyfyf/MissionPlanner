@@ -12,6 +12,35 @@ namespace MissionPlanner.Controls
         private static readonly ConditionalWeakTable<Control, object> Attached = new ConditionalWeakTable<Control, object>();
         private static readonly ConditionalWeakTable<ToolStripItem, object> MenuAttached = new ConditionalWeakTable<ToolStripItem, object>();
         private static readonly ToolTip FullText = new ToolTip { AutoPopDelay = 30000, InitialDelay = 500 };
+        public static void ConfigureMissionCommandEditor(ComboBox editor)
+        {
+            if (!BilingualCatalog.Enabled) return;
+            // The inherited monospace font has insufficient leading for CJK fallback glyphs.
+            editor.Font = SystemFonts.MessageBoxFont;
+            editor.DrawMode = DrawMode.OwnerDrawFixed;
+            using (var graphics = editor.CreateGraphics())
+                editor.ItemHeight = TextRenderer.MeasureText("航点 / Waypoint", editor.Font).Height +
+                    Math.Max(4, (int)Math.Round(6 * graphics.DpiY / 96.0));
+            editor.IntegralHeight = true;
+            editor.MaxDropDownItems = 16;
+            editor.DrawItem -= DrawMissionCommand;
+            editor.DrawItem += DrawMissionCommand;
+        }
+
+        private static void DrawMissionCommand(object sender, DrawItemEventArgs e)
+        {
+            var editor = (ComboBox)sender;
+            e.DrawBackground();
+            if (e.Index >= 0 && e.Index < editor.Items.Count)
+            {
+                var bounds = e.Bounds;
+                bounds.Inflate(-4, 0);
+                TextRenderer.DrawText(e.Graphics, editor.GetItemText(editor.Items[e.Index]), editor.Font,
+                    bounds, e.ForeColor, TextFormatFlags.Left | TextFormatFlags.VerticalCenter |
+                    TextFormatFlags.SingleLine | TextFormatFlags.NoPrefix);
+            }
+            e.DrawFocusRectangle();
+        }
         public static void Apply(Control root)
         {
             if (root == null || root.IsDisposed || !BilingualCatalog.Enabled) return;

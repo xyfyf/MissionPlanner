@@ -70,7 +70,7 @@
     <value>PWM L</value>
   </data>
   <data name="rad_do_set_servo.Text" xml:space="preserve">
-    <value>ВСТАНОВИТИ СЕРВО / DO_SET_SERVO</value>
+    <value>Встановлення виходу сервопривода / DO_SET_SERVO</value>
   </data>
   <data name="chk_stopstart.Text" xml:space="preserve">
     <value>Починається розрив / Breakup starts</value>
@@ -85,10 +85,10 @@
     <value>Сервопривод / Servo</value>
   </data>
   <data name="rad_digicam.Text" xml:space="preserve">
-    <value>ЗРОБІТЬ КЕРУВАННЯ DIGICAM / DO_DIGICAM_CONTROL</value>
+    <value>Керування цифровою камерою / DO_DIGICAM_CONTROL</value>
   </data>
   <data name="rad_repeatservo.Text" xml:space="preserve">
-    <value>ПОВТОРИ СЕРВО / DO_REPEAT_SERVO</value>
+    <value>Повторне перемикання сервопривода / DO_REPEAT_SERVO</value>
   </data>
   <data name="rad_trigdist.Text" xml:space="preserve">
     <value>CAM_TRIGG_DIST</value>

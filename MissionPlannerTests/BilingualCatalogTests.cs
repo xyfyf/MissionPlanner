@@ -9,6 +9,24 @@ namespace MissionPlannerTests
     public class BilingualCatalogTests
     {
         [TestMethod]
+        public void MissionTerminologyUsesFlightMeanings()
+        {
+            var previous = Thread.CurrentThread.CurrentUICulture;
+            try
+            {
+                Thread.CurrentThread.CurrentUICulture = CultureInfo.GetCultureInfo("zh-Hans");
+                Assert.AreEqual("设置关注区域 / DO_SET_ROI", BilingualCatalog.Translate("DO_SET_ROI"));
+                Assert.AreEqual("设置返航点 / DO_SET_HOME", BilingualCatalog.Translate("DO_SET_HOME"));
+                Assert.AreEqual("设置相机触发距离 / DO_SET_CAM_TRIGG_DIST", BilingualCatalog.Translate("DO_SET_CAM_TRIGG_DIST"));
+                Thread.CurrentThread.CurrentUICulture = CultureInfo.GetCultureInfo("ru-RU");
+                Assert.AreEqual("Установка области интереса / DO_SET_ROI", BilingualCatalog.Translate("DO_SET_ROI"));
+                Thread.CurrentThread.CurrentUICulture = CultureInfo.GetCultureInfo("uk");
+                Assert.AreEqual("Встановлення області інтересу / DO_SET_ROI", BilingualCatalog.Translate("DO_SET_ROI"));
+            }
+            finally { Thread.CurrentThread.CurrentUICulture = previous; }
+        }
+
+        [TestMethod]
         public void LanguageChangesDoNotLeakCachedTranslations()
         {
             var previous = Thread.CurrentThread.CurrentUICulture;

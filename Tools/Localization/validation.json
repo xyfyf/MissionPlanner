@@ -1,7 +1,7 @@
 {
   "languages": {
     "zh-Hans": {
-      "catalog_entries": 12330,
+      "catalog_entries": 12331,
       "ui_resource_files": 93,
       "ui_resource_strings": 2347,
       "unique_ui_strings": 1764,
@@ -10,7 +10,7 @@
       "missing": 0
     },
     "ru-RU": {
-      "catalog_entries": 12330,
+      "catalog_entries": 12331,
       "ui_resource_files": 93,
       "ui_resource_strings": 2347,
       "unique_ui_strings": 1764,
@@ -19,7 +19,7 @@
       "missing": 0
     },
     "uk": {
-      "catalog_entries": 12330,
+      "catalog_entries": 12331,
       "ui_resource_files": 93,
       "ui_resource_strings": 2347,
       "unique_ui_strings": 1764,

@@ -67,6 +67,9 @@ namespace MissionPlannerTests
                         planner.Commands.CurrentCell = planner.Commands.Rows[row].Cells[commandColumn.Index];
                         Assert.IsTrue(planner.Commands.BeginEdit(false));
                         var editor = (ComboBox)planner.Commands.EditingControl;
+                        Assert.IsTrue(editor.ItemHeight >= editor.Font.Height + 4,
+                            "Command rows must leave space around localized glyphs");
+                        Assert.AreEqual(16, editor.MaxDropDownItems);
                         editor.SelectedValue = "IMAGE_STOP_CAPTURE";
                         Assert.AreEqual(capture.Value, editor.Text);
                         typeof(FlightPlanner).GetMethod("Commands_SelectionChangeCommitted", BindingFlags.Instance | BindingFlags.NonPublic)

@@ -64,7 +64,7 @@
     <value>脉宽调制L / PWM L</value>
   </data>
   <data name="rad_do_set_servo.Text" xml:space="preserve">
-    <value>设置舵机 / DO_SET_SERVO</value>
+    <value>设置舵机输出 / DO_SET_SERVO</value>
   </data>
   <data name="chk_stopstart.Text" xml:space="preserve">
     <value>分手开始 / Breakup starts</value>
@@ -79,10 +79,10 @@
     <value>舵机 / Servo</value>
   </data>
   <data name="rad_digicam.Text" xml:space="preserve">
-    <value>进行数码相机控制 / DO_DIGICAM_CONTROL</value>
+    <value>控制数码相机 / DO_DIGICAM_CONTROL</value>
   </data>
   <data name="rad_repeatservo.Text" xml:space="preserve">
-    <value>重复伺服 / DO_REPEAT_SERVO</value>
+    <value>重复切换舵机输出 / DO_REPEAT_SERVO</value>
   </data>
   <data name="rad_trigdist.Text" xml:space="preserve">
     <value>CAM_TRIGG_DIST</value>
