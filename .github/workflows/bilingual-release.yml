@@ -35,4 +35,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         shell: pwsh
-        run: gh release create $env:GITHUB_REF_NAME dist/* --verify-tag --prerelease --title "Mission Planner Bilingual Community Preview" --notes-file RELEASE.bilingual.md
+        run: |
+          gh release view $env:GITHUB_REF_NAME --json tagName
+          if ($LASTEXITCODE -eq 0) {
+            gh release upload $env:GITHUB_REF_NAME dist/* --clobber
+          } else {
+            gh release create $env:GITHUB_REF_NAME dist/* --verify-tag --prerelease --title "Mission Planner Bilingual Community Preview" --notes-file RELEASE.bilingual.md
+          }
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
