@@ -12,6 +12,7 @@ using MissionPlanner.Utilities;
 using MissionPlanner.Controls;
 using System.Collections.Generic;
 using System.Linq;
+using GMap.NET.MapProviders;
 
 namespace MissionPlannerTests
 {
@@ -28,6 +29,8 @@ namespace MissionPlannerTests
             Exception failure = null;
             var thread = new Thread(() =>
             {
+                var previousMap = Settings.Instance["MapType"];
+                var previousMapMigration = Settings.Instance["BingSatelliteDefaultApplied"];
                 CustomMessageBox.ShowDelegate messages = (text, caption, buttons, icon, yes, no) =>
                 {
                     Console.WriteLine("Rendering initialization: " + caption + ": " + text);
@@ -37,12 +40,25 @@ namespace MissionPlannerTests
                 try
                 {
                     Thread.CurrentThread.CurrentUICulture = CultureInfo.GetCultureInfo(language);
+                    Settings.config.Remove("BingSatelliteDefaultApplied");
+                    Settings.Instance["MapType"] = language == "zh-Hans" ? "谷歌中国卫星地图" :
+                        language == "ru-RU" ? "GoogleSatelliteMap" : null;
                     var output = Environment.GetEnvironmentVariable("MP_LOCALIZATION_SCREENSHOTS");
                     if (string.IsNullOrEmpty(output)) output = Path.Combine(Path.GetTempPath(), "MissionPlanner-localization-preview");
                     Directory.CreateDirectory(output);
                     using (var planner = new FlightPlanner())
                     using (var form = new Form { ClientSize = new Size(1280, 900) })
                     {
+                        Assert.AreEqual(BingSatelliteMapProvider.Instance.Id, planner.MainMap.MapProvider.Id,
+                            "Fresh settings and the previous Google defaults must use Bing satellite");
+                        var refreshMap = typeof(FlightPlanner).GetMethod("updateMapType", BindingFlags.Instance | BindingFlags.NonPublic);
+                        Settings.Instance["MapType"] = GMapProviders.OpenStreetMap.Name;
+                        refreshMap.Invoke(planner, new object[] { null, null });
+                        Assert.AreEqual(GMapProviders.OpenStreetMap.Id, planner.MainMap.MapProvider.Id,
+                            "Manual map selections must survive subsequent startup refreshes");
+                        Settings.Instance["MapType"] = "removed-map-provider";
+                        refreshMap.Invoke(planner, new object[] { null, null });
+                        Assert.AreEqual(BingSatelliteMapProvider.Instance.Id, planner.MainMap.MapProvider.Id);
                         form.Controls.Add(planner);
                         planner.Dock = DockStyle.Fill;
                         form.CreateControl();
@@ -114,7 +130,14 @@ namespace MissionPlannerTests
                     }
                 }
                 catch (Exception error) { failure = error; }
-                finally { CustomMessageBox.ShowEvent -= messages; }
+                finally
+                {
+                    CustomMessageBox.ShowEvent -= messages;
+                    if (previousMap == null) Settings.config.Remove("MapType");
+                    else Settings.Instance["MapType"] = previousMap;
+                    if (previousMapMigration == null) Settings.config.Remove("BingSatelliteDefaultApplied");
+                    else Settings.Instance["BingSatelliteDefaultApplied"] = previousMapMigration;
+                }
             });
             thread.SetApartmentState(ApartmentState.STA);
             thread.Start();
